@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 57
+      "count": 58
     },
     {
       "name": "C++",
@@ -175,7 +175,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 57,
+      "prs": 58,
       "projects": [
         {
           "name": "Turso",
@@ -266,6 +266,12 @@
           "repo": "storytold/photocraft",
           "prs": 2,
           "logo": "storytold-photocraft"
+        },
+        {
+          "name": "AniCraft",
+          "repo": "storytold/anicraft",
+          "prs": 1,
+          "logo": "storytold-anicraft"
         },
         {
           "name": "Burn",
@@ -453,14 +459,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "83",
+    "Pull requests opened": "84",
     "Merged": "28",
-    "Under review": "49",
+    "Under review": "50",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
-    "Projects I contribute to": "49"
+    "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "AniCraft",
+      "repo": "storytold/anicraft",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "storytold-anicraft"
+    },
     {
       "name": "Dify",
       "repo": "langgenius/dify",
@@ -895,6 +913,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-01",
+      "project": "AniCraft",
+      "what": "video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and the colour detail, so a video meets an upload site's rules without a second encode",
+      "url": "https://github.com/storytold/anicraft/pull/801",
+      "ref": "storytold/anicraft#801",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-11-30",
       "project": "Dify",
@@ -1831,6 +1860,12 @@
           "monogram": "PHO"
         },
         {
+          "name": "AniCraft",
+          "url": "https://github.com/storytold/anicraft",
+          "logo": "storytold-anicraft",
+          "monogram": "ANI"
+        },
+        {
           "name": "VectorCraft",
           "url": "https://github.com/storytold/vectorcraft",
           "logo": "storytold-vectorcraft",
@@ -2258,7 +2293,7 @@
     "total": 11
   },
   "calendar": {
-    "total": 1219,
+    "total": 1232,
     "weeks": [
       [
         {
@@ -4563,7 +4598,7 @@
         },
         {
           "date": "2026-12-01",
-          "count": 7,
+          "count": 20,
           "level": 1,
           "weekday": 2
         }
