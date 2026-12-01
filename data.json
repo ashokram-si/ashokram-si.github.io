@@ -21,7 +21,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "count": 3
+      "count": 4
     },
     {
       "name": "TypeScript",
@@ -41,7 +41,7 @@
     {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Julia",
@@ -349,6 +349,25 @@
       ]
     },
     {
+      "name": "Python",
+      "logo": "assets/lang/python-original.svg",
+      "prs": 4,
+      "projects": [
+        {
+          "name": "Meltano",
+          "repo": "meltano/meltano",
+          "prs": 3,
+          "logo": "meltano"
+        },
+        {
+          "name": "Dify",
+          "repo": "langgenius/dify",
+          "prs": 1,
+          "logo": null
+        }
+      ]
+    },
+    {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
       "prs": 4,
@@ -368,15 +387,21 @@
       ]
     },
     {
-      "name": "Python",
-      "logo": "assets/lang/python-original.svg",
-      "prs": 3,
+      "name": "JavaScript",
+      "logo": "assets/lang/javascript-original.svg",
+      "prs": 2,
       "projects": [
         {
-          "name": "Meltano",
-          "repo": "meltano/meltano",
-          "prs": 3,
-          "logo": "meltano"
+          "name": "AnythingLLM",
+          "repo": "Mintplex-Labs/anything-llm",
+          "prs": 1,
+          "logo": null
+        },
+        {
+          "name": "Prettier",
+          "repo": "prettier/prettier",
+          "prs": 1,
+          "logo": "prettier"
         }
       ]
     },
@@ -407,19 +432,6 @@
       ]
     },
     {
-      "name": "JavaScript",
-      "logo": "assets/lang/javascript-original.svg",
-      "prs": 1,
-      "projects": [
-        {
-          "name": "Prettier",
-          "repo": "prettier/prettier",
-          "prs": 1,
-          "logo": "prettier"
-        }
-      ]
-    },
-    {
       "name": "Julia",
       "logo": "assets/lang/julia-original.svg",
       "prs": 1,
@@ -441,14 +453,38 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "81",
+    "Pull requests opened": "83",
     "Merged": "28",
-    "Under review": "47",
+    "Under review": "49",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
-    "Projects I contribute to": "47"
+    "Projects I contribute to": "49"
   },
   "contributing_to": [
+    {
+      "name": "Dify",
+      "repo": "langgenius/dify",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": null
+    },
+    {
+      "name": "AnythingLLM",
+      "repo": "Mintplex-Labs/anything-llm",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": null
+    },
     {
       "name": "craft-libs",
       "repo": "storytold/craft-libs",
@@ -859,6 +895,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-11-30",
+      "project": "Dify",
+      "what": "Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or answer, valid rows further down were dropped without a message, and a file within the limit could be refused; it now reads the whole file in chunks and counts only valid rows against the limit; found by reading the code, reported and fixed",
+      "url": "https://github.com/langgenius/dify/pull/47490",
+      "ref": "langgenius/dify#47490",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-11-30",
+      "project": "AnythingLLM",
+      "what": "The document upload API ignored the title, author, description and source sent for a YouTube link, while it used them for web pages and files; YouTube documents now take them too; found by reading the code, reported and fixed",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7389",
+      "ref": "Mintplex-Labs/anything-llm#7389",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-11-28",
       "project": "craft-libs",
@@ -2043,6 +2101,18 @@
           "url": "https://github.com/TryGhost/Ghost",
           "logo": null,
           "monogram": "Gh"
+        },
+        {
+          "name": "AnythingLLM",
+          "url": "https://github.com/Mintplex-Labs/anything-llm",
+          "logo": null,
+          "monogram": "ALL"
+        },
+        {
+          "name": "Dify",
+          "url": "https://github.com/langgenius/dify",
+          "logo": null,
+          "monogram": "Di"
         }
       ]
     }
@@ -2160,6 +2230,11 @@
     ],
     "posts": [
       {
+        "num": "11",
+        "title": "Why CADCraft's SVG import ignored the transform on a shape",
+        "url": "https://ashokramsi.hashnode.dev/cadcraft-svg-shape-transform"
+      },
+      {
         "num": "10",
         "title": "Why Biome called the selectedcontent element unknown",
         "url": "https://ashokramsi.hashnode.dev/biome-selectedcontent"
@@ -2178,17 +2253,12 @@
         "num": "07",
         "title": "Why Knip reported Mastra's agent and tool files as unused",
         "url": "https://ashokramsi.hashnode.dev/knip-mastra-plugin"
-      },
-      {
-        "num": "06",
-        "title": "How I added dilation to average pooling in Burn",
-        "url": "https://ashokramsi.hashnode.dev/burn-avg-pool-dilation"
       }
     ],
-    "total": 10
+    "total": 11
   },
   "calendar": {
-    "total": 1194,
+    "total": 1215,
     "weeks": [
       [
         {
@@ -4487,9 +4557,15 @@
         },
         {
           "date": "2026-11-30",
-          "count": 2,
+          "count": 20,
           "level": 1,
           "weekday": 1
+        },
+        {
+          "date": "2026-12-01",
+          "count": 3,
+          "level": 1,
+          "weekday": 2
         }
       ]
     ]
