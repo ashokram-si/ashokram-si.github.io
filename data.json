@@ -83,7 +83,7 @@
     {
       "name": "memos",
       "repo": "usememos/memos",
-      "logo": null
+      "logo": "usememos"
     },
     {
       "name": "Biome",
@@ -103,7 +103,7 @@
     {
       "name": "Rerun",
       "repo": "rerun-build/rerun",
-      "logo": null
+      "logo": "rerun-build"
     },
     {
       "name": "FigCraft",
@@ -332,7 +332,7 @@
           "name": "Ghost",
           "repo": "TryGhost/Ghost",
           "prs": 1,
-          "logo": null
+          "logo": "TryGhost"
         },
         {
           "name": "Knip",
@@ -344,7 +344,7 @@
           "name": "Rerun",
           "repo": "rerun-build/rerun",
           "prs": 1,
-          "logo": null
+          "logo": "rerun-build"
         }
       ]
     },
@@ -363,7 +363,7 @@
           "name": "Dify",
           "repo": "langgenius/dify",
           "prs": 1,
-          "logo": null
+          "logo": "langgenius"
         }
       ]
     },
@@ -376,7 +376,7 @@
           "name": "memos",
           "repo": "usememos/memos",
           "prs": 3,
-          "logo": null
+          "logo": "usememos"
         },
         {
           "name": "Hugo",
@@ -395,7 +395,7 @@
           "name": "AnythingLLM",
           "repo": "Mintplex-Labs/anything-llm",
           "prs": 1,
-          "logo": null
+          "logo": "Mintplex-Labs"
         },
         {
           "name": "Prettier",
@@ -471,7 +471,7 @@
       "comments": 0,
       "link": "https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
-      "logo": null
+      "logo": "langgenius"
     },
     {
       "name": "AnythingLLM",
@@ -483,7 +483,7 @@
       "comments": 0,
       "link": "https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
-      "logo": null
+      "logo": "Mintplex-Labs"
     },
     {
       "name": "craft-libs",
@@ -507,7 +507,7 @@
       "comments": 0,
       "link": "https://github.com/usememos/memos/graphs/contributors",
       "state": "listed",
-      "logo": null
+      "logo": "usememos"
     },
     {
       "name": "Ghost",
@@ -519,7 +519,7 @@
       "comments": 0,
       "link": "https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
-      "logo": null
+      "logo": "TryGhost"
     },
     {
       "name": "Plane",
@@ -675,7 +675,7 @@
       "comments": 0,
       "link": "https://github.com/rerun-build/rerun/graphs/contributors",
       "state": "listed",
-      "logo": null
+      "logo": "rerun-build"
     },
     {
       "name": "FigCraft",
@@ -903,7 +903,7 @@
       "ref": "langgenius/dify#47490",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "langgenius",
       "status": "IN REVIEW"
     },
     {
@@ -914,7 +914,7 @@
       "ref": "Mintplex-Labs/anything-llm#7389",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "Mintplex-Labs",
       "status": "IN REVIEW"
     },
     {
@@ -936,7 +936,7 @@
       "ref": "usememos/memos#6666",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "usememos",
       "status": "MERGED"
     },
     {
@@ -947,7 +947,7 @@
       "ref": "usememos/memos#6667",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "usememos",
       "status": "MERGED"
     },
     {
@@ -958,7 +958,7 @@
       "ref": "usememos/memos#6644",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "usememos",
       "status": "MERGED"
     },
     {
@@ -969,7 +969,7 @@
       "ref": "TryGhost/Ghost#33288",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "TryGhost",
       "status": "IN REVIEW"
     },
     {
@@ -1343,7 +1343,7 @@
       "ref": "rerun-build/rerun#22",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "rerun-build",
       "status": "MERGED"
     },
     {
@@ -2093,25 +2093,25 @@
         {
           "name": "memos",
           "url": "https://github.com/usememos/memos",
-          "logo": null,
+          "logo": "usememos",
           "monogram": "Me"
         },
         {
           "name": "Ghost",
           "url": "https://github.com/TryGhost/Ghost",
-          "logo": null,
+          "logo": "TryGhost",
           "monogram": "Gh"
         },
         {
           "name": "AnythingLLM",
           "url": "https://github.com/Mintplex-Labs/anything-llm",
-          "logo": null,
+          "logo": "Mintplex-Labs",
           "monogram": "ALL"
         },
         {
           "name": "Dify",
           "url": "https://github.com/langgenius/dify",
-          "logo": null,
+          "logo": "langgenius",
           "monogram": "Di"
         }
       ]
@@ -2258,7 +2258,7 @@
     "total": 11
   },
   "calendar": {
-    "total": 1215,
+    "total": 1219,
     "weeks": [
       [
         {
@@ -4563,7 +4563,7 @@
         },
         {
           "date": "2026-12-01",
-          "count": 3,
+          "count": 7,
           "level": 1,
           "weekday": 2
         }
