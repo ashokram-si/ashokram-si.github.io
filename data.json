@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 58
+      "count": 59
     },
     {
       "name": "C++",
@@ -175,7 +175,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 58,
+      "prs": 59,
       "projects": [
         {
           "name": "Turso",
@@ -226,6 +226,12 @@
           "logo": "storytold-wordcraft"
         },
         {
+          "name": "AniCraft",
+          "repo": "storytold/anicraft",
+          "prs": 2,
+          "logo": "storytold-anicraft"
+        },
+        {
           "name": "Craft Launcher",
           "repo": "storytold/craft-launcher",
           "prs": 2,
@@ -266,12 +272,6 @@
           "repo": "storytold/photocraft",
           "prs": 2,
           "logo": "storytold-photocraft"
-        },
-        {
-          "name": "AniCraft",
-          "repo": "storytold/anicraft",
-          "prs": 1,
-          "logo": "storytold-anicraft"
         },
         {
           "name": "Burn",
@@ -459,9 +459,9 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "84",
+    "Pull requests opened": "85",
     "Merged": "28",
-    "Under review": "50",
+    "Under review": "51",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -470,10 +470,10 @@
     {
       "name": "AniCraft",
       "repo": "storytold/anicraft",
-      "prs": 1,
+      "prs": 2,
       "merged": 0,
       "closed": 0,
-      "features": 1,
+      "features": 2,
       "comments": 0,
       "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
@@ -913,6 +913,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-01",
+      "project": "AniCraft",
+      "what": "a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule (size, frame rate, length, file size and content) and naming each one it breaks",
+      "url": "https://github.com/storytold/anicraft/pull/803",
+      "ref": "storytold/anicraft#803",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-01",
       "project": "AniCraft",
@@ -2293,7 +2304,7 @@
     "total": 11
   },
   "calendar": {
-    "total": 1232,
+    "total": 1239,
     "weeks": [
       [
         {
@@ -4598,8 +4609,8 @@
         },
         {
           "date": "2026-12-01",
-          "count": 20,
-          "level": 1,
+          "count": 27,
+          "level": 2,
           "weekday": 2
         }
       ]
