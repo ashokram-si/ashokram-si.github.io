@@ -461,7 +461,7 @@
   "stats": {
     "Pull requests opened": "85",
     "Merged": "28",
-    "Under review": "51",
+    "Under review": "50",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -640,7 +640,7 @@
       "repo": "oxc-project/oxc",
       "prs": 7,
       "merged": 0,
-      "closed": 0,
+      "closed": 1,
       "features": 0,
       "comments": 0,
       "link": "https://github.com/oxc-project/oxc/pulls?q=is%3Apr+author%3Aashokram-si",
@@ -1285,7 +1285,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "oxc-project",
-      "status": "IN REVIEW"
+      "status": "CLOSED"
     },
     {
       "date": "2026-11-11",
@@ -2276,6 +2276,11 @@
     ],
     "posts": [
       {
+        "num": "12",
+        "title": "A per file pixel budget for images inside EMF and WMF files",
+        "url": "https://ashokramsi.hashnode.dev/vectorcraft-bitmap-budget"
+      },
+      {
         "num": "11",
         "title": "Why CADCraft's SVG import ignored the transform on a shape",
         "url": "https://ashokramsi.hashnode.dev/cadcraft-svg-shape-transform"
@@ -2294,17 +2299,12 @@
         "num": "08",
         "title": "How one bad timezone string could stop Rerun's scheduler",
         "url": "https://ashokramsi.hashnode.dev/rerun-timezone-routines"
-      },
-      {
-        "num": "07",
-        "title": "Why Knip reported Mastra's agent and tool files as unused",
-        "url": "https://ashokramsi.hashnode.dev/knip-mastra-plugin"
       }
     ],
-    "total": 11
+    "total": 12
   },
   "calendar": {
-    "total": 1246,
+    "total": 1250,
     "weeks": [
       [
         {
@@ -4615,9 +4615,15 @@
         },
         {
           "date": "2026-12-02",
-          "count": 1,
+          "count": 3,
           "level": 1,
           "weekday": 3
+        },
+        {
+          "date": "2026-12-03",
+          "count": 2,
+          "level": 1,
+          "weekday": 4
         }
       ]
     ]
