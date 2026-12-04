@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 59
+      "count": 60
     },
     {
       "name": "C++",
@@ -175,7 +175,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 59,
+      "prs": 60,
       "projects": [
         {
           "name": "Turso",
@@ -202,6 +202,12 @@
           "logo": "biomejs"
         },
         {
+          "name": "AniCraft",
+          "repo": "storytold/anicraft",
+          "prs": 3,
+          "logo": "storytold-anicraft"
+        },
+        {
           "name": "CADCraft",
           "repo": "storytold/cadcraft",
           "prs": 3,
@@ -224,12 +230,6 @@
           "repo": "storytold/wordcraft",
           "prs": 3,
           "logo": "storytold-wordcraft"
-        },
-        {
-          "name": "AniCraft",
-          "repo": "storytold/anicraft",
-          "prs": 2,
-          "logo": "storytold-anicraft"
         },
         {
           "name": "Craft Launcher",
@@ -459,9 +459,9 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "85",
+    "Pull requests opened": "86",
     "Merged": "28",
-    "Under review": "50",
+    "Under review": "51",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -470,10 +470,10 @@
     {
       "name": "AniCraft",
       "repo": "storytold/anicraft",
-      "prs": 2,
+      "prs": 3,
       "merged": 0,
       "closed": 0,
-      "features": 2,
+      "features": 3,
       "comments": 0,
       "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
@@ -913,6 +913,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-03",
+      "project": "AniCraft",
+      "what": "Alt-click a layer's eye, padlock or outline button to hide, lock or outline every other layer at once, and Alt-click again to bring them back, in one undo step",
+      "url": "https://github.com/storytold/anicraft/pull/816",
+      "ref": "storytold/anicraft#816",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-01",
       "project": "AniCraft",
@@ -2276,6 +2287,11 @@
     ],
     "posts": [
       {
+        "num": "13",
+        "title": "PhotoCraft now shows how big a JPEG will be before you save it",
+        "url": "https://ashokramsi.hashnode.dev/photocraft-jpeg-file-size"
+      },
+      {
         "num": "12",
         "title": "A per file pixel budget for images inside EMF and WMF files",
         "url": "https://ashokramsi.hashnode.dev/vectorcraft-bitmap-budget"
@@ -2294,17 +2310,12 @@
         "num": "09",
         "title": "Biome said a method never used this, but its default parameter did",
         "url": "https://ashokramsi.hashnode.dev/biome-this-in-parameter-defaults"
-      },
-      {
-        "num": "08",
-        "title": "How one bad timezone string could stop Rerun's scheduler",
-        "url": "https://ashokramsi.hashnode.dev/rerun-timezone-routines"
       }
     ],
-    "total": 12
+    "total": 13
   },
   "calendar": {
-    "total": 1253,
+    "total": 1268,
     "weeks": [
       [
         {
@@ -4621,9 +4632,15 @@
         },
         {
           "date": "2026-12-03",
-          "count": 5,
+          "count": 15,
           "level": 1,
           "weekday": 4
+        },
+        {
+          "date": "2026-12-04",
+          "count": 5,
+          "level": 1,
+          "weekday": 5
         }
       ]
     ]
