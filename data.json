@@ -54,11 +54,11 @@
       "name": "Pull Shark",
       "tier": "x2",
       "earned": "2026-11-05",
-      "note": "22 merged pull requests (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze with quarkusio/quarkus#57866); silver at 128",
+      "note": "30 merged pull requests (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze with quarkusio/quarkus#57866); silver at 128",
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 29,
+      "count": 30,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -66,20 +66,25 @@
     },
     {
       "name": "Pair Extraordinaire",
-      "tier": "",
-      "earned": "2026-10-31",
-      "note": "a co-authored commit on a merged pull request (JuliaLang/julia#64230)",
-      "image": "assets/badges/pair-extraordinaire.png?v=7a73146861",
+      "tier": "x2",
+      "earned": "2026-12-07",
+      "note": "17 merged pull requests with co-authored commits (first tier 2026-10-31 with JuliaLang/julia#64230; bronze first seen 2026-12-07); silver at 24",
+      "image": "assets/badges/pair-extraordinaire.png?v=0615418692",
       "url": "https://github.com/ashokram-si?achievement=pair-extraordinaire&tab=achievements",
       "unlocked_by": "JuliaLang/julia#64230",
-      "count": 1,
-      "level": 1,
-      "next": 10,
+      "count": 17,
+      "level": 2,
+      "next": 24,
       "unit": "co-authored PRs",
       "tiers": 4
     }
   ],
   "shipped_to": [
+    {
+      "name": "AnythingLLM",
+      "repo": "Mintplex-Labs/anything-llm",
+      "logo": "Mintplex-Labs"
+    },
     {
       "name": "memos",
       "repo": "usememos/memos",
@@ -460,8 +465,8 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Pull requests opened": "86",
-    "Merged": "28",
-    "Under review": "51",
+    "Merged": "29",
+    "Under review": "49",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -495,12 +500,12 @@
       "name": "AnythingLLM",
       "repo": "Mintplex-Labs/anything-llm",
       "prs": 1,
-      "merged": 0,
+      "merged": 1,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "link": "https://github.com/Mintplex-Labs/anything-llm/commits?author=ashokram-si",
+      "state": "merged",
       "logo": "Mintplex-Labs"
     },
     {
@@ -604,7 +609,7 @@
       "repo": "tursodatabase/turso",
       "prs": 8,
       "merged": 2,
-      "closed": 2,
+      "closed": 3,
       "features": 1,
       "comments": 0,
       "link": "https://github.com/tursodatabase/turso/commits?author=ashokram-si",
@@ -966,7 +971,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "Mintplex-Labs",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-11-28",
@@ -1219,7 +1224,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "tursodatabase",
-      "status": "IN REVIEW"
+      "status": "CLOSED"
     },
     {
       "date": "2026-11-11",
@@ -2287,6 +2292,16 @@
     ],
     "posts": [
       {
+        "num": "15",
+        "title": "Gradient presets in VectorCraft that keep your gradient's placement",
+        "url": "https://ashokramsi.hashnode.dev/vectorcraft-gradient-presets"
+      },
+      {
+        "num": "14",
+        "title": "EffectCraft can now render Targa (.tga) image sequences",
+        "url": "https://ashokramsi.hashnode.dev/effectcraft-targa-export"
+      },
+      {
         "num": "13",
         "title": "PhotoCraft now shows how big a JPEG will be before you save it",
         "url": "https://ashokramsi.hashnode.dev/photocraft-jpeg-file-size"
@@ -2300,67 +2315,13 @@
         "num": "11",
         "title": "Why CADCraft's SVG import ignored the transform on a shape",
         "url": "https://ashokramsi.hashnode.dev/cadcraft-svg-shape-transform"
-      },
-      {
-        "num": "10",
-        "title": "Why Biome called the selectedcontent element unknown",
-        "url": "https://ashokramsi.hashnode.dev/biome-selectedcontent"
-      },
-      {
-        "num": "09",
-        "title": "Biome said a method never used this, but its default parameter did",
-        "url": "https://ashokramsi.hashnode.dev/biome-this-in-parameter-defaults"
       }
     ],
-    "total": 13
+    "total": 15
   },
   "calendar": {
-    "total": 1268,
+    "total": 1293,
     "weeks": [
-      [
-        {
-          "date": "2025-11-30",
-          "count": 0,
-          "level": 0,
-          "weekday": 0
-        },
-        {
-          "date": "2025-12-01",
-          "count": 0,
-          "level": 0,
-          "weekday": 1
-        },
-        {
-          "date": "2025-12-02",
-          "count": 0,
-          "level": 0,
-          "weekday": 2
-        },
-        {
-          "date": "2025-12-03",
-          "count": 0,
-          "level": 0,
-          "weekday": 3
-        },
-        {
-          "date": "2025-12-04",
-          "count": 0,
-          "level": 0,
-          "weekday": 4
-        },
-        {
-          "date": "2025-12-05",
-          "count": 0,
-          "level": 0,
-          "weekday": 5
-        },
-        {
-          "date": "2025-12-06",
-          "count": 0,
-          "level": 0,
-          "weekday": 6
-        }
-      ],
       [
         {
           "date": "2025-12-07",
@@ -4638,9 +4599,29 @@
         },
         {
           "date": "2026-12-04",
-          "count": 5,
+          "count": 8,
           "level": 1,
           "weekday": 5
+        },
+        {
+          "date": "2026-12-05",
+          "count": 7,
+          "level": 1,
+          "weekday": 6
+        }
+      ],
+      [
+        {
+          "date": "2026-12-06",
+          "count": 9,
+          "level": 1,
+          "weekday": 0
+        },
+        {
+          "date": "2026-12-07",
+          "count": 6,
+          "level": 1,
+          "weekday": 1
         }
       ]
     ]
