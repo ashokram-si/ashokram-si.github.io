@@ -2292,6 +2292,16 @@
     ],
     "posts": [
       {
+        "num": "17",
+        "title": "A missing movie in SoundCraft now shows as offline, and its path stays put",
+        "url": "https://ashokramsi.hashnode.dev/soundcraft-missing-movie"
+      },
+      {
+        "num": "16",
+        "title": "A refused MIDI file still left tracks behind in SoundCraft",
+        "url": "https://ashokramsi.hashnode.dev/soundcraft-midi-check"
+      },
+      {
         "num": "15",
         "title": "Gradient presets in VectorCraft that keep your gradient's placement",
         "url": "https://ashokramsi.hashnode.dev/vectorcraft-gradient-presets"
@@ -2305,22 +2315,12 @@
         "num": "13",
         "title": "PhotoCraft now shows how big a JPEG will be before you save it",
         "url": "https://ashokramsi.hashnode.dev/photocraft-jpeg-file-size"
-      },
-      {
-        "num": "12",
-        "title": "A per file pixel budget for images inside EMF and WMF files",
-        "url": "https://ashokramsi.hashnode.dev/vectorcraft-bitmap-budget"
-      },
-      {
-        "num": "11",
-        "title": "Why CADCraft's SVG import ignored the transform on a shape",
-        "url": "https://ashokramsi.hashnode.dev/cadcraft-svg-shape-transform"
       }
     ],
-    "total": 15
+    "total": 17
   },
   "calendar": {
-    "total": 1297,
+    "total": 1304,
     "weeks": [
       [
         {
@@ -4619,9 +4619,15 @@
         },
         {
           "date": "2026-12-07",
-          "count": 10,
+          "count": 13,
           "level": 1,
           "weekday": 1
+        },
+        {
+          "date": "2026-12-08",
+          "count": 4,
+          "level": 1,
+          "weekday": 2
         }
       ]
     ]
