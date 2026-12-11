@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 60
+      "count": 61
     },
     {
       "name": "C++",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 30,
+      "count": 31,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -131,6 +131,11 @@
       "logo": "storytold-vectorcraft"
     },
     {
+      "name": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "logo": "storytold-designcraft"
+    },
+    {
       "name": "EffectCraft",
       "repo": "storytold/effectcraft",
       "logo": "storytold-effectcraft"
@@ -139,11 +144,6 @@
       "name": "PhotoCraft",
       "repo": "storytold/photocraft",
       "logo": "storytold-photocraft"
-    },
-    {
-      "name": "DesignCraft",
-      "repo": "storytold/designcraft",
-      "logo": "storytold-designcraft"
     },
     {
       "name": "Grafana",
@@ -180,12 +180,12 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 60,
+      "prs": 61,
       "projects": [
         {
           "name": "Turso",
           "repo": "tursodatabase/turso",
-          "prs": 8,
+          "prs": 9,
           "logo": "tursodatabase"
         },
         {
@@ -464,14 +464,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "86",
-    "Merged": "29",
+    "Pull requests opened": "87",
+    "Merged": "30",
     "Under review": "49",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "Turso",
+      "repo": "tursodatabase/turso",
+      "prs": 9,
+      "merged": 2,
+      "closed": 3,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/tursodatabase/turso/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "tursodatabase"
+    },
     {
       "name": "AniCraft",
       "repo": "storytold/anicraft",
@@ -605,18 +617,6 @@
       "logo": "storytold-gridcraft"
     },
     {
-      "name": "Turso",
-      "repo": "tursodatabase/turso",
-      "prs": 8,
-      "merged": 2,
-      "closed": 3,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/tursodatabase/turso/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "tursodatabase"
-    },
-    {
       "name": "Biome",
       "repo": "biomejs/biome",
       "prs": 4,
@@ -740,7 +740,7 @@
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
       "prs": 3,
-      "merged": 1,
+      "merged": 2,
       "closed": 0,
       "features": 3,
       "comments": 0,
@@ -918,6 +918,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-08",
+      "project": "Turso",
+      "what": "A Rust app using Turso crashed with exit code 134 when a query panicked, because dropping its statement panicked a second time on the poisoned lock; statements and connections now drop and close after such a panic, so the error reaches the caller; the reporter confirmed the fix with their reproduction",
+      "url": "https://github.com/tursodatabase/turso/pull/13401",
+      "ref": "tursodatabase/turso#13401",
+      "kind": "pr",
+      "feature": false,
+      "logo": "tursodatabase",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-03",
       "project": "AniCraft",
@@ -1565,7 +1576,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "storytold-designcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-10-28",
@@ -2292,6 +2303,11 @@
     ],
     "posts": [
       {
+        "num": "18",
+        "title": "Why spell check kept turning itself back on in WordCraft",
+        "url": "https://ashokramsi.hashnode.dev/wordcraft-spelling-setting"
+      },
+      {
         "num": "17",
         "title": "A missing movie in SoundCraft now shows as offline, and its path stays put",
         "url": "https://ashokramsi.hashnode.dev/soundcraft-missing-movie"
@@ -2310,17 +2326,12 @@
         "num": "14",
         "title": "EffectCraft can now render Targa (.tga) image sequences",
         "url": "https://ashokramsi.hashnode.dev/effectcraft-targa-export"
-      },
-      {
-        "num": "13",
-        "title": "PhotoCraft now shows how big a JPEG will be before you save it",
-        "url": "https://ashokramsi.hashnode.dev/photocraft-jpeg-file-size"
       }
     ],
-    "total": 17
+    "total": 18
   },
   "calendar": {
-    "total": 1304,
+    "total": 1327,
     "weeks": [
       [
         {
@@ -4367,25 +4378,25 @@
         },
         {
           "date": "2026-10-28",
-          "count": 88,
+          "count": 91,
           "level": 4,
           "weekday": 3
         },
         {
           "date": "2026-10-29",
-          "count": 31,
+          "count": 35,
           "level": 2,
           "weekday": 4
         },
         {
           "date": "2026-10-30",
-          "count": 70,
+          "count": 71,
           "level": 4,
           "weekday": 5
         },
         {
           "date": "2026-10-31",
-          "count": 21,
+          "count": 22,
           "level": 2,
           "weekday": 6
         }
@@ -4399,7 +4410,7 @@
         },
         {
           "date": "2026-11-02",
-          "count": 35,
+          "count": 36,
           "level": 2,
           "weekday": 1
         },
@@ -4417,13 +4428,13 @@
         },
         {
           "date": "2026-11-05",
-          "count": 26,
+          "count": 27,
           "level": 2,
           "weekday": 4
         },
         {
           "date": "2026-11-06",
-          "count": 64,
+          "count": 65,
           "level": 4,
           "weekday": 5
         },
@@ -4437,7 +4448,7 @@
       [
         {
           "date": "2026-11-08",
-          "count": 8,
+          "count": 9,
           "level": 1,
           "weekday": 0
         },
@@ -4467,7 +4478,7 @@
         },
         {
           "date": "2026-11-13",
-          "count": 45,
+          "count": 46,
           "level": 3,
           "weekday": 5
         },
@@ -4625,9 +4636,27 @@
         },
         {
           "date": "2026-12-08",
-          "count": 4,
+          "count": 12,
           "level": 1,
           "weekday": 2
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0,
+          "level": 0,
+          "weekday": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0,
+          "level": 0,
+          "weekday": 4
+        },
+        {
+          "date": "2026-12-11",
+          "count": 1,
+          "level": 1,
+          "weekday": 5
         }
       ]
     ]
