@@ -26,7 +26,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "count": 13
+      "count": 16
     },
     {
       "name": "AI tooling",
@@ -335,12 +335,12 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "prs": 13,
+      "prs": 16,
       "projects": [
         {
           "name": "Plane",
           "repo": "makeplane/plane",
-          "prs": 7,
+          "prs": 10,
           "logo": "makeplane"
         },
         {
@@ -474,14 +474,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "88",
+    "Pull requests opened": "91",
     "Merged": "34",
-    "Under review": "45",
+    "Under review": "48",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "Plane",
+      "repo": "makeplane/plane",
+      "prs": 10,
+      "merged": 2,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/makeplane/plane/graphs/contributors",
+      "state": "listed",
+      "logo": "makeplane"
+    },
     {
       "name": "Turso",
       "repo": "tursodatabase/turso",
@@ -565,18 +577,6 @@
       "link": "https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "TryGhost"
-    },
-    {
-      "name": "Plane",
-      "repo": "makeplane/plane",
-      "prs": 7,
-      "merged": 2,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/makeplane/plane/graphs/contributors",
-      "state": "listed",
-      "logo": "makeplane"
     },
     {
       "name": "Meltano",
@@ -928,6 +928,39 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "what": "\"Mark all as read\" in the inbox with Subscribed (or more than one type) selected marked every notification in the workspace read; it now applies the same type filter as the list, and the Subscribed list no longer shows work items assigned to you; found by reading the code, reported and fixed",
+      "url": "https://github.com/makeplane/plane/pull/10618",
+      "ref": "makeplane/plane#10618",
+      "kind": "pr",
+      "feature": false,
+      "logo": "makeplane",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "what": "The Favorites sidebar replaced the whole app with an error page when a favorite pointed at something deleted or no longer visible; it now shows such a favorite and lets you remove it; found by reading the code, reported and fixed",
+      "url": "https://github.com/makeplane/plane/pull/10617",
+      "ref": "makeplane/plane#10617",
+      "kind": "pr",
+      "feature": false,
+      "logo": "makeplane",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "what": "Deleting a cycle or module removed only your own favorite of it, leaving other members a favorite of something gone; it now removes everyone's; found by reading the code, reported and fixed",
+      "url": "https://github.com/makeplane/plane/pull/10616",
+      "ref": "makeplane/plane#10616",
+      "kind": "pr",
+      "feature": false,
+      "logo": "makeplane",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-08",
       "project": "Turso",
@@ -2352,7 +2385,7 @@
     "total": 19
   },
   "calendar": {
-    "total": 1347,
+    "total": 1359,
     "weeks": [
       [
         {
@@ -4681,7 +4714,7 @@
         },
         {
           "date": "2026-12-12",
-          "count": 7,
+          "count": 19,
           "level": 1,
           "weekday": 6
         }
