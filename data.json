@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 61
+      "count": 62
     },
     {
       "name": "C++",
@@ -190,7 +190,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 61,
+      "prs": 62,
       "projects": [
         {
           "name": "Turso",
@@ -217,6 +217,12 @@
           "logo": "biomejs"
         },
         {
+          "name": "VectorCraft",
+          "repo": "storytold/vectorcraft",
+          "prs": 4,
+          "logo": "storytold-vectorcraft"
+        },
+        {
           "name": "AniCraft",
           "repo": "storytold/anicraft",
           "prs": 3,
@@ -233,12 +239,6 @@
           "repo": "storytold/designcraft",
           "prs": 3,
           "logo": "storytold-designcraft"
-        },
-        {
-          "name": "VectorCraft",
-          "repo": "storytold/vectorcraft",
-          "prs": 3,
-          "logo": "storytold-vectorcraft"
         },
         {
           "name": "WordCraft",
@@ -474,8 +474,8 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "87",
-    "Merged": "33",
+    "Pull requests opened": "88",
+    "Merged": "34",
     "Under review": "45",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
@@ -718,8 +718,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/storytold/figcraft/graphs/contributors",
-      "state": "listed",
+      "link": "https://github.com/storytold/figcraft/commits?author=ashokram-si",
+      "state": "merged",
       "logo": "storytold-figcraft"
     },
     {
@@ -737,8 +737,8 @@
     {
       "name": "VectorCraft",
       "repo": "storytold/vectorcraft",
-      "prs": 3,
-      "merged": 3,
+      "prs": 4,
+      "merged": 4,
       "closed": 0,
       "features": 2,
       "comments": 1,
@@ -1578,6 +1578,17 @@
       "status": "IN REVIEW"
     },
     {
+      "date": "2026-10-29",
+      "project": "VectorCraft",
+      "what": "Added my real name to the project's contributors list (contributors/people.toml), so the About window credits me by name and not only by username",
+      "url": "https://github.com/storytold/vectorcraft/pull/4627",
+      "ref": "storytold/vectorcraft#4627",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-vectorcraft",
+      "status": "MERGED"
+    },
+    {
       "date": "2026-10-28",
       "project": "DesignCraft",
       "what": "Cmd-click with the Selection tool selects the object behind; each further click goes one deeper and wraps back to the front",
@@ -2341,7 +2352,7 @@
     "total": 19
   },
   "calendar": {
-    "total": 1341,
+    "total": 1347,
     "weeks": [
       [
         {
@@ -4670,7 +4681,7 @@
         },
         {
           "date": "2026-12-12",
-          "count": 1,
+          "count": 7,
           "level": 1,
           "weekday": 6
         }
