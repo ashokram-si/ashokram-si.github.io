@@ -26,7 +26,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "count": 16
+      "count": 17
     },
     {
       "name": "AI tooling",
@@ -335,12 +335,12 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "prs": 16,
+      "prs": 17,
       "projects": [
         {
           "name": "Plane",
           "repo": "makeplane/plane",
-          "prs": 10,
+          "prs": 11,
           "logo": "makeplane"
         },
         {
@@ -474,9 +474,9 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "91",
+    "Pull requests opened": "92",
     "Merged": "34",
-    "Under review": "48",
+    "Under review": "49",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -485,7 +485,7 @@
     {
       "name": "Plane",
       "repo": "makeplane/plane",
-      "prs": 10,
+      "prs": 11,
       "merged": 2,
       "closed": 0,
       "features": 1,
@@ -928,6 +928,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "what": "A snoozed notification never came back to the inbox after its snooze time and stayed under Snoozed for good; it now returns when the time passes, within a minute in an open inbox, and the unread count and \"Mark all as read\" follow the same rule; found by reading the code, reported and fixed",
+      "url": "https://github.com/makeplane/plane/pull/10619",
+      "ref": "makeplane/plane#10619",
+      "kind": "pr",
+      "feature": false,
+      "logo": "makeplane",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-12",
       "project": "Plane",
@@ -2385,7 +2396,7 @@
     "total": 19
   },
   "calendar": {
-    "total": 1359,
+    "total": 1364,
     "weeks": [
       [
         {
@@ -4714,8 +4725,8 @@
         },
         {
           "date": "2026-12-12",
-          "count": 19,
-          "level": 1,
+          "count": 24,
+          "level": 2,
           "weekday": 6
         }
       ]
