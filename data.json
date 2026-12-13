@@ -2368,6 +2368,11 @@
     ],
     "posts": [
       {
+        "num": "20",
+        "title": "DesignCraft now shows where the pages of a spread meet",
+        "url": "https://ashokramsi.hashnode.dev/designcraft-spread-spine"
+      },
+      {
         "num": "19",
         "title": "Mouse side buttons (4 and 5) now pan the canvas in FigCraft",
         "url": "https://ashokramsi.hashnode.dev/figcraft-mouse-side-buttons"
@@ -2386,62 +2391,13 @@
         "num": "16",
         "title": "A refused MIDI file still left tracks behind in SoundCraft",
         "url": "https://ashokramsi.hashnode.dev/soundcraft-midi-check"
-      },
-      {
-        "num": "15",
-        "title": "Gradient presets in VectorCraft that keep your gradient's placement",
-        "url": "https://ashokramsi.hashnode.dev/vectorcraft-gradient-presets"
       }
     ],
-    "total": 19
+    "total": 20
   },
   "calendar": {
-    "total": 1374,
+    "total": 1379,
     "weeks": [
-      [
-        {
-          "date": "2025-12-07",
-          "count": 0,
-          "level": 0,
-          "weekday": 0
-        },
-        {
-          "date": "2025-12-08",
-          "count": 0,
-          "level": 0,
-          "weekday": 1
-        },
-        {
-          "date": "2025-12-09",
-          "count": 0,
-          "level": 0,
-          "weekday": 2
-        },
-        {
-          "date": "2025-12-10",
-          "count": 0,
-          "level": 0,
-          "weekday": 3
-        },
-        {
-          "date": "2025-12-11",
-          "count": 0,
-          "level": 0,
-          "weekday": 4
-        },
-        {
-          "date": "2025-12-12",
-          "count": 0,
-          "level": 0,
-          "weekday": 5
-        },
-        {
-          "date": "2025-12-13",
-          "count": 0,
-          "level": 0,
-          "weekday": 6
-        }
-      ],
       [
         {
           "date": "2025-12-14",
@@ -4725,9 +4681,17 @@
         },
         {
           "date": "2026-12-12",
-          "count": 34,
+          "count": 37,
           "level": 2,
           "weekday": 6
+        }
+      ],
+      [
+        {
+          "date": "2026-12-13",
+          "count": 2,
+          "level": 1,
+          "weekday": 0
         }
       ]
     ]
