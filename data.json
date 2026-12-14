@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 34,
+      "count": 35,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -475,8 +475,8 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Pull requests opened": "92",
-    "Merged": "34",
-    "Under review": "49",
+    "Merged": "35",
+    "Under review": "48",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -798,12 +798,12 @@
       "name": "PhotoCraft",
       "repo": "storytold/photocraft",
       "prs": 2,
-      "merged": 1,
+      "merged": 2,
       "closed": 0,
       "features": 1,
       "comments": 0,
-      "link": "https://github.com/storytold/photocraft/commits?author=ashokram-si",
-      "state": "merged",
+      "link": "https://github.com/storytold/photocraft/graphs/contributors",
+      "state": "listed",
       "logo": "storytold-photocraft"
     },
     {
@@ -1740,7 +1740,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-photocraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-10-25",
@@ -2368,6 +2368,11 @@
     ],
     "posts": [
       {
+        "num": "21",
+        "title": "Shape Size in EffectCraft gets a Constrain Proportions chain",
+        "url": "https://ashokramsi.hashnode.dev/effectcraft-constrain-proportions"
+      },
+      {
         "num": "20",
         "title": "DesignCraft now shows where the pages of a spread meet",
         "url": "https://ashokramsi.hashnode.dev/designcraft-spread-spine"
@@ -2386,17 +2391,12 @@
         "num": "17",
         "title": "A missing movie in SoundCraft now shows as offline, and its path stays put",
         "url": "https://ashokramsi.hashnode.dev/soundcraft-missing-movie"
-      },
-      {
-        "num": "16",
-        "title": "A refused MIDI file still left tracks behind in SoundCraft",
-        "url": "https://ashokramsi.hashnode.dev/soundcraft-midi-check"
       }
     ],
-    "total": 20
+    "total": 21
   },
   "calendar": {
-    "total": 1385,
+    "total": 1388,
     "weeks": [
       [
         {
@@ -4695,7 +4695,7 @@
         },
         {
           "date": "2026-12-14",
-          "count": 1,
+          "count": 4,
           "level": 1,
           "weekday": 1
         }
