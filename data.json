@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 35,
+      "count": 36,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -84,6 +84,11 @@
       "name": "AnythingLLM",
       "repo": "Mintplex-Labs/anything-llm",
       "logo": "Mintplex-Labs"
+    },
+    {
+      "name": "craft-libs",
+      "repo": "storytold/craft-libs",
+      "logo": "storytold"
     },
     {
       "name": "memos",
@@ -475,8 +480,8 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Pull requests opened": "92",
-    "Merged": "35",
-    "Under review": "48",
+    "Merged": "36",
+    "Under review": "47",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -546,12 +551,12 @@
       "name": "craft-libs",
       "repo": "storytold/craft-libs",
       "prs": 1,
-      "merged": 0,
+      "merged": 1,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/storytold/craft-libs/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "link": "https://github.com/storytold/craft-libs/graphs/contributors",
+      "state": "listed",
       "logo": "storytold"
     },
     {
@@ -1047,7 +1052,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-11-27",
@@ -2368,6 +2373,11 @@
     ],
     "posts": [
       {
+        "num": "22",
+        "title": "VectorCraft's View menu now reaches all 25 saved views",
+        "url": "https://ashokramsi.hashnode.dev/vectorcraft-saved-views"
+      },
+      {
         "num": "21",
         "title": "Shape Size in EffectCraft gets a Constrain Proportions chain",
         "url": "https://ashokramsi.hashnode.dev/effectcraft-constrain-proportions"
@@ -2386,17 +2396,12 @@
         "num": "18",
         "title": "Why spell check kept turning itself back on in WordCraft",
         "url": "https://ashokramsi.hashnode.dev/wordcraft-spelling-setting"
-      },
-      {
-        "num": "17",
-        "title": "A missing movie in SoundCraft now shows as offline, and its path stays put",
-        "url": "https://ashokramsi.hashnode.dev/soundcraft-missing-movie"
       }
     ],
-    "total": 21
+    "total": 22
   },
   "calendar": {
-    "total": 1388,
+    "total": 1398,
     "weeks": [
       [
         {
@@ -4593,7 +4598,7 @@
         },
         {
           "date": "2026-11-28",
-          "count": 27,
+          "count": 30,
           "level": 2,
           "weekday": 6
         }
@@ -4601,7 +4606,7 @@
       [
         {
           "date": "2026-11-29",
-          "count": 33,
+          "count": 35,
           "level": 2,
           "weekday": 0
         },
@@ -4675,7 +4680,7 @@
         },
         {
           "date": "2026-12-11",
-          "count": 14,
+          "count": 15,
           "level": 1,
           "weekday": 5
         },
@@ -4695,9 +4700,21 @@
         },
         {
           "date": "2026-12-14",
-          "count": 4,
+          "count": 7,
           "level": 1,
           "weekday": 1
+        },
+        {
+          "date": "2026-12-15",
+          "count": 1,
+          "level": 1,
+          "weekday": 2
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0,
+          "level": 0,
+          "weekday": 3
         }
       ]
     ]
