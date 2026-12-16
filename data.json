@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 63
+      "count": 64
     },
     {
       "name": "C++",
@@ -195,7 +195,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 63,
+      "prs": 64,
       "projects": [
         {
           "name": "Turso",
@@ -222,6 +222,12 @@
           "logo": "biomejs"
         },
         {
+          "name": "CADCraft",
+          "repo": "storytold/cadcraft",
+          "prs": 4,
+          "logo": "storytold-cadcraft"
+        },
+        {
           "name": "VectorCraft",
           "repo": "storytold/vectorcraft",
           "prs": 4,
@@ -238,12 +244,6 @@
           "repo": "storytold/anicraft",
           "prs": 3,
           "logo": "storytold-anicraft"
-        },
-        {
-          "name": "CADCraft",
-          "repo": "storytold/cadcraft",
-          "prs": 3,
-          "logo": "storytold-cadcraft"
         },
         {
           "name": "DesignCraft",
@@ -479,14 +479,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "93",
+    "Pull requests opened": "94",
     "Merged": "36",
-    "Under review": "48",
+    "Under review": "49",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "prs": 4,
+      "merged": 1,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/cadcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-cadcraft"
+    },
     {
       "name": "WordCraft",
       "repo": "storytold/wordcraft",
@@ -678,18 +690,6 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
-    },
-    {
-      "name": "CADCraft",
-      "repo": "storytold/cadcraft",
-      "prs": 3,
-      "merged": 1,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/cadcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-cadcraft"
     },
     {
       "name": "PdfCraft",
@@ -933,6 +933,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-16",
+      "project": "CADCraft",
+      "what": "CADCraft was still built on an older copy of its shared craft-libs code; this moves every craft-libs crate to the current version, so the rounded corners work and recent DWG save and SVG fixes reach the app",
+      "url": "https://github.com/storytold/cadcraft/pull/4217",
+      "ref": "storytold/cadcraft#4217",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-16",
       "project": "WordCraft",
@@ -2412,7 +2423,7 @@
     "total": 22
   },
   "calendar": {
-    "total": 1404,
+    "total": 1414,
     "weeks": [
       [
         {
@@ -4723,7 +4734,7 @@
         },
         {
           "date": "2026-12-16",
-          "count": 6,
+          "count": 16,
           "level": 1,
           "weekday": 3
         }
