@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 62
+      "count": 63
     },
     {
       "name": "C++",
@@ -195,7 +195,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 62,
+      "prs": 63,
       "projects": [
         {
           "name": "Turso",
@@ -228,6 +228,12 @@
           "logo": "storytold-vectorcraft"
         },
         {
+          "name": "WordCraft",
+          "repo": "storytold/wordcraft",
+          "prs": 4,
+          "logo": "storytold-wordcraft"
+        },
+        {
           "name": "AniCraft",
           "repo": "storytold/anicraft",
           "prs": 3,
@@ -244,12 +250,6 @@
           "repo": "storytold/designcraft",
           "prs": 3,
           "logo": "storytold-designcraft"
-        },
-        {
-          "name": "WordCraft",
-          "repo": "storytold/wordcraft",
-          "prs": 3,
-          "logo": "storytold-wordcraft"
         },
         {
           "name": "Craft Launcher",
@@ -479,14 +479,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "92",
+    "Pull requests opened": "93",
     "Merged": "36",
-    "Under review": "47",
+    "Under review": "48",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "WordCraft",
+      "repo": "storytold/wordcraft",
+      "prs": 4,
+      "merged": 1,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-wordcraft"
+    },
     {
       "name": "Plane",
       "repo": "makeplane/plane",
@@ -594,18 +606,6 @@
       "link": "https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "meltano"
-    },
-    {
-      "name": "WordCraft",
-      "repo": "storytold/wordcraft",
-      "prs": 3,
-      "merged": 1,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-wordcraft"
     },
     {
       "name": "LightCraft",
@@ -933,6 +933,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-16",
+      "project": "WordCraft",
+      "what": "Read Mode slid back a column at a time as the window repainted, because the reading size was also set during the layout's measuring pass, which has less room; the column you turned to now stays put",
+      "url": "https://github.com/storytold/wordcraft/pull/11139",
+      "ref": "storytold/wordcraft#11139",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-wordcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-12",
       "project": "Plane",
@@ -2401,7 +2412,7 @@
     "total": 22
   },
   "calendar": {
-    "total": 1398,
+    "total": 1404,
     "weeks": [
       [
         {
@@ -4712,8 +4723,8 @@
         },
         {
           "date": "2026-12-16",
-          "count": 0,
-          "level": 0,
+          "count": 6,
+          "level": 1,
           "weekday": 3
         }
       ]
