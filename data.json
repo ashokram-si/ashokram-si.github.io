@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 4
+      "count": 5
     },
     {
       "name": "JavaScript",
@@ -375,6 +375,31 @@
       ]
     },
     {
+      "name": "Go",
+      "logo": "assets/lang/go-original.svg",
+      "prs": 5,
+      "projects": [
+        {
+          "name": "memos",
+          "repo": "usememos/memos",
+          "prs": 3,
+          "logo": "usememos"
+        },
+        {
+          "name": "Hugo",
+          "repo": "gohugoio/hugo",
+          "prs": 1,
+          "logo": "gohugoio"
+        },
+        {
+          "name": "qq",
+          "repo": "JFryy/qq",
+          "prs": 1,
+          "logo": null
+        }
+      ]
+    },
+    {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
       "prs": 4,
@@ -390,25 +415,6 @@
           "repo": "langgenius/dify",
           "prs": 1,
           "logo": "langgenius"
-        }
-      ]
-    },
-    {
-      "name": "Go",
-      "logo": "assets/lang/go-original.svg",
-      "prs": 4,
-      "projects": [
-        {
-          "name": "memos",
-          "repo": "usememos/memos",
-          "prs": 3,
-          "logo": "usememos"
-        },
-        {
-          "name": "Hugo",
-          "repo": "gohugoio/hugo",
-          "prs": 1,
-          "logo": "gohugoio"
         }
       ]
     },
@@ -479,14 +485,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "94",
+    "Pull requests opened": "95",
     "Merged": "36",
-    "Under review": "48",
+    "Under review": "49",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "qq",
+      "repo": "JFryy/qq",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/JFryy/qq/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": null
+    },
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
@@ -933,6 +951,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-17",
+      "project": "qq",
+      "what": "Data sent through gron and back came out changed: keys with dots were split into nested objects and quoted values such as \"1.10\" or \"007\" turned into numbers; both now read back exactly as written",
+      "url": "https://github.com/JFryy/qq/pull/127",
+      "ref": "JFryy/qq#127",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-16",
       "project": "CADCraft",
@@ -2395,6 +2424,11 @@
     ],
     "posts": [
       {
+        "num": "23",
+        "title": "A very long recording in SoundCraft now lands whole, across several files",
+        "url": "https://ashokramsi.hashnode.dev/soundcraft-long-takes"
+      },
+      {
         "num": "22",
         "title": "VectorCraft's View menu now reaches all 25 saved views",
         "url": "https://ashokramsi.hashnode.dev/vectorcraft-saved-views"
@@ -2413,17 +2447,12 @@
         "num": "19",
         "title": "Mouse side buttons (4 and 5) now pan the canvas in FigCraft",
         "url": "https://ashokramsi.hashnode.dev/figcraft-mouse-side-buttons"
-      },
-      {
-        "num": "18",
-        "title": "Why spell check kept turning itself back on in WordCraft",
-        "url": "https://ashokramsi.hashnode.dev/wordcraft-spelling-setting"
       }
     ],
-    "total": 22
+    "total": 23
   },
   "calendar": {
-    "total": 1432,
+    "total": 1438,
     "weeks": [
       [
         {
@@ -4734,9 +4763,15 @@
         },
         {
           "date": "2026-12-16",
-          "count": 34,
+          "count": 36,
           "level": 2,
           "weekday": 3
+        },
+        {
+          "date": "2026-12-17",
+          "count": 4,
+          "level": 1,
+          "weekday": 4
         }
       ]
     ]
