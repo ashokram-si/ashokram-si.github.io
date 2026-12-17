@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 66
+      "count": 69
     },
     {
       "name": "C++",
@@ -195,7 +195,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 66,
+      "prs": 69,
       "projects": [
         {
           "name": "Turso",
@@ -214,6 +214,12 @@
           "repo": "storytold/cadcraft",
           "prs": 6,
           "logo": "storytold-cadcraft"
+        },
+        {
+          "name": "AniCraft",
+          "repo": "storytold/anicraft",
+          "prs": 5,
+          "logo": "storytold-anicraft"
         },
         {
           "name": "SoundCraft",
@@ -240,10 +246,10 @@
           "logo": "storytold-wordcraft"
         },
         {
-          "name": "AniCraft",
-          "repo": "storytold/anicraft",
+          "name": "DeckCraft",
+          "repo": "storytold/deckcraft",
           "prs": 3,
-          "logo": "storytold-anicraft"
+          "logo": "storytold-deckcraft"
         },
         {
           "name": "DesignCraft",
@@ -256,12 +262,6 @@
           "repo": "storytold/craft-launcher",
           "prs": 2,
           "logo": "storytold-craft-launcher"
-        },
-        {
-          "name": "DeckCraft",
-          "repo": "storytold/deckcraft",
-          "prs": 2,
-          "logo": "storytold-deckcraft"
         },
         {
           "name": "EffectCraft",
@@ -485,14 +485,38 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "97",
+    "Pull requests opened": "100",
     "Merged": "36",
-    "Under review": "51",
+    "Under review": "54",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "AniCraft",
+      "repo": "storytold/anicraft",
+      "prs": 5,
+      "merged": 0,
+      "closed": 0,
+      "features": 4,
+      "comments": 0,
+      "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "storytold-anicraft"
+    },
+    {
+      "name": "DeckCraft",
+      "repo": "storytold/deckcraft",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 3,
+      "comments": 0,
+      "link": "https://github.com/storytold/deckcraft/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "storytold-deckcraft"
+    },
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
@@ -552,18 +576,6 @@
       "link": "https://github.com/tursodatabase/turso/commits?author=ashokram-si",
       "state": "merged",
       "logo": "tursodatabase"
-    },
-    {
-      "name": "AniCraft",
-      "repo": "storytold/anicraft",
-      "prs": 3,
-      "merged": 0,
-      "closed": 0,
-      "features": 3,
-      "comments": 0,
-      "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "storytold-anicraft"
     },
     {
       "name": "Dify",
@@ -782,18 +794,6 @@
       "logo": "storytold-designcraft"
     },
     {
-      "name": "DeckCraft",
-      "repo": "storytold/deckcraft",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/deckcraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "storytold-deckcraft"
-    },
-    {
       "name": "Grafana",
       "repo": "grafana/grafana",
       "prs": 3,
@@ -951,6 +951,39 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-17",
+      "project": "AniCraft",
+      "what": "A duplicated scene or symbol now plays like the original when it uses layer parenting or bones: parented layers follow the copy's own layers, and posing the copy's bones moves the copy",
+      "url": "https://github.com/storytold/anicraft/pull/929",
+      "ref": "storytold/anicraft#929",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "DeckCraft",
+      "what": "all 22 artistic picture effects, up from 7: pencil sketch, chalk, marker, paint, watercolor, glass, mosaic and more, saved in the file and kept clean around transparent edges",
+      "url": "https://github.com/storytold/deckcraft/pull/3079",
+      "ref": "storytold/deckcraft#3079",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-deckcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "AniCraft",
+      "what": "export and publish frames as JPEG, one image or a folder of frames, with a Quality setting; a see-through stage colour stays its colour instead of turning black",
+      "url": "https://github.com/storytold/anicraft/pull/926",
+      "ref": "storytold/anicraft#926",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-17",
       "project": "CADCraft",
@@ -2474,7 +2507,7 @@
     "total": 23
   },
   "calendar": {
-    "total": 1453,
+    "total": 1469,
     "weeks": [
       [
         {
@@ -4791,8 +4824,8 @@
         },
         {
           "date": "2026-12-17",
-          "count": 19,
-          "level": 1,
+          "count": 35,
+          "level": 2,
           "weekday": 4
         }
       ]
