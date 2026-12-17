@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 69
+      "count": 70
     },
     {
       "name": "C++",
@@ -195,7 +195,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 69,
+      "prs": 70,
       "projects": [
         {
           "name": "Turso",
@@ -258,6 +258,12 @@
           "logo": "storytold-designcraft"
         },
         {
+          "name": "LightCraft",
+          "repo": "storytold/lightcraft",
+          "prs": 3,
+          "logo": "storytold-lightcraft"
+        },
+        {
           "name": "Craft Launcher",
           "repo": "storytold/craft-launcher",
           "prs": 2,
@@ -280,12 +286,6 @@
           "repo": "storytold/gridcraft",
           "prs": 2,
           "logo": "storytold-gridcraft"
-        },
-        {
-          "name": "LightCraft",
-          "repo": "storytold/lightcraft",
-          "prs": 2,
-          "logo": "storytold-lightcraft"
         },
         {
           "name": "PhotoCraft",
@@ -485,14 +485,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "100",
+    "Pull requests opened": "101",
     "Merged": "36",
-    "Under review": "54",
+    "Under review": "55",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "storytold-lightcraft"
+    },
     {
       "name": "AniCraft",
       "repo": "storytold/anicraft",
@@ -648,18 +660,6 @@
       "link": "https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "meltano"
-    },
-    {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "storytold-lightcraft"
     },
     {
       "name": "GridCraft",
@@ -951,6 +951,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-17",
+      "project": "LightCraft",
+      "what": "Reduce motion now also turns off the scroll bounce: a trackpad or touch scroll stops at the edge of a panel or list instead of pulling past it and springing back",
+      "url": "https://github.com/storytold/lightcraft/pull/6017",
+      "ref": "storytold/lightcraft#6017",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-lightcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-17",
       "project": "AniCraft",
@@ -2507,7 +2518,7 @@
     "total": 23
   },
   "calendar": {
-    "total": 1472,
+    "total": 1476,
     "weeks": [
       [
         {
@@ -4824,8 +4835,8 @@
         },
         {
           "date": "2026-12-17",
-          "count": 38,
-          "level": 2,
+          "count": 42,
+          "level": 3,
           "weekday": 4
         }
       ]
