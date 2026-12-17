@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 64
+      "count": 66
     },
     {
       "name": "C++",
@@ -195,7 +195,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 64,
+      "prs": 66,
       "projects": [
         {
           "name": "Turso",
@@ -210,6 +210,12 @@
           "logo": "oxc-project"
         },
         {
+          "name": "CADCraft",
+          "repo": "storytold/cadcraft",
+          "prs": 6,
+          "logo": "storytold-cadcraft"
+        },
+        {
           "name": "SoundCraft",
           "repo": "storytold/soundcraft",
           "prs": 5,
@@ -220,12 +226,6 @@
           "repo": "biomejs/biome",
           "prs": 4,
           "logo": "biomejs"
-        },
-        {
-          "name": "CADCraft",
-          "repo": "storytold/cadcraft",
-          "prs": 4,
-          "logo": "storytold-cadcraft"
         },
         {
           "name": "VectorCraft",
@@ -485,14 +485,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "95",
+    "Pull requests opened": "97",
     "Merged": "36",
-    "Under review": "49",
+    "Under review": "51",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "prs": 6,
+      "merged": 1,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/cadcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-cadcraft"
+    },
     {
       "name": "qq",
       "repo": "JFryy/qq",
@@ -504,18 +516,6 @@
       "link": "https://github.com/JFryy/qq/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": null
-    },
-    {
-      "name": "CADCraft",
-      "repo": "storytold/cadcraft",
-      "prs": 4,
-      "merged": 1,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/cadcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-cadcraft"
     },
     {
       "name": "WordCraft",
@@ -951,6 +951,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-17",
+      "project": "CADCraft",
+      "what": "Long multiline text saved as DWG could reopen with \"^J\" printed in it where a line break fell on the 250th character; the text is now cut so each line break stays whole",
+      "url": "https://github.com/storytold/cadcraft/pull/4279",
+      "ref": "storytold/cadcraft#4279",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "CADCraft",
+      "what": "A line break saved from AutoCAD in multiline text (^M^J) came back as a stray \"^M\" drawn in the text after one save; the carriage return is now read and written the way AutoCAD writes it, in DXF and DWG",
+      "url": "https://github.com/storytold/cadcraft/pull/4275",
+      "ref": "storytold/cadcraft#4275",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-17",
       "project": "qq",
@@ -2452,7 +2474,7 @@
     "total": 23
   },
   "calendar": {
-    "total": 1438,
+    "total": 1453,
     "weeks": [
       [
         {
@@ -4769,7 +4791,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 4,
+          "count": 19,
           "level": 1,
           "weekday": 4
         }
