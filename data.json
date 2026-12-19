@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 37,
+      "count": 38,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -80,6 +80,11 @@
     }
   ],
   "shipped_to": [
+    {
+      "name": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "logo": "storytold-cadcraft"
+    },
     {
       "name": "WordCraft",
       "repo": "storytold/wordcraft",
@@ -129,11 +134,6 @@
       "name": "FigCraft",
       "repo": "storytold/figcraft",
       "logo": "storytold-figcraft"
-    },
-    {
-      "name": "CADCraft",
-      "repo": "storytold/cadcraft",
-      "logo": "storytold-cadcraft"
     },
     {
       "name": "SoundCraft",
@@ -486,8 +486,8 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Pull requests opened": "101",
-    "Merged": "37",
-    "Under review": "54",
+    "Merged": "38",
+    "Under review": "53",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
@@ -533,7 +533,7 @@
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
       "prs": 6,
-      "merged": 1,
+      "merged": 2,
       "closed": 0,
       "features": 1,
       "comments": 0,
@@ -621,8 +621,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/storytold/craft-libs/commits?author=ashokram-si",
-      "state": "merged",
+      "link": "https://github.com/storytold/craft-libs/graphs/contributors",
+      "state": "listed",
       "logo": "storytold"
     },
     {
@@ -1004,7 +1004,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-17",
@@ -2518,7 +2518,7 @@
     "total": 23
   },
   "calendar": {
-    "total": 1482,
+    "total": 1488,
     "weeks": [
       [
         {
@@ -4835,15 +4835,21 @@
         },
         {
           "date": "2026-12-17",
-          "count": 45,
+          "count": 46,
           "level": 3,
           "weekday": 4
         },
         {
           "date": "2026-12-18",
-          "count": 2,
+          "count": 5,
           "level": 1,
           "weekday": 5
+        },
+        {
+          "date": "2026-12-19",
+          "count": 2,
+          "level": 1,
+          "weekday": 6
         }
       ]
     ]
