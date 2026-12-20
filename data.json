@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 70
+      "count": 71
     },
     {
       "name": "C++",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 38,
+      "count": 40,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -195,7 +195,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 70,
+      "prs": 71,
       "projects": [
         {
           "name": "Turso",
@@ -204,16 +204,16 @@
           "logo": "tursodatabase"
         },
         {
+          "name": "CADCraft",
+          "repo": "storytold/cadcraft",
+          "prs": 7,
+          "logo": "storytold-cadcraft"
+        },
+        {
           "name": "oxc",
           "repo": "oxc-project/oxc",
           "prs": 7,
           "logo": "oxc-project"
-        },
-        {
-          "name": "CADCraft",
-          "repo": "storytold/cadcraft",
-          "prs": 6,
-          "logo": "storytold-cadcraft"
         },
         {
           "name": "AniCraft",
@@ -485,14 +485,26 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
-    "Pull requests opened": "101",
-    "Merged": "38",
-    "Under review": "53",
+    "Pull requests opened": "102",
+    "Merged": "40",
+    "Under review": "52",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50"
   },
   "contributing_to": [
+    {
+      "name": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "prs": 7,
+      "merged": 4,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/cadcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-cadcraft"
+    },
     {
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
@@ -528,18 +540,6 @@
       "link": "https://github.com/storytold/deckcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-deckcraft"
-    },
-    {
-      "name": "CADCraft",
-      "repo": "storytold/cadcraft",
-      "prs": 6,
-      "merged": 2,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/cadcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-cadcraft"
     },
     {
       "name": "qq",
@@ -952,6 +952,17 @@
   ],
   "contributions": [
     {
+      "date": "2026-12-20",
+      "project": "CADCraft",
+      "what": "On macOS, roundtrip --update-baseline replaced a file, or wrote the baseline where the next run couldn't read it, when the baseline path went through a file with . or .., because macOS realpath accepts them",
+      "url": "https://github.com/storytold/cadcraft/pull/4405",
+      "ref": "storytold/cadcraft#4405",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
+    {
       "date": "2026-12-17",
       "project": "LightCraft",
       "what": "Reduce motion now also turns off the scroll bounce: a trackpad or touch scroll stops at the edge of a panel or list instead of pulling past it and springing back",
@@ -1015,7 +1026,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-17",
@@ -1565,7 +1576,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-11-06",
@@ -2518,52 +2529,8 @@
     "total": 23
   },
   "calendar": {
-    "total": 1495,
+    "total": 1518,
     "weeks": [
-      [
-        {
-          "date": "2025-12-14",
-          "count": 0,
-          "level": 0,
-          "weekday": 0
-        },
-        {
-          "date": "2025-12-15",
-          "count": 0,
-          "level": 0,
-          "weekday": 1
-        },
-        {
-          "date": "2025-12-16",
-          "count": 0,
-          "level": 0,
-          "weekday": 2
-        },
-        {
-          "date": "2025-12-17",
-          "count": 0,
-          "level": 0,
-          "weekday": 3
-        },
-        {
-          "date": "2025-12-18",
-          "count": 0,
-          "level": 0,
-          "weekday": 4
-        },
-        {
-          "date": "2025-12-19",
-          "count": 0,
-          "level": 0,
-          "weekday": 5
-        },
-        {
-          "date": "2025-12-20",
-          "count": 0,
-          "level": 0,
-          "weekday": 6
-        }
-      ],
       [
         {
           "date": "2025-12-21",
@@ -4577,13 +4544,13 @@
         },
         {
           "date": "2026-11-06",
-          "count": 65,
+          "count": 67,
           "level": 4,
           "weekday": 5
         },
         {
           "date": "2026-11-07",
-          "count": 10,
+          "count": 12,
           "level": 1,
           "weekday": 6
         }
@@ -4597,19 +4564,19 @@
         },
         {
           "date": "2026-11-09",
-          "count": 4,
+          "count": 6,
           "level": 1,
           "weekday": 1
         },
         {
           "date": "2026-11-10",
-          "count": 10,
+          "count": 11,
           "level": 1,
           "weekday": 2
         },
         {
           "date": "2026-11-11",
-          "count": 78,
+          "count": 81,
           "level": 4,
           "weekday": 3
         },
@@ -4621,7 +4588,7 @@
         },
         {
           "date": "2026-11-13",
-          "count": 46,
+          "count": 48,
           "level": 3,
           "weekday": 5
         },
@@ -4647,7 +4614,7 @@
         },
         {
           "date": "2026-11-17",
-          "count": 39,
+          "count": 40,
           "level": 2,
           "weekday": 2
         },
@@ -4803,7 +4770,7 @@
         },
         {
           "date": "2026-12-12",
-          "count": 37,
+          "count": 38,
           "level": 2,
           "weekday": 6
         }
@@ -4835,7 +4802,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 46,
+          "count": 47,
           "level": 3,
           "weekday": 4
         },
@@ -4847,9 +4814,17 @@
         },
         {
           "date": "2026-12-19",
-          "count": 9,
+          "count": 11,
           "level": 1,
           "weekday": 6
+        }
+      ],
+      [
+        {
+          "date": "2026-12-20",
+          "count": 6,
+          "level": 1,
+          "weekday": 0
         }
       ]
     ]
