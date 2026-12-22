@@ -1,12 +1,14 @@
-// Pull requests: status filter tabs + paginated table (stacked cards on phones), opening on
-// the merged ones. State lives in the URL hash, e.g. #prs?status=all&page=2, so views are
-// shareable and the back button works.
+// Status filter tabs + a paginated table (stacked cards on phones), for the pull requests, the
+// features I built and the issues I filed. State lives in the URL hash under the section's id,
+// e.g. #prs?status=all&page=2, so views are shareable and the back button works.
 import { $, $$, h, external, newTabNote, logoTile } from './util.js';
 
 const PAGE_SIZE = 10;
-const STATUS_ORDER = ['MERGED', 'IN REVIEW', 'AWAITING MAINTAINERS', 'CLOSED'];
+const STATUS_ORDER = ['MERGED', 'RESOLVED', 'OPEN', 'IN REVIEW', 'AWAITING MAINTAINERS', 'CLOSED'];
 const STATUS_CLASS = {
   'MERGED': 'merged',
+  'RESOLVED': 'merged',
+  'OPEN': 'review',
   'IN REVIEW': 'review',
   'AWAITING MAINTAINERS': 'awaiting',
   'CLOSED': 'closed',
@@ -20,16 +22,18 @@ const breakable = (ref) => String(ref || '').split(/([/#])/).flatMap((part) => {
   if (part === '#') return [document.createElement('wbr'), '#'];
   return part ? [part] : [];
 });
-const typeOf = (c) => (c.feature ? 'FEATURE' : c.kind === 'comment' ? 'INVESTIGATION' : 'BUG FIX');
+const typeOf = (c) => (c.feature ? 'FEATURE' : c.kind === 'comment' ? 'INVESTIGATION' : c.kind === 'issue' ? 'BUG' : 'BUG FIX');
 
 /**
- * @param {HTMLElement} root  the #prs section
- * @param {object[]} contributions  data.contributions
+ * @param {HTMLElement} root  the section; its id names the table in the URL hash
+ * @param {object[]} contributions  data.contributions, or issues in the same shape
  * @param {object} opts
  * @param {(item:object, name:string)=>{logo:string|null, monogram:string}} opts.resolveProject
  * @param {boolean} opts.animate  GSAP available and motion allowed
+ * @param {string} [opts.open]  the tab it opens on: 'merged' unless given
  */
-export function createPrTable(root, contributions, { resolveProject, animate }) {
+export function createPrTable(root, contributions, { resolveProject, animate, open = 'merged' }) {
+  const key = root.id;
   const gsap = window.gsap;
   // Newest first; for equal dates, later entries in data.json come first.
   const items = (contributions || [])
@@ -43,8 +47,8 @@ export function createPrTable(root, contributions, { resolveProject, animate }) 
     ...statuses.map((s) => ({ key: slug(s), status: s, label: sentence(s), count: items.filter((c) => c.status === s).length })),
   ];
   const validKeys = new Set(tabsDef.map((t) => t.key));
-  // Opens on the merged pull requests when there are any; All and the other statuses are a tab away.
-  const defaultKey = validKeys.has('merged') ? 'merged' : 'all';
+  // All and the other statuses are a tab away.
+  const defaultKey = validKeys.has(open) ? open : 'all';
 
   const tablist = $('.prt-tabs', root);
   const panel = $('.prt-panel', root);
@@ -59,8 +63,8 @@ export function createPrTable(root, contributions, { resolveProject, animate }) 
     type: 'button',
     role: 'tab',
     class: 'prt-tab mono',
-    id: `prs-tab-${t.key}`,
-    'aria-controls': 'prs-panel',
+    id: `${key}-tab-${t.key}`,
+    'aria-controls': `${key}-panel`,
     'aria-selected': 'false',
     tabindex: '-1',
     'data-key': t.key,
@@ -111,9 +115,9 @@ export function createPrTable(root, contributions, { resolveProject, animate }) 
   }
 
   function readHash() {
-    const m = /^#prs(?:\?(.*))?$/.exec(location.hash);
-    if (!m) return null;
-    const p = new URLSearchParams(m[1] || '');
+    const [id, query] = location.hash.slice(1).split('?');
+    if (id !== key) return null;
+    const p = new URLSearchParams(query || '');
     return { status: p.get('status') || defaultKey, page: p.get('page') || 1 };
   }
 
@@ -121,7 +125,7 @@ export function createPrTable(root, contributions, { resolveProject, animate }) 
     const p = new URLSearchParams();
     if (state.status !== defaultKey) p.set('status', state.status);
     if (state.page > 1) p.set('page', String(state.page));
-    const hash = `#prs${p.toString() ? `?${p}` : ''}`;
+    const hash = `#${key}${p.toString() ? `?${p}` : ''}`;
     if (location.hash !== hash) history.pushState(null, '', hash);
   }
 
@@ -143,6 +147,9 @@ export function createPrTable(root, contributions, { resolveProject, animate }) 
           h('span', { class: 'prt-proj__name', text: c.project }))),
       h('td', { class: 'prt-what', role: 'cell' },
         h('p', { class: 'prt-what__text', title: c.what, text: c.what }),
+        // The pull request of mine that fixes an issue I filed.
+        c.fix ? h('p', { class: 'prt-fix mono' }, `${c.fix.merged ? 'fixed' : 'fix in review'}: `,
+          h('a', { class: 'prt-ref', ...external(c.fix.url) }, breakable(c.fix.ref), newTabNote())) : null,
         typeTag(' type--inline')),
       h('td', { class: 'prt-type', role: 'cell' }, typeTag()),
       h('td', { class: 'prt-link', role: 'cell' },
@@ -161,7 +168,7 @@ export function createPrTable(root, contributions, { resolveProject, animate }) 
       t.setAttribute('aria-selected', String(on));
       t.tabIndex = on ? 0 : -1;
     });
-    panel.setAttribute('aria-labelledby', `prs-tab-${state.status}`);
+    panel.setAttribute('aria-labelledby', `${key}-tab-${state.status}`);
 
     const list = filtered();
     const start = (state.page - 1) * PAGE_SIZE;

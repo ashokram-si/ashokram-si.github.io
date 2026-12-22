@@ -77,10 +77,12 @@
         <li><a href="#contributor"><span>04</span>contributor</a></li>
         <li><a href="#languages"><span>05</span>languages</a></li>
         <li><a href="#prs"><span>06</span>pull requests</a></li>
-        <li><a href="#following"><span>07</span>following</a></li>
-        <li><a href="#writing"><span>08</span>writing</a></li>
-        <li><a href="#security"><span>09</span>security</a></li>
-        <li><a href="#how"><span>10</span>how I work</a></li>
+        <li><a href="#features"><span>07</span>features</a></li>
+        <li><a href="#issues"><span>08</span>issues</a></li>
+        <li><a href="#following"><span>09</span>following</a></li>
+        <li><a href="#writing"><span>10</span>writing</a></li>
+        <li><a href="#security"><span>11</span>security</a></li>
+        <li><a href="#how"><span>12</span>how I work</a></li>
         <li class="nav__links-gh"><a data-bind-href="profile" href="#" target="_blank" rel="noopener">GitHub profile<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
       </ol>
     </nav>
@@ -243,7 +245,7 @@
           <h2 class="sec-head__title" id="prs-title">Pull requests</h2>
           <div class="sec-head__rule" aria-hidden="true"><span class="mono" data-count="contributions"></span></div>
         </div>
-        <div class="prt-tabs" role="tablist" aria-label="Filter by status"></div>
+        <div class="prt-tabs" role="tablist" aria-label="Filter pull requests by status"></div>
         <div class="prt-panel" id="prs-panel" role="tabpanel">
           <table class="prt" role="table">
             <caption class="sr-only">Pull requests and other contributions, newest first</caption>
@@ -267,11 +269,75 @@
       </div>
     </section>
 
-    <!-- 07 / PROJECTS I FOLLOW -->
+    <!-- 07 / FEATURES I BUILT -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="sec-head">
+          <p class="sec-head__idx mono"><span>07</span> // git log --grep=feature</p>
+          <h2 class="sec-head__title" id="features-title">Features I built</h2>
+          <div class="sec-head__rule" aria-hidden="true"><span class="mono" data-count="features"></span></div>
+        </div>
+        <div class="prt-tabs" role="tablist" aria-label="Filter features by status"></div>
+        <div class="prt-panel" id="features-panel" role="tabpanel">
+          <table class="prt" role="table">
+            <caption class="sr-only">Features I built, newest first</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th class="c-proj" role="columnheader" scope="col">Project</th>
+                <th class="c-what" role="columnheader" scope="col">What it does</th>
+                <th class="c-type" role="columnheader" scope="col">Type</th>
+                <th class="c-link" role="columnheader" scope="col">Link</th>
+                <th class="c-status" role="columnheader" scope="col">Status</th>
+                <th class="c-date" role="columnheader" scope="col">Date</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup"></tbody>
+          </table>
+        </div>
+        <div class="prt-foot">
+          <p class="prt-count mono" aria-live="polite"></p>
+          <nav class="pager" aria-label="Features pages" hidden></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / ISSUES I FILED -->
+    <section class="section" id="issues" aria-labelledby="issues-title">
+      <div class="container">
+        <div class="sec-head">
+          <p class="sec-head__idx mono"><span>08</span> // issues --author=me</p>
+          <h2 class="sec-head__title" id="issues-title">Issues I filed</h2>
+          <div class="sec-head__rule" aria-hidden="true"><span class="mono" data-count="issues"></span></div>
+        </div>
+        <div class="prt-tabs" role="tablist" aria-label="Filter issues by status"></div>
+        <div class="prt-panel" id="issues-panel" role="tabpanel">
+          <table class="prt" role="table">
+            <caption class="sr-only">Issues I filed, newest first</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th class="c-proj" role="columnheader" scope="col">Project</th>
+                <th class="c-what" role="columnheader" scope="col">Issue</th>
+                <th class="c-type" role="columnheader" scope="col">Type</th>
+                <th class="c-link" role="columnheader" scope="col">Link</th>
+                <th class="c-status" role="columnheader" scope="col">Status</th>
+                <th class="c-date" role="columnheader" scope="col">Date</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup"></tbody>
+          </table>
+        </div>
+        <div class="prt-foot">
+          <p class="prt-count mono" aria-live="polite"></p>
+          <nav class="pager" aria-label="Issues pages" hidden></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 / PROJECTS I FOLLOW -->
     <section class="section" id="following" aria-labelledby="following-title">
       <div class="container">
         <div class="sec-head">
-          <p class="sec-head__idx mono"><span>07</span> // watching</p>
+          <p class="sec-head__idx mono"><span>09</span> // watching</p>
           <h2 class="sec-head__title" id="following-title">Projects I follow</h2>
           <div class="sec-head__rule" aria-hidden="true"><span class="mono" data-count="interests"></span></div>
         </div>
@@ -281,11 +347,11 @@
       </div>
     </section>
 
-    <!-- 08 / WRITING -->
+    <!-- 10 / WRITING -->
     <section class="section" id="writing" aria-labelledby="writing-title">
       <div class="container">
         <div class="sec-head">
-          <p class="sec-head__idx mono"><span>08</span> // writing</p>
+          <p class="sec-head__idx mono"><span>10</span> // writing</p>
           <h2 class="sec-head__title" id="writing-title">Writing</h2>
           <div class="sec-head__rule" aria-hidden="true"><span class="mono" data-count="posts"></span></div>
         </div>
@@ -296,11 +362,11 @@
       </div>
     </section>
 
-    <!-- 09 / SECURITY RESEARCH -->
+    <!-- 11 / SECURITY RESEARCH -->
     <section class="section" id="security" aria-labelledby="security-title">
       <div class="container">
         <div class="sec-head">
-          <p class="sec-head__idx mono"><span>09</span> // security</p>
+          <p class="sec-head__idx mono"><span>11</span> // security</p>
           <h2 class="sec-head__title" id="security-title">Security research</h2>
           <div class="sec-head__rule" aria-hidden="true"><span class="mono" data-count="security"></span></div>
         </div>
@@ -323,11 +389,11 @@
       </div>
     </section>
 
-    <!-- 10 / HOW I WORK -->
+    <!-- 12 / HOW I WORK -->
     <section class="section section--band" id="how" aria-labelledby="how-title">
       <div class="container">
         <div class="sec-head">
-          <p class="sec-head__idx mono"><span>10</span> // method</p>
+          <p class="sec-head__idx mono"><span>12</span> // method</p>
           <h2 class="sec-head__title" id="how-title">How I work</h2>
           <div class="sec-head__rule" aria-hidden="true"></div>
         </div>

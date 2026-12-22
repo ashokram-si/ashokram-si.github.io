@@ -487,10 +487,12 @@
   "stats": {
     "Pull requests opened": "102",
     "Merged": "40",
-    "Under review": "52",
+    "Under review": "51",
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
-    "Projects I contribute to": "50"
+    "Projects I contribute to": "50",
+    "Features built": "24",
+    "Issues filed": "47"
   },
   "contributing_to": [
     {
@@ -666,7 +668,7 @@
       "repo": "storytold/gridcraft",
       "prs": 2,
       "merged": 0,
-      "closed": 0,
+      "closed": 1,
       "features": 0,
       "comments": 0,
       "link": "https://github.com/storytold/gridcraft/pulls?q=is%3Apr+author%3Aashokram-si",
@@ -987,7 +989,7 @@
     {
       "date": "2026-12-17",
       "project": "DeckCraft",
-      "what": "all 22 artistic picture effects, up from 7: pencil sketch, chalk, marker, paint, watercolor, glass, mosaic and more, saved in the file and kept clean around transparent edges",
+      "what": "All 22 artistic picture effects, up from 7: pencil sketch, chalk, marker, paint, watercolor, glass, mosaic and more, saved in the file and kept clean around transparent edges",
       "url": "https://github.com/storytold/deckcraft/pull/3079",
       "ref": "storytold/deckcraft#3079",
       "kind": "pr",
@@ -998,7 +1000,7 @@
     {
       "date": "2026-12-17",
       "project": "AniCraft",
-      "what": "export and publish frames as JPEG, one image or a folder of frames, with a Quality setting; a see-through stage colour stays its colour instead of turning black",
+      "what": "Export and publish frames as JPEG, one image or a folder of frames, with a Quality setting; a see-through stage colour stays its colour instead of turning black",
       "url": "https://github.com/storytold/anicraft/pull/926",
       "ref": "storytold/anicraft#926",
       "kind": "pr",
@@ -1130,7 +1132,7 @@
     {
       "date": "2026-12-01",
       "project": "AniCraft",
-      "what": "a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule (size, frame rate, length, file size and content) and naming each one it breaks",
+      "what": "A Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule (size, frame rate, length, file size and content) and naming each one it breaks",
       "url": "https://github.com/storytold/anicraft/pull/803",
       "ref": "storytold/anicraft#803",
       "kind": "pr",
@@ -1141,7 +1143,7 @@
     {
       "date": "2026-12-01",
       "project": "AniCraft",
-      "what": "video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and the colour detail, so a video meets an upload site's rules without a second encode",
+      "what": "Video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and the colour detail, so a video meets an upload site's rules without a second encode",
       "url": "https://github.com/storytold/anicraft/pull/801",
       "ref": "storytold/anicraft#801",
       "kind": "pr",
@@ -1284,7 +1286,7 @@
     {
       "date": "2026-11-24",
       "project": "Plane",
-      "what": "self hosted Plane allowed a fixed 300 static file requests per IP per minute, so normal page loads could fail with HTTP 429; the web and admin limits are now set with WEB_ASSET_RATE_LIMIT and ADMIN_ASSET_RATE_LIMIT (default 300)",
+      "what": "Self hosted Plane allowed a fixed 300 static file requests per IP per minute, so normal page loads could fail with HTTP 429; the web and admin limits are now set with WEB_ASSET_RATE_LIMIT and ADMIN_ASSET_RATE_LIMIT (default 300)",
       "url": "https://github.com/makeplane/plane/pull/10385",
       "ref": "makeplane/plane#10385",
       "kind": "pr",
@@ -1339,7 +1341,7 @@
     {
       "date": "2026-11-23",
       "project": "LightCraft",
-      "what": "the Print dialog could only write a PDF; it now prints the pages as JPEG files for a lab or a client, one per page at the print resolution and quality, with the colour profile embedded",
+      "what": "The Print dialog could only write a PDF; it now prints the pages as JPEG files for a lab or a client, one per page at the print resolution and quality, with the colour profile embedded",
       "url": "https://github.com/storytold/lightcraft/pull/4676",
       "ref": "storytold/lightcraft#4676",
       "kind": "pr",
@@ -1361,7 +1363,7 @@
     {
       "date": "2026-11-18",
       "project": "Turso",
-      "what": "tursopg dropped nothing and reported success for DROP TYPE IF EXISTS int4; built-in types are now refused with PostgreSQL's 2BP01, and a missing type reports 42704",
+      "what": "Tursopg dropped nothing and reported success for DROP TYPE IF EXISTS int4; built-in types are now refused with PostgreSQL's 2BP01, and a missing type reports 42704",
       "url": "https://github.com/tursodatabase/turso/pull/12026",
       "ref": "tursodatabase/turso#12026",
       "kind": "pr",
@@ -1416,7 +1418,7 @@
     {
       "date": "2026-11-11",
       "project": "Turso",
-      "what": "tursopg read '\\x0aff'::bytea as the bytes of the text and refused text in a bytea column; bytea now reads PostgreSQL's hex and escape input formats, with its error messages and codes",
+      "what": "Tursopg read '\\x0aff'::bytea as the bytes of the text and refused text in a bytea column; bytea now reads PostgreSQL's hex and escape input formats, with its error messages and codes",
       "url": "https://github.com/tursodatabase/turso/pull/11708",
       "ref": "tursodatabase/turso#11708",
       "kind": "pr",
@@ -1702,7 +1704,7 @@
     {
       "date": "2026-10-30",
       "project": "SoundCraft",
-      "what": "the macOS menu bar shows each command's keyboard shortcut, from the same table as the in-window menus; pressed shortcuts still go through the app's own key handling, so text fields and dialogs keep their keys",
+      "what": "The macOS menu bar shows each command's keyboard shortcut, from the same table as the in-window menus; pressed shortcuts still go through the app's own key handling, so text fields and dialogs keep their keys",
       "url": "https://github.com/storytold/soundcraft/pull/1203",
       "ref": "storytold/soundcraft#1203",
       "kind": "pr",
@@ -1713,7 +1715,7 @@
     {
       "date": "2026-10-30",
       "project": "DesignCraft",
-      "what": "the window title names the open document, with a dot while it has unsaved changes, so a host running the web build can tell which file a drop opened; also shown in the taskbar and window switcher",
+      "what": "The window title names the open document, with a dot while it has unsaved changes, so a host running the web build can tell which file a drop opened; also shown in the taskbar and window switcher",
       "url": "https://github.com/storytold/designcraft/pull/2030",
       "ref": "storytold/designcraft#2030",
       "kind": "pr",
@@ -1724,7 +1726,7 @@
     {
       "date": "2026-10-30",
       "project": "DeckCraft",
-      "what": "the window title names the open presentation, with a dot while it has unsaved changes, so a host running the web build can tell which file a drop opened; also shown in the taskbar and window switcher",
+      "what": "The window title names the open presentation, with a dot while it has unsaved changes, so a host running the web build can tell which file a drop opened; also shown in the taskbar and window switcher",
       "url": "https://github.com/storytold/deckcraft/pull/1566",
       "ref": "storytold/deckcraft#1566",
       "kind": "pr",
@@ -1779,7 +1781,7 @@
     {
       "date": "2026-10-28",
       "project": "EffectCraft",
-      "what": "a shape's Rectangle and Ellipse Size get the Constrain Proportions chain, off by default",
+      "what": "A shape's Rectangle and Ellipse Size get the Constrain Proportions chain, off by default",
       "url": "https://github.com/storytold/effectcraft/pull/2550",
       "ref": "storytold/effectcraft#2550",
       "kind": "pr",
@@ -1790,7 +1792,7 @@
     {
       "date": "2026-10-28",
       "project": "DeckCraft",
-      "what": "the Reuse Slides picker shows a thumbnail of each slide beside its title",
+      "what": "The Reuse Slides picker shows a thumbnail of each slide beside its title",
       "url": "https://github.com/storytold/deckcraft/pull/1485",
       "ref": "storytold/deckcraft#1485",
       "kind": "pr",
@@ -1834,7 +1836,7 @@
     {
       "date": "2026-10-28",
       "project": "DesignCraft",
-      "what": "a spine line where the pages of a spread meet, screen-only, hidden with the other guides and in preview modes",
+      "what": "A spine line where the pages of a spread meet, screen-only, hidden with the other guides and in preview modes",
       "url": "https://github.com/storytold/designcraft/pull/1936",
       "ref": "storytold/designcraft#1936",
       "kind": "pr",
@@ -1944,7 +1946,7 @@
     {
       "date": "2026-10-26",
       "project": "EffectCraft",
-      "what": "the Render Queue now writes Targa (.tga) image sequences: 24-bit RGB, or 32-bit with straight or premultiplied alpha, with every frame checked byte for byte against the PNG output and read back through EffectCraft's own importer",
+      "what": "The Render Queue now writes Targa (.tga) image sequences: 24-bit RGB, or 32-bit with straight or premultiplied alpha, with every frame checked byte for byte against the PNG output and read back through EffectCraft's own importer",
       "url": "https://github.com/storytold/effectcraft/pull/2476",
       "ref": "storytold/effectcraft#2476",
       "kind": "pr",
@@ -1955,7 +1957,7 @@
     {
       "date": "2026-10-26",
       "project": "VectorCraft",
-      "what": "saved views completed: all 25 views are now listed in the View menu (only 10 were), Edit Views opens a proper rename/delete list as one undo step, and views from a file are checked when it opens",
+      "what": "Saved views completed: all 25 views are now listed in the View menu (only 10 were), Edit Views opens a proper rename/delete list as one undo step, and views from a file are checked when it opens",
       "url": "https://github.com/storytold/vectorcraft/pull/4247",
       "ref": "storytold/vectorcraft#4247",
       "kind": "pr",
@@ -1983,7 +1985,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-gridcraft",
-      "status": "IN REVIEW"
+      "status": "CLOSED"
     },
     {
       "date": "2026-10-26",
@@ -2043,7 +2045,7 @@
     {
       "date": "2026-10-27",
       "project": "Burn",
-      "what": "average pooling gets dilation, threaded the same way as max pooling through every layer and the gradient, so the ONNX importer can lower dilated AveragePool",
+      "what": "Average pooling gets dilation, threaded the same way as max pooling through every layer and the gradient, so the ONNX importer can lower dilated AveragePool",
       "url": "https://github.com/tracel-ai/burn/pull/6235",
       "ref": "tracel-ai/burn#6235",
       "kind": "pr",
@@ -2083,6 +2085,723 @@
       "feature": false,
       "logo": "vectordotdev",
       "status": "IN REVIEW"
+    }
+  ],
+  "issues": [
+    {
+      "date": "2026-12-20",
+      "project": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "what": "roundtrip --update-baseline replaces a file on macOS when the path goes through it with . or ..",
+      "url": "https://github.com/storytold/cadcraft/issues/4400",
+      "ref": "storytold/cadcraft#4400",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/cadcraft#4405",
+        "url": "https://github.com/storytold/cadcraft/pull/4405",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "what": "DXF export: stencilcraft-dxf's export isn't used by the app and disagrees with the shared writer",
+      "url": "https://github.com/storytold/stencilcraft/issues/300",
+      "ref": "storytold/stencilcraft#300",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold-stencilcraft"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "DeckCraft",
+      "repo": "storytold/deckcraft",
+      "what": "Artistic effects: a cut-out picture shows the colour hidden under its clear pixels",
+      "url": "https://github.com/storytold/deckcraft/issues/3078",
+      "ref": "storytold/deckcraft#3078",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold-deckcraft"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "DeckCraft",
+      "repo": "storytold/deckcraft",
+      "what": "Picture Format: add the other 15 artistic effects",
+      "url": "https://github.com/storytold/deckcraft/issues/3077",
+      "ref": "storytold/deckcraft#3077",
+      "kind": "issue",
+      "feature": true,
+      "fix": {
+        "ref": "storytold/deckcraft#3079",
+        "url": "https://github.com/storytold/deckcraft/pull/3079",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-deckcraft"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "craft-libs",
+      "repo": "storytold/craft-libs",
+      "what": "DWG read: a carriage return alone in MTEXT comes back as a paragraph break",
+      "url": "https://github.com/storytold/craft-libs/issues/9660",
+      "ref": "storytold/craft-libs#9660",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "what": "DWG save: a line break at the 250th character of MTEXT reopens as the text \"^J\"",
+      "url": "https://github.com/storytold/cadcraft/issues/4276",
+      "ref": "storytold/cadcraft#4276",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/cadcraft#4279",
+        "url": "https://github.com/storytold/cadcraft/pull/4279",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "AniCraft",
+      "repo": "storytold/anicraft",
+      "what": "Break Apart Symbol to Layers: a layer parented inside the symbol stops following and drifts",
+      "url": "https://github.com/storytold/anicraft/issues/928",
+      "ref": "storytold/anicraft#928",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold-anicraft"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "AniCraft",
+      "repo": "storytold/anicraft",
+      "what": "Duplicate Scene: parented layers draw in the wrong place, and bones in the copy move nothing",
+      "url": "https://github.com/storytold/anicraft/issues/927",
+      "ref": "storytold/anicraft#927",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/anicraft#929",
+        "url": "https://github.com/storytold/anicraft/pull/929",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-anicraft"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "AniCraft",
+      "repo": "storytold/anicraft",
+      "what": "Publish and export frames as JPEG",
+      "url": "https://github.com/storytold/anicraft/issues/925",
+      "ref": "storytold/anicraft#925",
+      "kind": "issue",
+      "feature": true,
+      "fix": {
+        "ref": "storytold/anicraft#926",
+        "url": "https://github.com/storytold/anicraft/pull/926",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-anicraft"
+    },
+    {
+      "date": "2026-12-16",
+      "project": "WordCraft",
+      "repo": "storytold/wordcraft",
+      "what": "Read Mode slides back a column at a time while it repaints",
+      "url": "https://github.com/storytold/wordcraft/issues/11138",
+      "ref": "storytold/wordcraft#11138",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/wordcraft#11139",
+        "url": "https://github.com/storytold/wordcraft/pull/11139",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "storytold-wordcraft"
+    },
+    {
+      "date": "2026-12-16",
+      "project": "craft-libs",
+      "repo": "storytold/craft-libs",
+      "what": "craft-svg: a shape sized in vw, vh, rem or Q is dropped without a note",
+      "url": "https://github.com/storytold/craft-libs/issues/9373",
+      "ref": "storytold/craft-libs#9373",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold"
+    },
+    {
+      "date": "2026-12-16",
+      "project": "craft-libs",
+      "repo": "storytold/craft-libs",
+      "what": "craft-svg: a length in mm, cm, in, pt or pc isn't converted to user units",
+      "url": "https://github.com/storytold/craft-libs/issues/9369",
+      "ref": "storytold/craft-libs#9369",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold"
+    },
+    {
+      "date": "2026-12-16",
+      "project": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "what": "SVG import: a closed path with a cubic closes to the wrong point, or not at all",
+      "url": "https://github.com/storytold/cadcraft/issues/4219",
+      "ref": "storytold/cadcraft#4219",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-16",
+      "project": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "what": "SVG import: a path arc with a zero radius is dropped instead of drawn as a line",
+      "url": "https://github.com/storytold/cadcraft/issues/4218",
+      "ref": "storytold/cadcraft#4218",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-16",
+      "project": "qq",
+      "repo": "JFryy/qq",
+      "what": "gron output doesn't read back: dotted keys are split and quoted strings change type",
+      "url": "https://github.com/JFryy/qq/issues/124",
+      "ref": "JFryy/qq#124",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "JFryy/qq#127",
+        "url": "https://github.com/JFryy/qq/pull/127",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
+    },
+    {
+      "date": "2026-12-13",
+      "project": "mq",
+      "repo": "harehare/mq",
+      "what": "String functions on a heading or list item with inline markup repeat the old words after the new text",
+      "url": "https://github.com/harehare/mq/issues/3227",
+      "ref": "harehare/mq#3227",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": null
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "\"Mark all as read\" in one inbox tab also marks the other tab's notifications",
+      "url": "https://github.com/makeplane/plane/issues/10620",
+      "ref": "makeplane/plane#10620",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "A snoozed notification never comes back to the inbox after the snooze time",
+      "url": "https://github.com/makeplane/plane/issues/10615",
+      "ref": "makeplane/plane#10615",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10619",
+        "url": "https://github.com/makeplane/plane/pull/10619",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "\"Mark all as read\" ignores the Subscribed filter and marks every notification read",
+      "url": "https://github.com/makeplane/plane/issues/10614",
+      "ref": "makeplane/plane#10614",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10618",
+        "url": "https://github.com/makeplane/plane/pull/10618",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "Favorites sidebar throws on a favorite whose entity is deleted or hidden",
+      "url": "https://github.com/makeplane/plane/issues/10613",
+      "ref": "makeplane/plane#10613",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10617",
+        "url": "https://github.com/makeplane/plane/pull/10617",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-12-12",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "Deleting a cycle or module leaves other members favorites of it",
+      "url": "https://github.com/makeplane/plane/issues/10612",
+      "ref": "makeplane/plane#10612",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10616",
+        "url": "https://github.com/makeplane/plane/pull/10616",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-12-11",
+      "project": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "what": "tests::waveform::the_waveform_and_the_vectorscope_replace_each_other fails about half the time",
+      "url": "https://github.com/storytold/lightcraft/issues/5455",
+      "ref": "storytold/lightcraft#5455",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold-lightcraft"
+    },
+    {
+      "date": "2026-12-05",
+      "project": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "what": "Denoise flow tests fail with \"File exists\" on macOS: temp folder names collide",
+      "url": "https://github.com/storytold/lightcraft/issues/5133",
+      "ref": "storytold/lightcraft#5133",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold-lightcraft"
+    },
+    {
+      "date": "2026-12-03",
+      "project": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "what": "18 lightcraft-ui-egui tests fail on macOS at main (menu bar, dialogs, shortcuts, i18n)",
+      "url": "https://github.com/storytold/lightcraft/issues/5049",
+      "ref": "storytold/lightcraft#5049",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold-lightcraft"
+    },
+    {
+      "date": "2026-12-01",
+      "project": "AniCraft",
+      "repo": "storytold/anicraft",
+      "what": "Flaky test: recovery::tests::a_save_then_clear_leaves_no_copy under a full engine test run",
+      "url": "https://github.com/storytold/anicraft/issues/802",
+      "ref": "storytold/anicraft#802",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold-anicraft"
+    },
+    {
+      "date": "2026-11-30",
+      "project": "Turso",
+      "repo": "tursodatabase/turso",
+      "what": "CHECK constraint refuses a schema-qualified column such as main.t.a, which SQLite accepts",
+      "url": "https://github.com/tursodatabase/turso/issues/12740",
+      "ref": "tursodatabase/turso#12740",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "tursodatabase"
+    },
+    {
+      "date": "2026-11-30",
+      "project": "Dify",
+      "repo": "langgenius/dify",
+      "what": "Annotation CSV import drops valid rows, or refuses a file within the limit, when some rows have an empty question or answer",
+      "url": "https://github.com/langgenius/dify/issues/47488",
+      "ref": "langgenius/dify#47488",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "langgenius/dify#47490",
+        "url": "https://github.com/langgenius/dify/pull/47490",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "langgenius"
+    },
+    {
+      "date": "2026-11-30",
+      "project": "AnythingLLM",
+      "repo": "Mintplex-Labs/anything-llm",
+      "what": "upload-link ignores the metadata for YouTube links",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/issues/7388",
+      "ref": "Mintplex-Labs/anything-llm#7388",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "Mintplex-Labs/anything-llm#7389",
+        "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7389",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "Mintplex-Labs"
+    },
+    {
+      "date": "2026-11-29",
+      "project": "Turso",
+      "repo": "tursodatabase/turso",
+      "what": "ALTER TABLE DROP COLUMN refuses a column with its own REFERENCES, which SQLite drops with its foreign key",
+      "url": "https://github.com/tursodatabase/turso/issues/12684",
+      "ref": "tursodatabase/turso#12684",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "tursodatabase"
+    },
+    {
+      "date": "2026-11-28",
+      "project": "craft-libs",
+      "repo": "storytold/craft-libs",
+      "what": "craft-svg: neutral_document reads an in, cm, mm, pt or pc length in millimetres, not user units",
+      "url": "https://github.com/storytold/craft-libs/issues/4121",
+      "ref": "storytold/craft-libs#4121",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold"
+    },
+    {
+      "date": "2026-11-28",
+      "project": "craft-libs",
+      "repo": "storytold/craft-libs",
+      "what": "craft-svg: a root <svg width=\"100%\"> is read as a 26.46 mm width",
+      "url": "https://github.com/storytold/craft-libs/issues/4119",
+      "ref": "storytold/craft-libs#4119",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "storytold"
+    },
+    {
+      "date": "2026-11-27",
+      "project": "memos",
+      "repo": "usememos/memos",
+      "what": "A code span written over two lines keeps the line break in snippets and titles",
+      "url": "https://github.com/usememos/memos/issues/6665",
+      "ref": "usememos/memos#6665",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "usememos/memos#6667",
+        "url": "https://github.com/usememos/memos/pull/6667",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "usememos"
+    },
+    {
+      "date": "2026-11-27",
+      "project": "memos",
+      "repo": "usememos/memos",
+      "what": "Payload rebuild on upgrade can skip a memo when memos change during the pass",
+      "url": "https://github.com/usememos/memos/issues/6664",
+      "ref": "usememos/memos#6664",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "usememos/memos#6666",
+        "url": "https://github.com/usememos/memos/pull/6666",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "usememos"
+    },
+    {
+      "date": "2026-11-25",
+      "project": "memos",
+      "repo": "usememos/memos",
+      "what": "Memo snippets and titles show markdown escapes and HTML entities literally",
+      "url": "https://github.com/usememos/memos/issues/6643",
+      "ref": "usememos/memos#6643",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "usememos/memos#6644",
+        "url": "https://github.com/usememos/memos/pull/6644",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "usememos"
+    },
+    {
+      "date": "2026-11-25",
+      "project": "Turso",
+      "repo": "tursodatabase/turso",
+      "what": "tursopg: DROP TYPE on a domain is rejected instead of dropping the domain",
+      "url": "https://github.com/tursodatabase/turso/issues/12448",
+      "ref": "tursodatabase/turso#12448",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "RESOLVED",
+      "logo": "tursodatabase"
+    },
+    {
+      "date": "2026-11-25",
+      "project": "Ghost",
+      "repo": "TryGhost/Ghost",
+      "what": "Signup card loses its subheader and disclaimer when parsed from HTML",
+      "url": "https://github.com/TryGhost/Ghost/issues/33286",
+      "ref": "TryGhost/Ghost#33286",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "TryGhost/Ghost#33288",
+        "url": "https://github.com/TryGhost/Ghost/pull/33288",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "TryGhost"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Turso",
+      "repo": "tursodatabase/turso",
+      "what": "tursopg: CREATE TYPE succeeds when a table with the same name already exists",
+      "url": "https://github.com/tursodatabase/turso/issues/12419",
+      "ref": "tursodatabase/turso#12419",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "tursodatabase"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Turso",
+      "repo": "tursodatabase/turso",
+      "what": "tursopg: DROP TYPE on a table, view, or system catalog row type is not rejected with 2BP01",
+      "url": "https://github.com/tursodatabase/turso/issues/12418",
+      "ref": "tursodatabase/turso#12418",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "tursodatabase"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "Transferring work items to a cycle that does not exist returns 500",
+      "url": "https://github.com/makeplane/plane/issues/10390",
+      "ref": "makeplane/plane#10390",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10391",
+        "url": "https://github.com/makeplane/plane/pull/10391",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "PATCH can give a work item the same external_id and external_source as another one",
+      "url": "https://github.com/makeplane/plane/issues/10389",
+      "ref": "makeplane/plane#10389",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10395",
+        "url": "https://github.com/makeplane/plane/pull/10395",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "Work item search API returns 500 when limit is not a positive whole number",
+      "url": "https://github.com/makeplane/plane/issues/10388",
+      "ref": "makeplane/plane#10388",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10392",
+        "url": "https://github.com/makeplane/plane/pull/10392",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "Asset upload returns 500 when size is not a number, and accepts zero or negative sizes",
+      "url": "https://github.com/makeplane/plane/issues/10387",
+      "ref": "makeplane/plane#10387",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10394",
+        "url": "https://github.com/makeplane/plane/pull/10394",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "Work item export lists removed assignees, and a re-added assignee twice",
+      "url": "https://github.com/makeplane/plane/issues/10386",
+      "ref": "makeplane/plane#10386",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10393",
+        "url": "https://github.com/makeplane/plane/pull/10393",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-11-24",
+      "project": "Plane",
+      "repo": "makeplane/plane",
+      "what": "Transferring work items to another cycle does not record it in the work items' activity",
+      "url": "https://github.com/makeplane/plane/issues/10383",
+      "ref": "makeplane/plane#10383",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "makeplane/plane#10384",
+        "url": "https://github.com/makeplane/plane/pull/10384",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "makeplane"
+    },
+    {
+      "date": "2026-11-23",
+      "project": "WordCraft",
+      "repo": "storytold/wordcraft",
+      "what": "Read Mode: read the printed pages (View › Layout)",
+      "url": "https://github.com/storytold/wordcraft/issues/7634",
+      "ref": "storytold/wordcraft#7634",
+      "kind": "issue",
+      "feature": true,
+      "fix": {
+        "ref": "storytold/wordcraft#7636",
+        "url": "https://github.com/storytold/wordcraft/pull/7636",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-wordcraft"
+    },
+    {
+      "date": "2026-11-23",
+      "project": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "what": "Print: write the pages as JPEG files",
+      "url": "https://github.com/storytold/lightcraft/issues/4675",
+      "ref": "storytold/lightcraft#4675",
+      "kind": "issue",
+      "feature": true,
+      "fix": {
+        "ref": "storytold/lightcraft#4676",
+        "url": "https://github.com/storytold/lightcraft/pull/4676",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-lightcraft"
+    },
+    {
+      "date": "2026-11-05",
+      "project": "Rerun",
+      "repo": "rerun-build/rerun",
+      "what": "A routine with a timezone croner can't use throws out of the scheduler tick",
+      "url": "https://github.com/rerun-build/rerun/issues/21",
+      "ref": "rerun-build/rerun#21",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "rerun-build/rerun#22",
+        "url": "https://github.com/rerun-build/rerun/pull/22",
+        "merged": true
+      },
+      "status": "RESOLVED",
+      "logo": "rerun-build"
     }
   ],
   "interests": [
@@ -2501,6 +3220,11 @@
     ],
     "posts": [
       {
+        "num": "24",
+        "title": "Why an upsert in Turso updated the same row twice, or panicked",
+        "url": "https://ashokramsi.hashnode.dev/turso-upsert-seek"
+      },
+      {
         "num": "23",
         "title": "A very long recording in SoundCraft now lands whole, across several files",
         "url": "https://ashokramsi.hashnode.dev/soundcraft-long-takes"
@@ -2519,17 +3243,12 @@
         "num": "20",
         "title": "DesignCraft now shows where the pages of a spread meet",
         "url": "https://ashokramsi.hashnode.dev/designcraft-spread-spine"
-      },
-      {
-        "num": "19",
-        "title": "Mouse side buttons (4 and 5) now pan the canvas in FigCraft",
-        "url": "https://ashokramsi.hashnode.dev/figcraft-mouse-side-buttons"
       }
     ],
-    "total": 23
+    "total": 24
   },
   "calendar": {
-    "total": 1518,
+    "total": 1525,
     "weeks": [
       [
         {
@@ -4822,9 +5541,21 @@
       [
         {
           "date": "2026-12-20",
-          "count": 6,
+          "count": 9,
           "level": 1,
           "weekday": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2,
+          "level": 1,
+          "weekday": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 2,
+          "level": 1,
+          "weekday": 2
         }
       ]
     ]

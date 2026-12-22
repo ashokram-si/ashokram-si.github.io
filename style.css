@@ -994,6 +994,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.05; color: var(--ink); 
   transition: background .2s;
 }
 .prt-ref:hover { background: var(--sun); }
+.prt-fix { margin-top: 6px; font-size: 12px; line-height: 1.6; color: var(--shade); }
 .prt .pill { white-space: normal; text-align: center; }
 .pill--awaiting { background: var(--white); border-color: var(--shade); color: var(--ink); }
 .prt-date { font-size: 12px; color: var(--shade); white-space: nowrap; }
@@ -1217,7 +1218,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.05; color: var(--ink); 
 @media (min-height: 1100px) {
   .hero { min-height: min(100svh, 1000px); }
 }
-/* Section numbers in the bar only where all ten links and the GitHub link fit with them. */
+/* Section numbers in the bar only where all the links and the GitHub link fit with them. */
 @media (max-width: 1520px) {
   .nav__links a { padding-inline: 7px; }
   .nav__links a span { display: none; }
@@ -1231,8 +1232,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.05; color: var(--ink); 
   .portrait { max-width: 520px; }
 }
 
-/* Compact menu when the section links don't fit (ten links need about 1,230px) */
-@media (max-width: 1240px) {
+/* Compact menu when the section links don't fit (twelve links need about 1,390px) */
+@media (max-width: 1400px) {
   .nav { gap: 12px; }
   .nav__gh { margin-left: auto; order: 2; }
   .nav__toggle {

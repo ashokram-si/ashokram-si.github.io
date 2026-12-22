@@ -123,9 +123,9 @@ function renderLanguages(data, resolveProject) {
 }
 
 function renderStats(data) {
-  // Four counters, picked by label from data.stats, shown with their own labels.
+  // Six counters, picked by label from data.stats, shown with their own labels.
   const entries = Object.entries(data.stats || {});
-  const wanted = [/opened/i, /^merged$/i, /review/i, /projects/i];
+  const wanted = [/opened/i, /^merged$/i, /^under review$/i, /^features built$/i, /^issues filed$/i, /projects/i];
   const picked = wanted
     .map((re) => entries.find(([k]) => re.test(k)))
     .filter(Boolean);
@@ -186,6 +186,23 @@ function renderContributing(data, resolveProject) {
 function renderContributions(data, resolveProject) {
   $('[data-count="contributions"]').textContent = plural((data.contributions || []).length, 'entry', 'entries');
   return createPrTable($('#prs'), data.contributions, { resolveProject, animate });
+}
+
+/** The features I built that a project has or is reviewing: a closed pull request stays under
+ *  Pull requests only. */
+function renderFeatures(data, resolveProject) {
+  const list = (data.contributions || []).filter((c) => c.feature && c.kind === 'pr' && c.status !== 'CLOSED');
+  if (!list.length) { $('#features').hidden = true; return null; }
+  $('[data-count="features"]').textContent = plural(list.length, 'feature', 'features');
+  return createPrTable($('#features'), list, { resolveProject, animate, open: 'all' });
+}
+
+/** The issues I filed: bugs I found and features I proposed, each with my pull request for it. */
+function renderIssues(data, resolveProject) {
+  const list = data.issues || [];
+  if (!list.length) { $('#issues').hidden = true; return null; }
+  $('[data-count="issues"]').textContent = plural(list.length, 'issue', 'issues');
+  return createPrTable($('#issues'), list, { resolveProject, animate, open: 'all' });
 }
 
 function renderInterests(data) {
@@ -463,14 +480,14 @@ function cardsMotion() {
   });
 }
 
-function prsMotion(table) {
-  gsap.from('.prt-tabs .prt-tab', {
+function tableMotion(section, table) {
+  gsap.from($$('.prt-tab', section), {
     opacity: 0, y: 10, duration: 0.4, stagger: 0.06, ease: 'power2.out',
-    scrollTrigger: { trigger: '.prt-tabs', start: 'top 88%', ...ONCE },
+    scrollTrigger: { trigger: $('.prt-tabs', section), start: 'top 88%', ...ONCE },
   });
   gsap.from(table.rows(), {
     opacity: 0, y: 14, duration: 0.5, stagger: 0.06, ease: 'power3.out', clearProps: 'opacity,transform',
-    scrollTrigger: { trigger: '.prt-panel', start: 'top 85%', ...ONCE },
+    scrollTrigger: { trigger: $('.prt-panel', section), start: 'top 85%', ...ONCE },
   });
 }
 
@@ -598,7 +615,7 @@ function setupPortrait() {
   }
 }
 
-/** Compact section menu for narrow screens (≤1240px, see style.css). */
+/** Compact section menu for narrow screens (≤1400px, see style.css). */
 function setupNavMenu() {
   const bar = $('.nav');
   const toggle = $('.nav__toggle');
@@ -679,7 +696,11 @@ async function init() {
   const calCells = renderCalendar($('#activity'), data.calendar);
   renderContributing(data, resolveProject);
   renderLanguages(data, resolveProject);
-  const prTable = renderContributions(data, resolveProject);
+  const tables = [
+    [$('#prs'), renderContributions(data, resolveProject)],
+    [$('#features'), renderFeatures(data, resolveProject)],
+    [$('#issues'), renderIssues(data, resolveProject)],
+  ].filter(([, table]) => table);
   renderInterests(data);
   renderWriting(data);
   renderSecurity(data);
@@ -702,7 +723,7 @@ async function init() {
     statsMotion();
     cardsMotion();
     revealMotion();
-    prsMotion(prTable);
+    tables.forEach(([section, table]) => tableMotion(section, table));
     if (calCells) calendarMotion(calCells);
     wallMotion();
     termMotion();
