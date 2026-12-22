@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 72
+      "count": 73
     },
     {
       "name": "C++",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 6
+      "count": 7
     },
     {
       "name": "JavaScript",
@@ -195,19 +195,19 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 72,
+      "prs": 73,
       "projects": [
+        {
+          "name": "CADCraft",
+          "repo": "storytold/cadcraft",
+          "prs": 9,
+          "logo": "storytold-cadcraft"
+        },
         {
           "name": "Turso",
           "repo": "tursodatabase/turso",
           "prs": 9,
           "logo": "tursodatabase"
-        },
-        {
-          "name": "CADCraft",
-          "repo": "storytold/cadcraft",
-          "prs": 8,
-          "logo": "storytold-cadcraft"
         },
         {
           "name": "oxc",
@@ -377,7 +377,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 6,
+      "prs": 7,
       "projects": [
         {
           "name": "memos",
@@ -386,16 +386,16 @@
           "logo": "usememos"
         },
         {
+          "name": "kin-openapi",
+          "repo": "getkin/kin-openapi",
+          "prs": 2,
+          "logo": null
+        },
+        {
           "name": "Hugo",
           "repo": "gohugoio/hugo",
           "prs": 1,
           "logo": "gohugoio"
-        },
-        {
-          "name": "kin-openapi",
-          "repo": "getkin/kin-openapi",
-          "prs": 1,
-          "logo": null
         },
         {
           "name": "qq",
@@ -492,13 +492,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "104",
+    "Pull requests opened": "106",
     "Merged": "40",
-    "Under review": "53",
+    "Under review": "55",
     "Features built": "25",
     "Projects I contribute to": "39",
     "Issue investigations posted": "1",
-    "Issues filed": "49"
+    "Issues filed": "50"
   },
   "contributing_to": [
     {
@@ -516,7 +516,7 @@
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
-      "prs": 8,
+      "prs": 9,
       "merged": 4,
       "closed": 0,
       "features": 1,
@@ -814,6 +814,18 @@
       "logo": "meltano"
     },
     {
+      "name": "kin-openapi",
+      "repo": "getkin/kin-openapi",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/getkin/kin-openapi/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": null
+    },
+    {
       "name": "GridCraft",
       "repo": "storytold/gridcraft",
       "prs": 2,
@@ -848,18 +860,6 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
-    },
-    {
-      "name": "kin-openapi",
-      "repo": "getkin/kin-openapi",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/getkin/kin-openapi/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": null
     },
     {
       "name": "qq",
@@ -971,6 +971,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "what": "Converting an OpenAPI 3 form field that points at a schema to Swagger 2 gave a reference to nothing, so the result could not be read back; the field is now written out with its name, type and required flag",
+      "url": "https://github.com/getkin/kin-openapi/pull/1513",
+      "ref": "getkin/kin-openapi#1513",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "CADCraft",
+      "what": "Properties showed a sloped line shorter than it is, and typing a length made it the wrong length and flatter; it now shows the real length and keeps the slope",
+      "url": "https://github.com/storytold/cadcraft/pull/4510",
+      "ref": "storytold/cadcraft#4510",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-22",
       "project": "CADCraft",
@@ -2137,9 +2159,30 @@
       "ref": "storytold/cadcraft#4505",
       "kind": "issue",
       "feature": false,
-      "fix": null,
+      "fix": {
+        "ref": "storytold/cadcraft#4510",
+        "url": "https://github.com/storytold/cadcraft/pull/4510",
+        "merged": false
+      },
       "status": "OPEN",
       "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "repo": "getkin/kin-openapi",
+      "what": "openapi2conv: FromV3 writes a dangling reference for a form field that uses $ref",
+      "url": "https://github.com/getkin/kin-openapi/issues/1512",
+      "ref": "getkin/kin-openapi#1512",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "getkin/kin-openapi#1513",
+        "url": "https://github.com/getkin/kin-openapi/pull/1513",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
     },
     {
       "date": "2026-12-22",
@@ -3318,7 +3361,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1547,
+    "total": 1552,
     "weeks": [
       [
         {
@@ -5623,7 +5666,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 24,
+          "count": 29,
           "level": 2,
           "weekday": 2
         }
