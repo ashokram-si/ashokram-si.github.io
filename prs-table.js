@@ -1,9 +1,10 @@
-// Status filter tabs + a paginated table (stacked cards on phones), for the pull requests, the
-// features I built and the issues I filed. State lives in the URL hash under the section's id,
-// e.g. #prs?status=all&page=2, so views are shareable and the back button works.
+// Status filter tabs, a search box and a paginated table (stacked cards on phones), for the pull
+// requests, the features I built and the issues I filed. State lives in the URL hash under the
+// section's id, e.g. #prs?status=all&q=turso&page=2, so views are shareable and the back button works.
 import { $, $$, h, external, newTabNote, logoTile } from './util.js';
 
-const PAGE_SIZE = 10;
+// Phones stack each row as a card, so a page there is half as long.
+const PAGE_SIZE = window.matchMedia('(max-width: 760px)').matches ? 5 : 10;
 const STATUS_ORDER = ['MERGED', 'RESOLVED', 'OPEN', 'IN REVIEW', 'AWAITING MAINTAINERS', 'CLOSED'];
 const STATUS_CLASS = {
   'MERGED': 'merged',
@@ -16,12 +17,14 @@ const STATUS_CLASS = {
 
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const sentence = (s) => { const t = String(s).toLowerCase(); return t.charAt(0).toUpperCase() + t.slice(1); };
-/** "owner/repo#123" with soft line-break points after "/" and before "#". */
-const breakable = (ref) => String(ref || '').split(/([/#])/).flatMap((part) => {
-  if (part === '/') return ['/', document.createElement('wbr')];
-  if (part === '#') return [document.createElement('wbr'), '#'];
-  return part ? [part] : [];
-});
+/** "owner/repo#123" that may break after "/" and before "#"; `tail` stays with the number. */
+const breakable = (ref, tail = null) => {
+  const [, repo, number] = /^([^#]*)(#.*)?$/.exec(String(ref || '')) || [];
+  const parts = (repo || '').split(/(?<=\/)/).flatMap((part) => [part, document.createElement('wbr')]);
+  return [...parts, h('span', { class: 'nowrap' }, number || '', tail)];
+};
+/** What the search looks through, in lower case. */
+const haystack = (c) => [c.project, c.ref, c.what, typeOf(c), c.status, c.date, c.fix?.ref].filter(Boolean).join(' ').toLowerCase();
 const typeOf = (c) => (c.feature ? 'FEATURE' : c.kind === 'comment' ? 'INVESTIGATION' : c.kind === 'issue' ? 'BUG' : 'BUG FIX');
 
 /**
@@ -37,14 +40,14 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
   const gsap = window.gsap;
   // Newest first; for equal dates, later entries in data.json come first.
   const items = (contributions || [])
-    .map((c, i) => ({ ...c, i }))
+    .map((c, i) => ({ ...c, i, hay: haystack(c) }))
     .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) || b.i - a.i);
 
   const present = new Set(items.map((c) => c.status).filter(Boolean));
   const statuses = [...STATUS_ORDER.filter((s) => present.has(s)), ...[...present].filter((s) => !STATUS_ORDER.includes(s))];
   const tabsDef = [
-    { key: 'all', label: 'All', count: items.length },
-    ...statuses.map((s) => ({ key: slug(s), status: s, label: sentence(s), count: items.filter((c) => c.status === s).length })),
+    { key: 'all', label: 'All' },
+    ...statuses.map((s) => ({ key: slug(s), label: sentence(s) })),
   ];
   const validKeys = new Set(tabsDef.map((t) => t.key));
   // All and the other statuses are a tab away.
@@ -56,7 +59,7 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
   const countEl = $('.prt-count', root);
   const pager = $('.pager', root);
 
-  let state = { status: defaultKey, page: 1 };
+  let state = { status: defaultKey, page: 1, q: '' };
 
   // ---- tabs
   const tabs = tabsDef.map((t) => h('button', {
@@ -68,8 +71,23 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
     'aria-selected': 'false',
     tabindex: '-1',
     'data-key': t.key,
-  }, h('span', { text: t.label }), h('span', { class: 'prt-tab__n', text: String(t.count) })));
+  }, h('span', { text: t.label }), h('span', { class: 'prt-tab__n' })));
   tablist.append(...tabs);
+
+  // ---- search
+  const noun = $('.sec-head__title', root).textContent.toLowerCase();
+  const search = h('input', {
+    type: 'search', class: 'prt-search__in mono', id: `${key}-search`, placeholder: 'project, word or #number',
+    'aria-label': `Search ${noun}`, autocomplete: 'off', spellcheck: 'false', enterkeyhint: 'search', maxlength: '80',
+  });
+  const bar = h('div', { class: 'prt-bar' });
+  tablist.before(bar);
+  bar.append(tablist, h('label', { class: 'prt-search' }, h('span', { class: 'prt-search__p mono', 'aria-hidden': 'true', text: 'grep' }), search));
+  search.addEventListener('input', () => {
+    state = { ...state, q: search.value, page: 1 };
+    writeHash({ replace: true });
+    render(false, null);
+  });
 
   tablist.addEventListener('click', (e) => {
     const tab = e.target.closest('[role="tab"]');
@@ -88,7 +106,7 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
 
   function select(key) {
     if (key === state.status) return;
-    setState({ status: key, page: 1 }, { push: true });
+    setState({ ...state, status: key, page: 1 }, { push: true });
   }
 
   // ---- pager
@@ -103,12 +121,19 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
   });
 
   // ---- state
-  const filtered = () => (state.status === 'all' ? items : items.filter((c) => slug(c.status) === state.status));
+  // Every word typed has to be somewhere in the row.
+  const found = () => {
+    const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    return words.length ? items.filter((c) => words.every((w) => c.hay.includes(w))) : items;
+  };
+  const inTab = (list, tab) => (tab === 'all' ? list : list.filter((c) => slug(c.status) === tab));
+  const filtered = () => inTab(found(), state.status);
   const pageCount = () => Math.max(1, Math.ceil(filtered().length / PAGE_SIZE));
 
   function setState(next, { push = false, focus = null, animateRows = true } = {}) {
     const status = validKeys.has(next.status) ? next.status : defaultKey;
-    state = { status, page: 1 };
+    state = { status, page: 1, q: String(next.q || '').slice(0, 80) };
+    if (search.value !== state.q) search.value = state.q;
     state.page = Math.min(Math.max(1, Number(next.page) || 1), pageCount());
     if (push) writeHash();
     render(animateRows, focus);
@@ -118,15 +143,16 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
     const [id, query] = location.hash.slice(1).split('?');
     if (id !== key) return null;
     const p = new URLSearchParams(query || '');
-    return { status: p.get('status') || defaultKey, page: p.get('page') || 1 };
+    return { status: p.get('status') || defaultKey, page: p.get('page') || 1, q: p.get('q') || '' };
   }
 
-  function writeHash() {
+  function writeHash({ replace = false } = {}) {
     const p = new URLSearchParams();
     if (state.status !== defaultKey) p.set('status', state.status);
+    if (state.q.trim()) p.set('q', state.q.trim());
     if (state.page > 1) p.set('page', String(state.page));
     const hash = `#${key}${p.toString() ? `?${p}` : ''}`;
-    if (location.hash !== hash) history.pushState(null, '', hash);
+    if (location.hash !== hash) history[replace ? 'replaceState' : 'pushState'](null, '', hash);
   }
 
   window.addEventListener('popstate', () => {
@@ -139,31 +165,33 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
   function row(c) {
     const proj = resolveProject(c, c.project);
     const type = typeOf(c);
-    const typeTag = (extra = '') => h('span', { class: `type type--${slug(type)}${extra}`, text: type });
     return h('tr', { class: 'prt-row', role: 'row' },
       h('td', { class: 'prt-proj', role: 'cell' },
         h('span', { class: 'prt-proj__in' },
           logoTile(proj.logo, proj.monogram, 36),
           h('span', { class: 'prt-proj__name', text: c.project }))),
       h('td', { class: 'prt-what', role: 'cell' },
-        h('p', { class: 'prt-what__text', title: c.what, text: c.what }),
+        h('p', { class: 'prt-what__text', text: c.what }),
         // The pull request of mine that fixes an issue I filed.
         c.fix ? h('p', { class: 'prt-fix mono' }, `${c.fix.merged ? 'fixed' : 'fix in review'}: `,
-          h('a', { class: 'prt-ref', ...external(c.fix.url) }, breakable(c.fix.ref), newTabNote())) : null,
-        typeTag(' type--inline')),
-      h('td', { class: 'prt-type', role: 'cell' }, typeTag()),
+          h('a', { class: 'prt-ref', ...external(c.fix.url) }, breakable(c.fix.ref), newTabNote())) : null),
       h('td', { class: 'prt-link', role: 'cell' },
         h('a', { class: 'prt-ref mono', ...external(c.url) },
-          breakable(c.ref), h('span', { 'aria-hidden': 'true', text: ' ↗' }), newTabNote())),
+          breakable(c.ref, h('span', { 'aria-hidden': 'true', text: ' ↗' })), newTabNote())),
       h('td', { class: 'prt-status', role: 'cell' },
-        h('span', { class: `pill pill--${STATUS_CLASS[c.status] || 'awaiting'}`, text: c.status })),
+        h('span', { class: `pill pill--${STATUS_CLASS[c.status] || 'awaiting'}`, text: c.status }),
+        h('span', { class: `type type--${slug(type)}`, text: type })),
       h('td', { class: 'prt-date mono', role: 'cell' },
         h('time', { datetime: c.date, text: c.date })),
     );
   }
 
   function render(animateRows, focus) {
+    const hits = found();
     tabs.forEach((t) => {
+      const n = inTab(hits, t.dataset.key).length;
+      $('.prt-tab__n', t).textContent = String(n);
+      t.classList.toggle('is-empty', n === 0);
       const on = t.dataset.key === state.status;
       t.setAttribute('aria-selected', String(on));
       t.tabIndex = on ? 0 : -1;
@@ -176,7 +204,10 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
     tbody.replaceChildren(...rows);
     countEl.textContent = list.length
       ? `Showing ${start + 1}–${start + rows.length} of ${list.length}`
-      : 'No entries with this status';
+      : hits.length && state.status !== 'all'
+        ? `Nothing here matches, but ${hits.length === 1 ? '1 entry does' : `${hits.length} entries do`} under All`
+        : 'Nothing matches that search';
+    panel.classList.toggle('is-empty', !list.length);
 
     renderPager(focus);
 

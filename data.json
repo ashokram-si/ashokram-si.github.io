@@ -485,16 +485,28 @@
   ],
   "profile": "https://github.com/ashokram-si",
   "stats": {
+    "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "102",
     "Merged": "40",
     "Under review": "51",
-    "Issue investigations posted": "1",
-    "Fixes ready locally, awaiting submission": "3",
-    "Projects I contribute to": "50",
     "Features built": "25",
+    "Projects I contribute to": "38",
+    "Issue investigations posted": "1",
     "Issues filed": "47"
   },
   "contributing_to": [
+    {
+      "name": "VectorCraft",
+      "repo": "storytold/vectorcraft",
+      "prs": 4,
+      "merged": 4,
+      "closed": 0,
+      "features": 2,
+      "comments": 1,
+      "link": "https://github.com/storytold/vectorcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-vectorcraft"
+    },
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
@@ -508,64 +520,64 @@
       "logo": "storytold-cadcraft"
     },
     {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "prs": 3,
-      "merged": 0,
-      "closed": 0,
+      "name": "SoundCraft",
+      "repo": "storytold/soundcraft",
+      "prs": 5,
+      "merged": 3,
+      "closed": 1,
       "features": 2,
       "comments": 0,
-      "link": "https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "storytold-lightcraft"
+      "link": "https://github.com/storytold/soundcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-soundcraft"
     },
     {
-      "name": "AniCraft",
-      "repo": "storytold/anicraft",
-      "prs": 5,
-      "merged": 0,
-      "closed": 0,
-      "features": 4,
-      "comments": 0,
-      "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "storytold-anicraft"
-    },
-    {
-      "name": "DeckCraft",
-      "repo": "storytold/deckcraft",
-      "prs": 3,
-      "merged": 0,
-      "closed": 0,
-      "features": 3,
-      "comments": 0,
-      "link": "https://github.com/storytold/deckcraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "storytold-deckcraft"
-    },
-    {
-      "name": "qq",
-      "repo": "JFryy/qq",
-      "prs": 1,
-      "merged": 0,
+      "name": "Biome",
+      "repo": "biomejs/biome",
+      "prs": 4,
+      "merged": 3,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/JFryy/qq/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": null
+      "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "biomejs"
     },
     {
-      "name": "WordCraft",
-      "repo": "storytold/wordcraft",
-      "prs": 4,
+      "name": "memos",
+      "repo": "usememos/memos",
+      "prs": 3,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/usememos/memos/graphs/contributors",
+      "state": "listed",
+      "logo": "usememos"
+    },
+    {
+      "name": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "prs": 3,
       "merged": 2,
       "closed": 0,
-      "features": 1,
+      "features": 3,
       "comments": 0,
-      "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-wordcraft"
+      "link": "https://github.com/storytold/designcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-designcraft"
+    },
+    {
+      "name": "EffectCraft",
+      "repo": "storytold/effectcraft",
+      "prs": 2,
+      "merged": 2,
+      "closed": 0,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/storytold/effectcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-effectcraft"
     },
     {
       "name": "Plane",
@@ -592,16 +604,76 @@
       "logo": "tursodatabase"
     },
     {
-      "name": "Dify",
-      "repo": "langgenius/dify",
+      "name": "WordCraft",
+      "repo": "storytold/wordcraft",
+      "prs": 4,
+      "merged": 2,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-wordcraft"
+    },
+    {
+      "name": "PhotoCraft",
+      "repo": "storytold/photocraft",
+      "prs": 2,
+      "merged": 2,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/photocraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-photocraft"
+    },
+    {
+      "name": "Knip",
+      "repo": "webpro-nl/knip",
       "prs": 1,
-      "merged": 0,
+      "merged": 1,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/webpro-nl/knip/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "webpro-nl-knip"
+    },
+    {
+      "name": "Burn",
+      "repo": "tracel-ai/burn",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/tracel-ai/burn/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "tracel-ai"
+    },
+    {
+      "name": "oxc",
+      "repo": "oxc-project/oxc",
+      "prs": 7,
+      "merged": 1,
+      "closed": 1,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/oxc-project/oxc/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "oxc-project"
+    },
+    {
+      "name": "Grafana",
+      "repo": "grafana/grafana",
+      "prs": 3,
+      "merged": 1,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "langgenius"
+      "link": "https://github.com/grafana/grafana/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "grafana"
     },
     {
       "name": "AnythingLLM",
@@ -628,28 +700,100 @@
       "logo": "storytold"
     },
     {
-      "name": "memos",
-      "repo": "usememos/memos",
-      "prs": 3,
-      "merged": 3,
+      "name": "Rerun",
+      "repo": "rerun-build/rerun",
+      "prs": 1,
+      "merged": 1,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/usememos/memos/graphs/contributors",
+      "link": "https://github.com/rerun-build/rerun/graphs/contributors",
       "state": "listed",
-      "logo": "usememos"
+      "logo": "rerun-build"
     },
     {
-      "name": "Ghost",
-      "repo": "TryGhost/Ghost",
+      "name": "FigCraft",
+      "repo": "storytold/figcraft",
       "prs": 1,
-      "merged": 0,
+      "merged": 1,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si",
+      "link": "https://github.com/storytold/figcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-figcraft"
+    },
+    {
+      "name": "Tauri",
+      "repo": "tauri-apps/tauri",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/tauri-apps/tauri/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "tauri-apps"
+    },
+    {
+      "name": "Julia",
+      "repo": "JuliaLang/julia",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/JuliaLang/julia/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "JuliaLang"
+    },
+    {
+      "name": "Quarkus",
+      "repo": "quarkusio/quarkus",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/quarkusio/quarkus/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "quarkusio"
+    },
+    {
+      "name": "AniCraft",
+      "repo": "storytold/anicraft",
+      "prs": 5,
+      "merged": 0,
+      "closed": 0,
+      "features": 4,
+      "comments": 0,
+      "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
-      "logo": "TryGhost"
+      "logo": "storytold-anicraft"
+    },
+    {
+      "name": "DeckCraft",
+      "repo": "storytold/deckcraft",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 3,
+      "comments": 0,
+      "link": "https://github.com/storytold/deckcraft/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "storytold-deckcraft"
+    },
+    {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "storytold-lightcraft"
     },
     {
       "name": "Meltano",
@@ -676,18 +820,6 @@
       "logo": "storytold-gridcraft"
     },
     {
-      "name": "Biome",
-      "repo": "biomejs/biome",
-      "prs": 4,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "biomejs"
-    },
-    {
       "name": "Craft Launcher",
       "repo": "storytold/craft-launcher",
       "prs": 2,
@@ -698,18 +830,6 @@
       "link": "https://github.com/storytold/craft-launcher/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "closed",
       "logo": "storytold-craft-launcher"
-    },
-    {
-      "name": "oxc",
-      "repo": "oxc-project/oxc",
-      "prs": 7,
-      "merged": 1,
-      "closed": 1,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/oxc-project/oxc/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "oxc-project"
     },
     {
       "name": "FilmCraft",
@@ -724,6 +844,42 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "qq",
+      "repo": "JFryy/qq",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/JFryy/qq/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": null
+    },
+    {
+      "name": "Dify",
+      "repo": "langgenius/dify",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "langgenius"
+    },
+    {
+      "name": "Ghost",
+      "repo": "TryGhost/Ghost",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "TryGhost"
+    },
+    {
       "name": "PdfCraft",
       "repo": "storytold/pdfcraft",
       "prs": 1,
@@ -736,114 +892,6 @@
       "logo": "storytold-pdfcraft"
     },
     {
-      "name": "Rerun",
-      "repo": "rerun-build/rerun",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/rerun-build/rerun/graphs/contributors",
-      "state": "listed",
-      "logo": "rerun-build"
-    },
-    {
-      "name": "FigCraft",
-      "repo": "storytold/figcraft",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/storytold/figcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-figcraft"
-    },
-    {
-      "name": "SoundCraft",
-      "repo": "storytold/soundcraft",
-      "prs": 5,
-      "merged": 3,
-      "closed": 1,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/soundcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-soundcraft"
-    },
-    {
-      "name": "VectorCraft",
-      "repo": "storytold/vectorcraft",
-      "prs": 4,
-      "merged": 4,
-      "closed": 0,
-      "features": 2,
-      "comments": 1,
-      "link": "https://github.com/storytold/vectorcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-vectorcraft"
-    },
-    {
-      "name": "DesignCraft",
-      "repo": "storytold/designcraft",
-      "prs": 3,
-      "merged": 2,
-      "closed": 0,
-      "features": 3,
-      "comments": 0,
-      "link": "https://github.com/storytold/designcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-designcraft"
-    },
-    {
-      "name": "Grafana",
-      "repo": "grafana/grafana",
-      "prs": 3,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/grafana/grafana/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "grafana"
-    },
-    {
-      "name": "EffectCraft",
-      "repo": "storytold/effectcraft",
-      "prs": 2,
-      "merged": 2,
-      "closed": 0,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/effectcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-effectcraft"
-    },
-    {
-      "name": "PhotoCraft",
-      "repo": "storytold/photocraft",
-      "prs": 2,
-      "merged": 2,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/photocraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-photocraft"
-    },
-    {
-      "name": "Tauri",
-      "repo": "tauri-apps/tauri",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/tauri-apps/tauri/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "tauri-apps"
-    },
-    {
       "name": "llama.cpp",
       "repo": "ggml-org/llama.cpp",
       "prs": 1,
@@ -854,18 +902,6 @@
       "link": "https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "ggml-org"
-    },
-    {
-      "name": "Knip",
-      "repo": "webpro-nl/knip",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/webpro-nl/knip/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "webpro-nl-knip"
     },
     {
       "name": "Leptos",
@@ -892,30 +928,6 @@
       "logo": "prettier"
     },
     {
-      "name": "Julia",
-      "repo": "JuliaLang/julia",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/JuliaLang/julia/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "JuliaLang"
-    },
-    {
-      "name": "Burn",
-      "repo": "tracel-ai/burn",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/tracel-ai/burn/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "tracel-ai"
-    },
-    {
       "name": "Hugo",
       "repo": "gohugoio/hugo",
       "prs": 1,
@@ -926,18 +938,6 @@
       "link": "https://github.com/gohugoio/hugo/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "closed",
       "logo": "gohugoio"
-    },
-    {
-      "name": "Quarkus",
-      "repo": "quarkusio/quarkus",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/quarkusio/quarkus/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "quarkusio"
     },
     {
       "name": "Vector",
@@ -3248,7 +3248,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1531,
+    "total": 1533,
     "weeks": [
       [
         {
@@ -5553,7 +5553,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 8,
+          "count": 10,
           "level": 1,
           "weekday": 2
         }

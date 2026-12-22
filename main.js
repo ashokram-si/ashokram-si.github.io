@@ -45,7 +45,8 @@ function renderHero(data) {
   // The projects that merged my work, most recent first (data.shipped_to): who I am in
   // their logos. Each opens my merged pull requests there.
   const shipped = data.shipped_to || [];
-  $('[data-count="shipped"]').textContent = plural(shipped.length, 'project', 'projects');
+  const merged = parseInt((data.stats || {}).Merged, 10) || 0;
+  $('[data-count="shipped"]').textContent = `${plural(merged, 'pull request', 'pull requests')} merged into ${plural(shipped.length, 'project', 'projects')}`;
   $('.shipped').append(...shipped.map((p) => h('li', {},
     h('a', { ...external(`https://github.com/${p.repo}/pulls?q=is%3Apr+author%3A${encodeURIComponent(data.handle)}+is%3Amerged`), title: p.name },
       logoTile(p.logo, (p.name || '?').slice(0, 2).toUpperCase(), 40),
@@ -149,11 +150,14 @@ const STATE_BADGE = {
   investigation: ['Investigation posted', 'investigation'],
 };
 
+// The projects shown at first, three rows on a wide screen; the button brings in the rest.
+const CARDS_SHOWN = 12;
+
 function renderContributing(data, resolveProject) {
   const list = data.contributing_to || [];
   $('[data-count="contributing"]').textContent = plural(list.length, 'repository', 'repositories');
 
-  $('.cards').append(...list.map((c) => {
+  $('.cards').append(...list.map((c, i) => {
     const counts = [
       [c.prs, 'PR', 'PRs'],
       [c.merged, 'merged', 'merged'],
@@ -164,7 +168,7 @@ function renderContributing(data, resolveProject) {
       .map(([n, one, many]) => h('li', {}, h('b', { text: n }), n === 1 ? one : many));
 
     const badge = STATE_BADGE[c.state];
-    return h('li', {},
+    return h('li', { hidden: i >= CARDS_SHOWN },
       h('a', { class: 'card hud', ...external(c.link) },
         h('span', { class: 'card__glare', 'aria-hidden': 'true' }),
         h('div', { class: 'card__inner' },
@@ -181,6 +185,25 @@ function renderContributing(data, resolveProject) {
       ),
     );
   }));
+
+  const more = $('.cards__more');
+  if (list.length <= CARDS_SHOWN) return;
+  const label = () => { more.textContent = more.getAttribute('aria-expanded') === 'true' ? 'Show fewer' : `Show all ${list.length} projects`; };
+  more.hidden = false;
+  label();
+  more.addEventListener('click', () => {
+    const open = more.getAttribute('aria-expanded') !== 'true';
+    const rest = $$('.cards > li').slice(CARDS_SHOWN);
+    rest.forEach((li) => { li.hidden = !open; });
+    more.setAttribute('aria-expanded', String(open));
+    label();
+    if (open) rest[0].querySelector('a').focus({ preventScroll: true });
+    else more.scrollIntoView({ block: 'center', behavior: 'instant' });
+    if (animate) {
+      if (open) gsap.from(rest, { opacity: 0, y: 24, duration: 0.5, stagger: 0.03, ease: 'power3.out', clearProps: 'opacity,transform' });
+      ScrollTrigger.refresh();
+    }
+  });
 }
 
 function renderContributions(data, resolveProject) {
@@ -391,9 +414,11 @@ function introTimeline() {
 // invisible. These keep the trigger alive and simply never reverse.
 const ONCE = { toggleActions: 'play none none none' };
 
-/** For batch and plain triggers with onEnter: the elements that have not played yet, marked now. */
+/** For batch and plain triggers with onEnter: the elements that have not played yet, marked now.
+ *  A batch lists an element twice if it came in twice before the batch ran (a jump to a #section,
+ *  then a refresh). Two fade-ins on one element end at the first one's start, so it stays invisible. */
 function firstTime(els) {
-  const fresh = els.filter((el) => !el.dataset.shown);
+  const fresh = [...new Set(els)].filter((el) => !el.dataset.shown);
   fresh.forEach((el) => { el.dataset.shown = '1'; });
   return fresh;
 }
@@ -462,7 +487,7 @@ function revealMotion() {
 }
 
 function cardsMotion() {
-  ScrollTrigger.batch('.cards > li', {
+  ScrollTrigger.batch('.cards > li:not([hidden])', {
     start: 'top 88%',
     onEnter: (batch) => {
       const fresh = firstTime(batch);
@@ -634,7 +659,7 @@ function setupNavMenu() {
   document.addEventListener('click', (e) => {
     if (bar.classList.contains('is-open') && !bar.contains(e.target)) setOpen(false);
   });
-  window.matchMedia('(min-width: 1001px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+  window.matchMedia('(min-width: 1401px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
 }
 
 function setupScrollProgress() {

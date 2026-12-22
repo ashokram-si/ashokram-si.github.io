@@ -14,11 +14,11 @@
   <meta property="og:url" content="https://ashokram-si.github.io/">
   <meta property="og:title" content="Ashok Ram · Open-source contributor">
   <meta property="og:description" content="New features, open tasks and bug fixes in open-source developer tools and AI infrastructure, every change shipped with tests.">
-  <meta property="og:image" content="https://ashokram-si.github.io/assets/avatar.jpg">
+  <meta property="og:image" content="https://ashokram-si.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Ashok Ram">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2366676D'/%3E%3Cpath d='M32 9 52 20.5v23L32 55 12 43.5v-23z' fill='none' stroke='%23F6CD4C' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M32 20 42 37H22z' fill='%23F6CD4C'/%3E%3C/svg%3E">
@@ -110,7 +110,7 @@
           <h1 id="hero-name" class="hero__name"></h1>
           <p class="hero__handle mono"></p>
           <p class="hero__tagline"></p>
-          <p class="hero__cap mono" aria-hidden="true">// shipped to · <span data-count="shipped"></span></p>
+          <p class="hero__cap mono" aria-hidden="true">// <span data-count="shipped"></span></p>
           <ul class="shipped" aria-label="Projects that merged my work"></ul>
           <div class="hero__cta">
             <a class="btn btn--solid mono" href="#prs">See pull requests</a>
@@ -216,7 +216,8 @@
           <h2 class="sec-head__title" id="contributor-title">Contributor to</h2>
           <div class="sec-head__rule" aria-hidden="true"><span class="mono" data-count="contributing"></span></div>
         </div>
-        <ul class="cards"></ul>
+        <ul class="cards" id="cards"></ul>
+        <button class="btn btn--ghost mono cards__more" type="button" aria-expanded="false" aria-controls="cards" hidden></button>
       </div>
     </section>
 
@@ -253,9 +254,8 @@
               <tr role="row">
                 <th class="c-proj" role="columnheader" scope="col">Project</th>
                 <th class="c-what" role="columnheader" scope="col">Contribution</th>
-                <th class="c-type" role="columnheader" scope="col">Type</th>
                 <th class="c-link" role="columnheader" scope="col">Link</th>
-                <th class="c-status" role="columnheader" scope="col">Status</th>
+                <th class="c-status" role="columnheader" scope="col">Status, type</th>
                 <th class="c-date" role="columnheader" scope="col">Date</th>
               </tr>
             </thead>
@@ -285,9 +285,8 @@
               <tr role="row">
                 <th class="c-proj" role="columnheader" scope="col">Project</th>
                 <th class="c-what" role="columnheader" scope="col">What it does</th>
-                <th class="c-type" role="columnheader" scope="col">Type</th>
                 <th class="c-link" role="columnheader" scope="col">Link</th>
-                <th class="c-status" role="columnheader" scope="col">Status</th>
+                <th class="c-status" role="columnheader" scope="col">Status, type</th>
                 <th class="c-date" role="columnheader" scope="col">Date</th>
               </tr>
             </thead>
@@ -317,9 +316,8 @@
               <tr role="row">
                 <th class="c-proj" role="columnheader" scope="col">Project</th>
                 <th class="c-what" role="columnheader" scope="col">Issue</th>
-                <th class="c-type" role="columnheader" scope="col">Type</th>
                 <th class="c-link" role="columnheader" scope="col">Link</th>
-                <th class="c-status" role="columnheader" scope="col">Status</th>
+                <th class="c-status" role="columnheader" scope="col">Status, type</th>
                 <th class="c-date" role="columnheader" scope="col">Date</th>
               </tr>
             </thead>
@@ -419,7 +417,7 @@
   <footer class="foot">
     <div class="container foot__inner">
       <p class="mono foot__cmd"><span class="term__p">$</span> open <a data-bind-href="profile" data-bind="profile-text" href="#" target="_blank" rel="noopener"></a></p>
-      <p class="mono foot__note">v4 · static page, no cookies, no trackers</p>
+      <p class="mono foot__note">v5 · static page, no cookies, no trackers</p>
     </div>
   </footer>
 </body>
