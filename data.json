@@ -36,7 +36,12 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 18
+      "count": 20
+    },
+    {
+      "name": "HTML",
+      "logo": null,
+      "count": 2
     },
     {
       "name": "JavaScript",
@@ -345,7 +350,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 18,
+      "prs": 20,
       "projects": [
         {
           "name": "Chroma",
@@ -364,6 +369,12 @@
           "repo": "usememos/memos",
           "prs": 3,
           "logo": "usememos"
+        },
+        {
+          "name": "libopenapi",
+          "repo": "pb33f/libopenapi",
+          "prs": 2,
+          "logo": "pb33f"
         },
         {
           "name": "Hugo",
@@ -442,6 +453,19 @@
       ]
     },
     {
+      "name": "HTML",
+      "logo": null,
+      "prs": 2,
+      "projects": [
+        {
+          "name": "node-html-parser",
+          "repo": "taoqf/node-html-parser",
+          "prs": 2,
+          "logo": null
+        }
+      ]
+    },
+    {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
       "prs": 2,
@@ -509,13 +533,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "117",
+    "Pull requests opened": "121",
     "Merged": "47",
-    "Under review": "59",
+    "Under review": "63",
     "Features built": "25",
-    "Projects I contribute to": "41",
+    "Projects I contribute to": "43",
     "Issue investigations posted": "1",
-    "Issues filed": "54"
+    "Issues filed": "58"
   },
   "contributing_to": [
     {
@@ -855,6 +879,30 @@
       "logo": null
     },
     {
+      "name": "libopenapi",
+      "repo": "pb33f/libopenapi",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/pb33f/libopenapi/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "pb33f"
+    },
+    {
+      "name": "node-html-parser",
+      "repo": "taoqf/node-html-parser",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/taoqf/node-html-parser/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": null
+    },
+    {
       "name": "GridCraft",
       "repo": "storytold/gridcraft",
       "prs": 2,
@@ -1012,6 +1060,50 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-22",
+      "project": "libopenapi",
+      "what": "Mock data often broke the length limits in the API description, so a two letter country code came out as no-word-found-2-2; the text now fits its limits",
+      "url": "https://github.com/pb33f/libopenapi/pull/763",
+      "ref": "pb33f/libopenapi#763",
+      "kind": "pr",
+      "feature": false,
+      "logo": "pb33f",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "libopenapi",
+      "what": "Mock data said true even where only false is allowed, so a mocked error response looked like a success; yes or no values now follow the description",
+      "url": "https://github.com/pb33f/libopenapi/pull/762",
+      "ref": "pb33f/libopenapi#762",
+      "kind": "pr",
+      "feature": false,
+      "logo": "pb33f",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "node-html-parser",
+      "what": "Moving part of a page with replaceWith() or set_content() left a second copy in the old place; the part is now moved",
+      "url": "https://github.com/taoqf/node-html-parser/pull/383",
+      "ref": "taoqf/node-html-parser#383",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "node-html-parser",
+      "what": "closest() found the wrong element, or none, when the search looked at neighbours or children; it now gives the right answer and is much faster on deep pages",
+      "url": "https://github.com/taoqf/node-html-parser/pull/382",
+      "ref": "taoqf/node-html-parser#382",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-22",
       "project": "swag",
@@ -2314,6 +2406,40 @@
   "issues": [
     {
       "date": "2026-12-22",
+      "project": "node-html-parser",
+      "repo": "taoqf/node-html-parser",
+      "what": "replaceWith() and set_content() leave a moved node in its old place too",
+      "url": "https://github.com/taoqf/node-html-parser/issues/381",
+      "ref": "taoqf/node-html-parser#381",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "taoqf/node-html-parser#383",
+        "url": "https://github.com/taoqf/node-html-parser/pull/383",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
+    },
+    {
+      "date": "2026-12-22",
+      "project": "node-html-parser",
+      "repo": "taoqf/node-html-parser",
+      "what": "closest() gives wrong results for selectors that look at siblings or children",
+      "url": "https://github.com/taoqf/node-html-parser/issues/380",
+      "ref": "taoqf/node-html-parser#380",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "taoqf/node-html-parser#382",
+        "url": "https://github.com/taoqf/node-html-parser/pull/382",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
+    },
+    {
+      "date": "2026-12-22",
       "project": "swag",
       "repo": "swaggo/swag",
       "what": "@Param description is cut off at an escaped quote",
@@ -2345,6 +2471,40 @@
       },
       "status": "OPEN",
       "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "libopenapi",
+      "repo": "pb33f/libopenapi",
+      "what": "renderer: mocked strings break minLength and maxLength (no-word-found-2-2)",
+      "url": "https://github.com/pb33f/libopenapi/issues/761",
+      "ref": "pb33f/libopenapi#761",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "pb33f/libopenapi#763",
+        "url": "https://github.com/pb33f/libopenapi/pull/763",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "pb33f"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "libopenapi",
+      "repo": "pb33f/libopenapi",
+      "what": "renderer: mocked booleans ignore enum and examples",
+      "url": "https://github.com/pb33f/libopenapi/issues/760",
+      "ref": "pb33f/libopenapi#760",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "pb33f/libopenapi#762",
+        "url": "https://github.com/pb33f/libopenapi/pull/762",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "pb33f"
     },
     {
       "date": "2026-12-22",
@@ -3591,7 +3751,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1624,
+    "total": 1636,
     "weeks": [
       [
         {
@@ -5545,7 +5705,7 @@
         {
           "date": "2026-10-27",
           "count": 51,
-          "level": 3,
+          "level": 2,
           "weekday": 2
         },
         {
@@ -5601,7 +5761,7 @@
         {
           "date": "2026-11-05",
           "count": 27,
-          "level": 2,
+          "level": 1,
           "weekday": 4
         },
         {
@@ -5639,7 +5799,7 @@
         {
           "date": "2026-11-11",
           "count": 81,
-          "level": 4,
+          "level": 3,
           "weekday": 3
         },
         {
@@ -5701,7 +5861,7 @@
         {
           "date": "2026-11-21",
           "count": 26,
-          "level": 2,
+          "level": 1,
           "weekday": 6
         }
       ],
@@ -5721,7 +5881,7 @@
         {
           "date": "2026-11-24",
           "count": 80,
-          "level": 4,
+          "level": 3,
           "weekday": 2
         },
         {
@@ -5896,7 +6056,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 101,
+          "count": 113,
           "level": 4,
           "weekday": 2
         }
