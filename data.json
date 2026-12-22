@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 20
+      "count": 23
     },
     {
       "name": "HTML",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 47,
+      "count": 51,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -88,6 +88,11 @@
     {
       "name": "Chroma",
       "repo": "alecthomas/chroma",
+      "logo": null
+    },
+    {
+      "name": "kin-openapi",
+      "repo": "getkin/kin-openapi",
       "logo": null
     },
     {
@@ -350,7 +355,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 20,
+      "prs": 23,
       "projects": [
         {
           "name": "Chroma",
@@ -362,6 +367,12 @@
           "name": "kin-openapi",
           "repo": "getkin/kin-openapi",
           "prs": 5,
+          "logo": null
+        },
+        {
+          "name": "gomarkdown",
+          "repo": "gomarkdown/markdown",
+          "prs": 3,
           "logo": null
         },
         {
@@ -533,13 +544,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "121",
-    "Merged": "47",
-    "Under review": "63",
+    "Pull requests opened": "124",
+    "Merged": "48",
+    "Under review": "65",
     "Features built": "25",
-    "Projects I contribute to": "43",
+    "Projects I contribute to": "44",
     "Issue investigations posted": "1",
-    "Issues filed": "58"
+    "Issues filed": "61"
   },
   "contributing_to": [
     {
@@ -723,6 +734,18 @@
       "logo": "oxc-project"
     },
     {
+      "name": "kin-openapi",
+      "repo": "getkin/kin-openapi",
+      "prs": 5,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/getkin/kin-openapi/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": null
+    },
+    {
       "name": "Grafana",
       "repo": "grafana/grafana",
       "prs": 3,
@@ -867,15 +890,15 @@
       "logo": "meltano"
     },
     {
-      "name": "kin-openapi",
-      "repo": "getkin/kin-openapi",
-      "prs": 5,
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "prs": 3,
       "merged": 0,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/getkin/kin-openapi/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
+      "state": "listed",
       "logo": null
     },
     {
@@ -1062,6 +1085,39 @@
   "contributions": [
     {
       "date": "2026-12-22",
+      "project": "gomarkdown",
+      "what": "Writing Markdown back out turned a reference link such as [the tree][] followed by text in parentheses into a link to somewhere else; the link now stays as it was",
+      "url": "https://github.com/gomarkdown/markdown/pull/413",
+      "ref": "gomarkdown/markdown#413",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "gomarkdown",
+      "what": "Italic text with an underscore inside a word, such as _snake_case_, was cut in half; the whole text is italic now",
+      "url": "https://github.com/gomarkdown/markdown/pull/412",
+      "ref": "gomarkdown/markdown#412",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "gomarkdown",
+      "what": "Code blocks in list items and footnotes started with an empty line that was not in the source; the code now starts at its first line",
+      "url": "https://github.com/gomarkdown/markdown/pull/411",
+      "ref": "gomarkdown/markdown#411",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
       "project": "libopenapi",
       "what": "Mock data often broke the length limits in the API description, so a two letter country code came out as no-word-found-2-2; the text now fits its limits",
       "url": "https://github.com/pb33f/libopenapi/pull/763",
@@ -1223,7 +1279,7 @@
       "kind": "pr",
       "feature": false,
       "logo": null,
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-22",
@@ -2508,6 +2564,57 @@
     },
     {
       "date": "2026-12-22",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "md: a reference link before text in parentheses becomes another link",
+      "url": "https://github.com/gomarkdown/markdown/issues/410",
+      "ref": "gomarkdown/markdown#410",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#413",
+        "url": "https://github.com/gomarkdown/markdown/pull/413",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
+    },
+    {
+      "date": "2026-12-22",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "NoIntraEmphasis: _snake_case_ becomes _snake<em>case</em>",
+      "url": "https://github.com/gomarkdown/markdown/issues/409",
+      "ref": "gomarkdown/markdown#409",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#412",
+        "url": "https://github.com/gomarkdown/markdown/pull/412",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
+    },
+    {
+      "date": "2026-12-22",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "A fenced code block in a list item starts with an empty line",
+      "url": "https://github.com/gomarkdown/markdown/issues/408",
+      "ref": "gomarkdown/markdown#408",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#411",
+        "url": "https://github.com/gomarkdown/markdown/pull/411",
+        "merged": false
+      },
+      "status": "RESOLVED",
+      "logo": null
+    },
+    {
+      "date": "2026-12-22",
       "project": "kin-openapi",
       "repo": "getkin/kin-openapi",
       "what": "openapi2conv: FromV3 writes a dangling reference for a shared form body",
@@ -2520,7 +2627,7 @@
         "url": "https://github.com/getkin/kin-openapi/pull/1521",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": null
     },
     {
@@ -2537,7 +2644,7 @@
         "url": "https://github.com/getkin/kin-openapi/pull/1519",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": null
     },
     {
@@ -2552,9 +2659,9 @@
       "fix": {
         "ref": "getkin/kin-openapi#1517",
         "url": "https://github.com/getkin/kin-openapi/pull/1517",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": null
     },
     {
@@ -3751,7 +3858,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1639,
+    "total": 1653,
     "weeks": [
       [
         {
@@ -5711,7 +5818,7 @@
         {
           "date": "2026-10-28",
           "count": 91,
-          "level": 4,
+          "level": 3,
           "weekday": 3
         },
         {
@@ -5875,7 +5982,7 @@
         {
           "date": "2026-11-23",
           "count": 59,
-          "level": 3,
+          "level": 2,
           "weekday": 1
         },
         {
@@ -5905,7 +6012,7 @@
         {
           "date": "2026-11-28",
           "count": 30,
-          "level": 2,
+          "level": 1,
           "weekday": 6
         }
       ],
@@ -5925,7 +6032,7 @@
         {
           "date": "2026-12-01",
           "count": 32,
-          "level": 2,
+          "level": 1,
           "weekday": 2
         },
         {
@@ -6056,7 +6163,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 116,
+          "count": 130,
           "level": 4,
           "weekday": 2
         }
