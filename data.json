@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 7
+      "count": 8
     },
     {
       "name": "JavaScript",
@@ -377,19 +377,19 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 7,
+      "prs": 8,
       "projects": [
+        {
+          "name": "kin-openapi",
+          "repo": "getkin/kin-openapi",
+          "prs": 3,
+          "logo": null
+        },
         {
           "name": "memos",
           "repo": "usememos/memos",
           "prs": 3,
           "logo": "usememos"
-        },
-        {
-          "name": "kin-openapi",
-          "repo": "getkin/kin-openapi",
-          "prs": 2,
-          "logo": null
         },
         {
           "name": "Hugo",
@@ -492,13 +492,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "106",
+    "Pull requests opened": "107",
     "Merged": "40",
-    "Under review": "55",
+    "Under review": "56",
     "Features built": "25",
     "Projects I contribute to": "39",
     "Issue investigations posted": "1",
-    "Issues filed": "50"
+    "Issues filed": "51"
   },
   "contributing_to": [
     {
@@ -816,7 +816,7 @@
     {
       "name": "kin-openapi",
       "repo": "getkin/kin-openapi",
-      "prs": 2,
+      "prs": 3,
       "merged": 0,
       "closed": 0,
       "features": 0,
@@ -971,6 +971,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "what": "Converting OpenAPI 3 to Swagger 2 dropped the discriminator, the setting that says which type an object is; it is now written back",
+      "url": "https://github.com/getkin/kin-openapi/pull/1517",
+      "ref": "getkin/kin-openapi#1517",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-22",
       "project": "kin-openapi",
@@ -2171,6 +2182,23 @@
       "date": "2026-12-22",
       "project": "kin-openapi",
       "repo": "getkin/kin-openapi",
+      "what": "openapi2conv: FromV3 drops the discriminator",
+      "url": "https://github.com/getkin/kin-openapi/issues/1516",
+      "ref": "getkin/kin-openapi#1516",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "getkin/kin-openapi#1517",
+        "url": "https://github.com/getkin/kin-openapi/pull/1517",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
+    },
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "repo": "getkin/kin-openapi",
       "what": "openapi2conv: FromV3 writes a dangling reference for a form field that uses $ref",
       "url": "https://github.com/getkin/kin-openapi/issues/1512",
       "ref": "getkin/kin-openapi#1512",
@@ -3361,7 +3389,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1555,
+    "total": 1561,
     "weeks": [
       [
         {
@@ -5666,7 +5694,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 32,
+          "count": 38,
           "level": 2,
           "weekday": 2
         }
