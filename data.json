@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 71
+      "count": 72
     },
     {
       "name": "C++",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 5
+      "count": 6
     },
     {
       "name": "JavaScript",
@@ -195,7 +195,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 71,
+      "prs": 72,
       "projects": [
         {
           "name": "Turso",
@@ -206,7 +206,7 @@
         {
           "name": "CADCraft",
           "repo": "storytold/cadcraft",
-          "prs": 7,
+          "prs": 8,
           "logo": "storytold-cadcraft"
         },
         {
@@ -377,7 +377,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 5,
+      "prs": 6,
       "projects": [
         {
           "name": "memos",
@@ -390,6 +390,12 @@
           "repo": "gohugoio/hugo",
           "prs": 1,
           "logo": "gohugoio"
+        },
+        {
+          "name": "kin-openapi",
+          "repo": "getkin/kin-openapi",
+          "prs": 1,
+          "logo": null
         },
         {
           "name": "qq",
@@ -486,13 +492,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "102",
+    "Pull requests opened": "104",
     "Merged": "40",
-    "Under review": "51",
+    "Under review": "53",
     "Features built": "25",
-    "Projects I contribute to": "38",
+    "Projects I contribute to": "39",
     "Issue investigations posted": "1",
-    "Issues filed": "47"
+    "Issues filed": "49"
   },
   "contributing_to": [
     {
@@ -510,7 +516,7 @@
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
-      "prs": 7,
+      "prs": 8,
       "merged": 4,
       "closed": 0,
       "features": 1,
@@ -844,6 +850,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "kin-openapi",
+      "repo": "getkin/kin-openapi",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/getkin/kin-openapi/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": null
+    },
+    {
       "name": "qq",
       "repo": "JFryy/qq",
       "prs": 1,
@@ -953,6 +971,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-22",
+      "project": "CADCraft",
+      "what": "Lengthening a sloped line tilted it and gave it the wrong length; LENGTHEN and the end grip now follow the line in 3D, so it keeps its slope",
+      "url": "https://github.com/storytold/cadcraft/pull/4506",
+      "ref": "storytold/cadcraft#4506",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "what": "Converting between Swagger 2 and OpenAPI 3 lost \"this value may be null\" on the values of a map, so a valid null was refused; it is now translated both ways, at every depth",
+      "url": "https://github.com/getkin/kin-openapi/pull/1511",
+      "ref": "getkin/kin-openapi#1511",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-20",
       "project": "CADCraft",
@@ -2088,6 +2128,36 @@
     }
   ],
   "issues": [
+    {
+      "date": "2026-12-22",
+      "project": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "what": "Properties shows and sets a sloped line's length in plan, LIST gives it in 3D",
+      "url": "https://github.com/storytold/cadcraft/issues/4505",
+      "ref": "storytold/cadcraft#4505",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "repo": "getkin/kin-openapi",
+      "what": "openapi2conv: x-nullable and nullable are not converted under additionalProperties",
+      "url": "https://github.com/getkin/kin-openapi/issues/1510",
+      "ref": "getkin/kin-openapi#1510",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "getkin/kin-openapi#1511",
+        "url": "https://github.com/getkin/kin-openapi/pull/1511",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
+    },
     {
       "date": "2026-12-20",
       "project": "CADCraft",
@@ -3248,7 +3318,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1536,
+    "total": 1544,
     "weeks": [
       [
         {
@@ -5553,8 +5623,8 @@
         },
         {
           "date": "2026-12-22",
-          "count": 13,
-          "level": 1,
+          "count": 21,
+          "level": 2,
           "weekday": 2
         }
       ]
