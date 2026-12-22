@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 38
+      "count": 40
     },
     {
       "name": "HTML",
@@ -85,6 +85,11 @@
     }
   ],
   "shipped_to": [
+    {
+      "name": "Restish",
+      "repo": "rest-sh/restish",
+      "logo": "rest-sh"
+    },
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
@@ -360,7 +365,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 38,
+      "prs": 40,
       "projects": [
         {
           "name": "Chroma",
@@ -373,6 +378,12 @@
           "repo": "getkin/kin-openapi",
           "prs": 5,
           "logo": "getkin"
+        },
+        {
+          "name": "Fuego",
+          "repo": "go-fuego/fuego",
+          "prs": 3,
+          "logo": "go-fuego"
         },
         {
           "name": "goa",
@@ -393,10 +404,10 @@
           "logo": "usememos"
         },
         {
-          "name": "Fuego",
-          "repo": "go-fuego/fuego",
+          "name": "Restish",
+          "repo": "rest-sh/restish",
           "prs": 2,
-          "logo": "go-fuego"
+          "logo": "rest-sh"
         },
         {
           "name": "go-rest-template",
@@ -427,12 +438,6 @@
           "repo": "gohugoio/hugo",
           "prs": 1,
           "logo": "gohugoio"
-        },
-        {
-          "name": "Restish",
-          "repo": "rest-sh/restish",
-          "prs": 1,
-          "logo": "rest-sh"
         },
         {
           "name": "Sveltos addon-controller",
@@ -615,13 +620,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "141",
-    "Merged": "54",
-    "Under review": "76",
+    "Pull requests opened": "143",
+    "Merged": "55",
+    "Under review": "77",
     "Features built": "25",
     "Projects I contribute to": "55",
     "Issue investigations posted": "1",
-    "Issues filed": "79"
+    "Issues filed": "81"
   },
   "contributing_to": [
     {
@@ -841,6 +846,18 @@
       "logo": "grafana"
     },
     {
+      "name": "Restish",
+      "repo": "rest-sh/restish",
+      "prs": 2,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/rest-sh/restish/graphs/contributors",
+      "state": "listed",
+      "logo": "rest-sh"
+    },
+    {
       "name": "AnythingLLM",
       "repo": "Mintplex-Labs/anything-llm",
       "prs": 1,
@@ -973,6 +990,18 @@
       "logo": "meltano"
     },
     {
+      "name": "Fuego",
+      "repo": "go-fuego/fuego",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/go-fuego/fuego/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "go-fuego"
+    },
+    {
       "name": "goa",
       "repo": "goadesign/goa",
       "prs": 3,
@@ -983,18 +1012,6 @@
       "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "goadesign"
-    },
-    {
-      "name": "Fuego",
-      "repo": "go-fuego/fuego",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/go-fuego/fuego/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "go-fuego"
     },
     {
       "name": "oapi-codegen",
@@ -1141,18 +1158,6 @@
       "logo": "projectsveltos"
     },
     {
-      "name": "Restish",
-      "repo": "rest-sh/restish",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/rest-sh/restish/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "rest-sh"
-    },
-    {
       "name": "oasdiff",
       "repo": "oasdiff/oasdiff",
       "prs": 1,
@@ -1288,6 +1293,28 @@
   "contributions": [
     {
       "date": "2026-12-23",
+      "project": "Fuego",
+      "what": "A server with a type that contains itself, such as a category with child categories, crashed at start; it starts again and its API docs show the type",
+      "url": "https://github.com/go-fuego/fuego/pull/957",
+      "ref": "go-fuego/fuego#957",
+      "kind": "pr",
+      "feature": false,
+      "logo": "go-fuego",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Restish",
+      "what": "Tables in the terminal broke apart when a value had a line break, Chinese text or an emoji; every record now stays on one straight row",
+      "url": "https://github.com/rest-sh/restish/pull/468",
+      "ref": "rest-sh/restish#468",
+      "kind": "pr",
+      "feature": false,
+      "logo": "rest-sh",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
       "project": "goa",
       "what": "A value of any type in a query, header or cookie left the generated code without an import, and an empty one was sent as the text <nil>; now the code compiles and empty values are left out",
       "url": "https://github.com/goadesign/goa/pull/4121",
@@ -1416,7 +1443,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "rest-sh",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -2939,6 +2966,23 @@
       "date": "2026-12-22",
       "project": "Restish",
       "repo": "rest-sh/restish",
+      "what": "Table output breaks on line breaks, CJK text and emoji",
+      "url": "https://github.com/rest-sh/restish/issues/467",
+      "ref": "rest-sh/restish#467",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "rest-sh/restish#468",
+        "url": "https://github.com/rest-sh/restish/pull/468",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "rest-sh"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Restish",
+      "repo": "rest-sh/restish",
       "what": "Large numbers become 1e+06 in tables, lines, YAML, form bodies and bulk URLs",
       "url": "https://github.com/rest-sh/restish/issues/464",
       "ref": "rest-sh/restish#464",
@@ -2947,7 +2991,7 @@
       "fix": {
         "ref": "rest-sh/restish#465",
         "url": "https://github.com/rest-sh/restish/pull/465",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "rest-sh"
@@ -3177,6 +3221,23 @@
       },
       "status": "OPEN",
       "logo": "goadesign"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Fuego",
+      "repo": "go-fuego/fuego",
+      "what": "Server crashes with a stack overflow when a route uses a recursive type",
+      "url": "https://github.com/go-fuego/fuego/issues/956",
+      "ref": "go-fuego/fuego#956",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "go-fuego/fuego#957",
+        "url": "https://github.com/go-fuego/fuego/pull/957",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "go-fuego"
     },
     {
       "date": "2026-12-22",
@@ -4542,7 +4603,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1738,
+    "total": 1746,
     "weeks": [
       [
         {
@@ -6853,7 +6914,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 80,
+          "count": 88,
           "level": 3,
           "weekday": 3
         }
