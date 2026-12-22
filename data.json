@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 13
+      "count": 18
     },
     {
       "name": "JavaScript",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 43,
+      "count": 47,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -343,6 +343,49 @@
       ]
     },
     {
+      "name": "Go",
+      "logo": "assets/lang/go-original.svg",
+      "prs": 18,
+      "projects": [
+        {
+          "name": "Chroma",
+          "repo": "alecthomas/chroma",
+          "prs": 7,
+          "logo": null
+        },
+        {
+          "name": "kin-openapi",
+          "repo": "getkin/kin-openapi",
+          "prs": 5,
+          "logo": null
+        },
+        {
+          "name": "memos",
+          "repo": "usememos/memos",
+          "prs": 3,
+          "logo": "usememos"
+        },
+        {
+          "name": "Hugo",
+          "repo": "gohugoio/hugo",
+          "prs": 1,
+          "logo": "gohugoio"
+        },
+        {
+          "name": "qq",
+          "repo": "JFryy/qq",
+          "prs": 1,
+          "logo": null
+        },
+        {
+          "name": "swag",
+          "repo": "swaggo/swag",
+          "prs": 1,
+          "logo": "swaggo"
+        }
+      ]
+    },
+    {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
       "prs": 17,
@@ -376,43 +419,6 @@
           "repo": "rerun-build/rerun",
           "prs": 1,
           "logo": "rerun-build"
-        }
-      ]
-    },
-    {
-      "name": "Go",
-      "logo": "assets/lang/go-original.svg",
-      "prs": 13,
-      "projects": [
-        {
-          "name": "kin-openapi",
-          "repo": "getkin/kin-openapi",
-          "prs": 5,
-          "logo": null
-        },
-        {
-          "name": "Chroma",
-          "repo": "alecthomas/chroma",
-          "prs": 3,
-          "logo": null
-        },
-        {
-          "name": "memos",
-          "repo": "usememos/memos",
-          "prs": 3,
-          "logo": "usememos"
-        },
-        {
-          "name": "Hugo",
-          "repo": "gohugoio/hugo",
-          "prs": 1,
-          "logo": "gohugoio"
-        },
-        {
-          "name": "qq",
-          "repo": "JFryy/qq",
-          "prs": 1,
-          "logo": null
         }
       ]
     },
@@ -503,15 +509,27 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "112",
-    "Merged": "43",
-    "Under review": "58",
+    "Pull requests opened": "117",
+    "Merged": "47",
+    "Under review": "59",
     "Features built": "25",
-    "Projects I contribute to": "40",
+    "Projects I contribute to": "41",
     "Issue investigations posted": "1",
-    "Issues filed": "53"
+    "Issues filed": "54"
   },
   "contributing_to": [
+    {
+      "name": "Chroma",
+      "repo": "alecthomas/chroma",
+      "prs": 7,
+      "merged": 7,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/alecthomas/chroma/graphs/contributors",
+      "state": "listed",
+      "logo": null
+    },
     {
       "name": "VectorCraft",
       "repo": "storytold/vectorcraft",
@@ -559,18 +577,6 @@
       "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
       "state": "merged",
       "logo": "biomejs"
-    },
-    {
-      "name": "Chroma",
-      "repo": "alecthomas/chroma",
-      "prs": 3,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/alecthomas/chroma/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": null
     },
     {
       "name": "memos",
@@ -885,6 +891,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "swag",
+      "repo": "swaggo/swag",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/swaggo/swag/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "swaggo"
+    },
+    {
       "name": "qq",
       "repo": "JFryy/qq",
       "prs": 1,
@@ -994,6 +1012,61 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-22",
+      "project": "swag",
+      "what": "The docs for an API parameter lost everything after the first quoted word in its description; the whole text is now kept, and the formatter leaves it alone",
+      "url": "https://github.com/swaggo/swag/pull/2256",
+      "ref": "swaggo/swag#2256",
+      "kind": "pr",
+      "feature": false,
+      "logo": "swaggo",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Chroma",
+      "what": "Meson build files that join paths with /, compare numbers or use a plain 0 were marked as errors; all of its operators are now known",
+      "url": "https://github.com/alecthomas/chroma/pull/1735",
+      "ref": "alecthomas/chroma#1735",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "MERGED"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Chroma",
+      "what": "C# strings with a value and an escaped quote in them ($\"\\\"{key}\\\"\") ended too early, so the rest was coloured as code; they are now read to the end",
+      "url": "https://github.com/alecthomas/chroma/pull/1734",
+      "ref": "alecthomas/chroma#1734",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "MERGED"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Chroma",
+      "what": "C++ templates with class... Args or class = void were marked as errors; they are now highlighted properly",
+      "url": "https://github.com/alecthomas/chroma/pull/1733",
+      "ref": "alecthomas/chroma#1733",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "MERGED"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Chroma",
+      "what": "SwiftUI bindings such as $showingHelp were marked as errors; they are now highlighted as variables",
+      "url": "https://github.com/alecthomas/chroma/pull/1732",
+      "ref": "alecthomas/chroma#1732",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "MERGED"
+    },
     {
       "date": "2026-12-22",
       "project": "Chroma",
@@ -2239,6 +2312,23 @@
     }
   ],
   "issues": [
+    {
+      "date": "2026-12-22",
+      "project": "swag",
+      "repo": "swaggo/swag",
+      "what": "@Param description is cut off at an escaped quote",
+      "url": "https://github.com/swaggo/swag/issues/2255",
+      "ref": "swaggo/swag#2255",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "swaggo/swag#2256",
+        "url": "https://github.com/swaggo/swag/pull/2256",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "swaggo"
+    },
     {
       "date": "2026-12-22",
       "project": "CADCraft",
@@ -3501,7 +3591,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1604,
+    "total": 1621,
     "weeks": [
       [
         {
@@ -5473,13 +5563,13 @@
         {
           "date": "2026-10-30",
           "count": 71,
-          "level": 4,
+          "level": 3,
           "weekday": 5
         },
         {
           "date": "2026-10-31",
           "count": 22,
-          "level": 2,
+          "level": 1,
           "weekday": 6
         }
       ],
@@ -5517,7 +5607,7 @@
         {
           "date": "2026-11-06",
           "count": 67,
-          "level": 4,
+          "level": 3,
           "weekday": 5
         },
         {
@@ -5561,7 +5651,7 @@
         {
           "date": "2026-11-13",
           "count": 48,
-          "level": 3,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -5593,7 +5683,7 @@
         {
           "date": "2026-11-18",
           "count": 42,
-          "level": 3,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -5605,7 +5695,7 @@
         {
           "date": "2026-11-20",
           "count": 68,
-          "level": 4,
+          "level": 3,
           "weekday": 5
         },
         {
@@ -5637,7 +5727,7 @@
         {
           "date": "2026-11-25",
           "count": 69,
-          "level": 4,
+          "level": 3,
           "weekday": 3
         },
         {
@@ -5649,7 +5739,7 @@
         {
           "date": "2026-11-27",
           "count": 23,
-          "level": 2,
+          "level": 1,
           "weekday": 5
         },
         {
@@ -5775,7 +5865,7 @@
         {
           "date": "2026-12-17",
           "count": 47,
-          "level": 3,
+          "level": 2,
           "weekday": 4
         },
         {
@@ -5806,7 +5896,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 81,
+          "count": 98,
           "level": 4,
           "weekday": 2
         }
