@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 36
+      "count": 38
     },
     {
       "name": "HTML",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 54,
+      "count": 55,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -360,7 +360,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 36,
+      "prs": 38,
       "projects": [
         {
           "name": "Chroma",
@@ -373,6 +373,12 @@
           "repo": "getkin/kin-openapi",
           "prs": 5,
           "logo": "getkin"
+        },
+        {
+          "name": "goa",
+          "repo": "goadesign/goa",
+          "prs": 3,
+          "logo": "goadesign"
         },
         {
           "name": "gomarkdown",
@@ -433,12 +439,6 @@
           "repo": "projectsveltos/addon-controller",
           "prs": 1,
           "logo": "projectsveltos"
-        },
-        {
-          "name": "goa",
-          "repo": "goadesign/goa",
-          "prs": 1,
-          "logo": "goadesign"
         },
         {
           "name": "oasdiff",
@@ -615,13 +615,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "139",
+    "Pull requests opened": "141",
     "Merged": "54",
-    "Under review": "74",
+    "Under review": "76",
     "Features built": "25",
     "Projects I contribute to": "55",
     "Issue investigations posted": "1",
-    "Issues filed": "76"
+    "Issues filed": "79"
   },
   "contributing_to": [
     {
@@ -973,6 +973,18 @@
       "logo": "meltano"
     },
     {
+      "name": "goa",
+      "repo": "goadesign/goa",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "goadesign"
+    },
+    {
       "name": "Fuego",
       "repo": "go-fuego/fuego",
       "prs": 2,
@@ -1141,18 +1153,6 @@
       "logo": "rest-sh"
     },
     {
-      "name": "goa",
-      "repo": "goadesign/goa",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "goadesign"
-    },
-    {
       "name": "oasdiff",
       "repo": "oasdiff/oasdiff",
       "prs": 1,
@@ -1286,6 +1286,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "goa",
+      "what": "A value of any type in a query, header or cookie left the generated code without an import, and an empty one was sent as the text <nil>; now the code compiles and empty values are left out",
+      "url": "https://github.com/goadesign/goa/pull/4121",
+      "ref": "goadesign/goa#4121",
+      "kind": "pr",
+      "feature": false,
+      "logo": "goadesign",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "goa",
+      "what": "A default on a parameter, header or cookie with its own validated type produced code that did not compile; the checks now match how each value is declared",
+      "url": "https://github.com/goadesign/goa/pull/4119",
+      "ref": "goadesign/goa#4119",
+      "kind": "pr",
+      "feature": false,
+      "logo": "goadesign",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "Fuego",
@@ -2927,7 +2949,7 @@
         "url": "https://github.com/rest-sh/restish/pull/465",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "rest-sh"
     },
     {
@@ -3091,6 +3113,53 @@
       },
       "status": "RESOLVED",
       "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "goa",
+      "repo": "goadesign/goa",
+      "what": "Arrays of a named type do not compile in path parameters and headers",
+      "url": "https://github.com/goadesign/goa/issues/4120",
+      "ref": "goadesign/goa#4120",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "goadesign"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "goa",
+      "repo": "goadesign/goa",
+      "what": "Any in a query parameter, header or cookie: missing fmt import, and the client sends <nil>",
+      "url": "https://github.com/goadesign/goa/issues/4118",
+      "ref": "goadesign/goa#4118",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "goadesign/goa#4121",
+        "url": "https://github.com/goadesign/goa/pull/4121",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "goadesign"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "goa",
+      "repo": "goadesign/goa",
+      "what": "Default on an attribute with a validated named type breaks generated params, headers and cookies",
+      "url": "https://github.com/goadesign/goa/issues/4117",
+      "ref": "goadesign/goa#4117",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "goadesign/goa#4119",
+        "url": "https://github.com/goadesign/goa/pull/4119",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "goadesign"
     },
     {
       "date": "2026-12-22",
@@ -4473,7 +4542,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1729,
+    "total": 1738,
     "weeks": [
       [
         {
@@ -6784,7 +6853,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 71,
+          "count": 80,
           "level": 3,
           "weekday": 3
         }
