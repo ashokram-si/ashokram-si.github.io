@@ -168,7 +168,7 @@ export function createPrTable(root, contributions, { resolveProject, animate, op
     return h('tr', { class: 'prt-row', role: 'row' },
       h('td', { class: 'prt-proj', role: 'cell' },
         h('span', { class: 'prt-proj__in' },
-          logoTile(proj.logo, proj.monogram, 36),
+          logoTile(proj.logo, proj.monogram, 48),
           h('span', { class: 'prt-proj__name', text: c.project }))),
       h('td', { class: 'prt-what', role: 'cell' },
         h('p', { class: 'prt-what__text', text: c.what }),

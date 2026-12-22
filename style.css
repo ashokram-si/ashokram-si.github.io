@@ -995,11 +995,11 @@ h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.05; color: var(--ink); 
 .prt-row { transition: background .2s; }
 .prt-row:hover { background: var(--wash); }
 .prt-proj__in { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.prt-proj .logo, .prt-proj .mono-tile { width: 36px; height: 36px; padding: 3px; }
+.prt-proj .logo, .prt-proj .mono-tile { width: 48px; height: 48px; padding: 3px; }
 .prt-proj .mono-tile { font-size: 11px; padding: 0; }
 .prt-proj .mono-tile::after { left: 6px; right: 6px; bottom: 4px; height: 2px; }
 .prt-proj__name { font-size: 15px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
-.prt-status .pill, .prt-status .type { display: block; width: fit-content; }
+.prt-status .pill, .prt-status .type { display: block; box-sizing: border-box; width: 124px; text-align: center; }
 .prt-status .type { margin-top: 8px; }
 .prt-what__text {
   overflow-wrap: anywhere;
