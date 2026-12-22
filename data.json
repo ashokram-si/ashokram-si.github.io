@@ -491,7 +491,7 @@
     "Issue investigations posted": "1",
     "Fixes ready locally, awaiting submission": "3",
     "Projects I contribute to": "50",
-    "Features built": "24",
+    "Features built": "25",
     "Issues filed": "47"
   },
   "contributing_to": [
@@ -513,7 +513,7 @@
       "prs": 3,
       "merged": 0,
       "closed": 0,
-      "features": 1,
+      "features": 2,
       "comments": 0,
       "link": "https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
@@ -1649,11 +1649,11 @@
     {
       "date": "2026-11-02",
       "project": "LightCraft",
-      "what": "A JPEG carrying its edits in embedded metadata imported with none of them; import now reads them as the app's own Read Metadata command already did, without re-applying edits already baked into the pixels",
+      "what": "A setting that applies the edits saved inside a JPEG, on import and when its metadata is read again, for originals whose pixels don't have them yet; off by default, so exported JPEGs aren't edited twice",
       "url": "https://github.com/storytold/lightcraft/pull/3607",
       "ref": "storytold/lightcraft#3607",
       "kind": "pr",
-      "feature": false,
+      "feature": true,
       "logo": "storytold-lightcraft",
       "status": "IN REVIEW"
     },
@@ -3248,7 +3248,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1525,
+    "total": 1528,
     "weeks": [
       [
         {
@@ -5553,7 +5553,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 2,
+          "count": 5,
           "level": 1,
           "weekday": 2
         }
