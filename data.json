@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 73
+      "count": 74
     },
     {
       "name": "C++",
@@ -21,7 +21,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "count": 4
+      "count": 5
     },
     {
       "name": "TypeScript",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 23
+      "count": 36
     },
     {
       "name": "HTML",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 53,
+      "count": 54,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -215,7 +215,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 73,
+      "prs": 74,
       "projects": [
         {
           "name": "CADCraft",
@@ -254,6 +254,12 @@
           "logo": "biomejs"
         },
         {
+          "name": "LightCraft",
+          "repo": "storytold/lightcraft",
+          "prs": 4,
+          "logo": "storytold-lightcraft"
+        },
+        {
           "name": "VectorCraft",
           "repo": "storytold/vectorcraft",
           "prs": 4,
@@ -276,12 +282,6 @@
           "repo": "storytold/designcraft",
           "prs": 3,
           "logo": "storytold-designcraft"
-        },
-        {
-          "name": "LightCraft",
-          "repo": "storytold/lightcraft",
-          "prs": 3,
-          "logo": "storytold-lightcraft"
         },
         {
           "name": "Craft Launcher",
@@ -360,7 +360,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 23,
+      "prs": 36,
       "projects": [
         {
           "name": "Chroma",
@@ -387,10 +387,34 @@
           "logo": "usememos"
         },
         {
+          "name": "Fuego",
+          "repo": "go-fuego/fuego",
+          "prs": 2,
+          "logo": "go-fuego"
+        },
+        {
+          "name": "go-rest-template",
+          "repo": "antoniopaya22/go-rest-template",
+          "prs": 2,
+          "logo": "antoniopaya22"
+        },
+        {
           "name": "libopenapi",
           "repo": "pb33f/libopenapi",
           "prs": 2,
           "logo": "pb33f"
+        },
+        {
+          "name": "oapi-codegen",
+          "repo": "oapi-codegen/oapi-codegen",
+          "prs": 2,
+          "logo": "oapi-codegen"
+        },
+        {
+          "name": "API Sprout",
+          "repo": "danielgtaylor/apisprout",
+          "prs": 1,
+          "logo": "danielgtaylor"
         },
         {
           "name": "Hugo",
@@ -399,10 +423,46 @@
           "logo": "gohugoio"
         },
         {
+          "name": "Restish",
+          "repo": "rest-sh/restish",
+          "prs": 1,
+          "logo": "rest-sh"
+        },
+        {
+          "name": "Sveltos addon-controller",
+          "repo": "projectsveltos/addon-controller",
+          "prs": 1,
+          "logo": "projectsveltos"
+        },
+        {
+          "name": "goa",
+          "repo": "goadesign/goa",
+          "prs": 1,
+          "logo": "goadesign"
+        },
+        {
+          "name": "oasdiff",
+          "repo": "oasdiff/oasdiff",
+          "prs": 1,
+          "logo": "oasdiff"
+        },
+        {
+          "name": "openapigenerator",
+          "repo": "SIMITGROUP/openapigenerator",
+          "prs": 1,
+          "logo": "SIMITGROUP"
+        },
+        {
           "name": "qq",
           "repo": "JFryy/qq",
           "prs": 1,
           "logo": "JFryy"
+        },
+        {
+          "name": "rest",
+          "repo": "a-h/rest",
+          "prs": 1,
+          "logo": "a-h"
         },
         {
           "name": "swag",
@@ -452,13 +512,19 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "prs": 4,
+      "prs": 5,
       "projects": [
         {
           "name": "Meltano",
           "repo": "meltano/meltano",
           "prs": 3,
           "logo": "meltano"
+        },
+        {
+          "name": "Awesome LLM Apps",
+          "repo": "Shubhamsaboo/awesome-llm-apps",
+          "prs": 1,
+          "logo": "Shubhamsaboo"
         },
         {
           "name": "Dify",
@@ -549,13 +615,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "124",
+    "Pull requests opened": "139",
     "Merged": "53",
-    "Under review": "60",
+    "Under review": "75",
     "Features built": "25",
-    "Projects I contribute to": "44",
+    "Projects I contribute to": "55",
     "Issue investigations posted": "1",
-    "Issues filed": "61"
+    "Issues filed": "76"
   },
   "contributing_to": [
     {
@@ -614,8 +680,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/getkin/kin-openapi/commits?author=ashokram-si",
-      "state": "merged",
+      "link": "https://github.com/getkin/kin-openapi/graphs/contributors",
+      "state": "listed",
       "logo": "getkin"
     },
     {
@@ -885,7 +951,7 @@
     {
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
-      "prs": 3,
+      "prs": 4,
       "merged": 0,
       "closed": 0,
       "features": 2,
@@ -905,6 +971,42 @@
       "link": "https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "meltano"
+    },
+    {
+      "name": "Fuego",
+      "repo": "go-fuego/fuego",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/go-fuego/fuego/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "go-fuego"
+    },
+    {
+      "name": "oapi-codegen",
+      "repo": "oapi-codegen/oapi-codegen",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/oapi-codegen/oapi-codegen/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "oapi-codegen"
+    },
+    {
+      "name": "go-rest-template",
+      "repo": "antoniopaya22/go-rest-template",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/antoniopaya22/go-rest-template/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "antoniopaya22"
     },
     {
       "name": "libopenapi",
@@ -965,6 +1067,102 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
+    },
+    {
+      "name": "Awesome LLM Apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/Shubhamsaboo/awesome-llm-apps/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "Shubhamsaboo"
+    },
+    {
+      "name": "openapigenerator",
+      "repo": "SIMITGROUP/openapigenerator",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/SIMITGROUP/openapigenerator/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "SIMITGROUP"
+    },
+    {
+      "name": "API Sprout",
+      "repo": "danielgtaylor/apisprout",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/danielgtaylor/apisprout/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "danielgtaylor"
+    },
+    {
+      "name": "rest",
+      "repo": "a-h/rest",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/a-h/rest/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "a-h"
+    },
+    {
+      "name": "Sveltos addon-controller",
+      "repo": "projectsveltos/addon-controller",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/projectsveltos/addon-controller/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "projectsveltos"
+    },
+    {
+      "name": "Restish",
+      "repo": "rest-sh/restish",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/rest-sh/restish/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "rest-sh"
+    },
+    {
+      "name": "goa",
+      "repo": "goadesign/goa",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "goadesign"
+    },
+    {
+      "name": "oasdiff",
+      "repo": "oasdiff/oasdiff",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/oasdiff/oasdiff/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "oasdiff"
     },
     {
       "name": "swag",
@@ -1088,6 +1286,171 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "Fuego",
+      "what": "The generated API docs put the size limits of a list on its items; lists, maps and decimals now show the limits the server really checks",
+      "url": "https://github.com/go-fuego/fuego/pull/955",
+      "ref": "go-fuego/fuego#955",
+      "kind": "pr",
+      "feature": false,
+      "logo": "go-fuego",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "oapi-codegen",
+      "what": "Generated Go servers did not compile when a query parameter was sent as JSON (Fiber) or a webhook header as plain text (seven other servers); they do now",
+      "url": "https://github.com/oapi-codegen/oapi-codegen/pull/2730",
+      "ref": "oapi-codegen/oapi-codegen#2730",
+      "kind": "pr",
+      "feature": false,
+      "logo": "oapi-codegen",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Awesome LLM Apps",
+      "what": "The scope checker missed most new dependencies in longer package.json and pyproject.toml files (29 of 41 in real project history); it now finds all of them",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1633",
+      "ref": "Shubhamsaboo/awesome-llm-apps#1633",
+      "kind": "pr",
+      "feature": false,
+      "logo": "Shubhamsaboo",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "openapigenerator",
+      "what": "The same API document gave different code on each run, and sometimes a crash; the generator now always gives the same code, and has its first tests",
+      "url": "https://github.com/SIMITGROUP/openapigenerator/pull/2",
+      "ref": "SIMITGROUP/openapigenerator#2",
+      "kind": "pr",
+      "feature": false,
+      "logo": "SIMITGROUP",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "API Sprout",
+      "what": "The mock server answered the same request with a random response, even an error one; it now always chooses the same, successful one",
+      "url": "https://github.com/danielgtaylor/apisprout/pull/84",
+      "ref": "danielgtaylor/apisprout#84",
+      "kind": "pr",
+      "feature": false,
+      "logo": "danielgtaylor",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "rest",
+      "what": "API docs listed fields that are never sent, and a type with an interface field could not be documented at all; both work now",
+      "url": "https://github.com/a-h/rest/pull/36",
+      "ref": "a-h/rest#36",
+      "kind": "pr",
+      "feature": false,
+      "logo": "a-h",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "go-rest-template",
+      "what": "A request with the wrong method got a 405 that did not say which methods work; the answer now lists them in the Allow header, as the HTTP standard requires",
+      "url": "https://github.com/antoniopaya22/go-rest-template/pull/39",
+      "ref": "antoniopaya22/go-rest-template#39",
+      "kind": "pr",
+      "feature": false,
+      "logo": "antoniopaya22",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "go-rest-template",
+      "what": "One NUL character in a text made the API fail with a server error on PostgreSQL, even at login; it is now answered as wrong input",
+      "url": "https://github.com/antoniopaya22/go-rest-template/pull/38",
+      "ref": "antoniopaya22/go-rest-template#38",
+      "kind": "pr",
+      "feature": false,
+      "logo": "antoniopaya22",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Sveltos addon-controller",
+      "what": "When each Kubernetes manifest was its own layer of an OCI artifact, only one of them was deployed and no error was shown; all of them are now",
+      "url": "https://github.com/projectsveltos/addon-controller/pull/2187",
+      "ref": "projectsveltos/addon-controller#2187",
+      "kind": "pr",
+      "feature": false,
+      "logo": "projectsveltos",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Restish",
+      "what": "Large numbers were shown and sent as 1e+06 in tables, YAML, forms and bulk URLs; they now keep the form the server sent",
+      "url": "https://github.com/rest-sh/restish/pull/465",
+      "ref": "rest-sh/restish#465",
+      "kind": "pr",
+      "feature": false,
+      "logo": "rest-sh",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "oapi-codegen",
+      "what": "Path parameters with everyday names such as url, server or body gave generated Go code that did not compile",
+      "url": "https://github.com/oapi-codegen/oapi-codegen/pull/2728",
+      "ref": "oapi-codegen/oapi-codegen#2728",
+      "kind": "pr",
+      "feature": false,
+      "logo": "oapi-codegen",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Fuego",
+      "what": "A request body was read as JSON as soon as its Content-Type had a parameter such as a charset, and file upload forms never worked; each body is now read by its real type",
+      "url": "https://github.com/go-fuego/fuego/pull/953",
+      "ref": "go-fuego/fuego#953",
+      "kind": "pr",
+      "feature": false,
+      "logo": "go-fuego",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "goa",
+      "what": "A date inside a longer description broke the generated OpenAPI file, and long values such as 0xf472… were read as numbers by other tools; both now stay the text they are",
+      "url": "https://github.com/goadesign/goa/pull/4116",
+      "ref": "goadesign/goa#4116",
+      "kind": "pr",
+      "feature": false,
+      "logo": "goadesign",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "LightCraft",
+      "what": "The Mac app could not be built from the latest code, and its tests failed now and then; it builds again and the tests pass every time",
+      "url": "https://github.com/storytold/lightcraft/pull/6562",
+      "ref": "storytold/lightcraft#6562",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-lightcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "oasdiff",
+      "what": "A stricter text rule on a whole request or response body went unnoticed when comparing two versions of an API; it is now reported",
+      "url": "https://github.com/oasdiff/oasdiff/pull/1663",
+      "ref": "oasdiff/oasdiff#1663",
+      "kind": "pr",
+      "feature": false,
+      "logo": "oasdiff",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-22",
       "project": "gomarkdown",
@@ -2518,6 +2881,23 @@
     },
     {
       "date": "2026-12-22",
+      "project": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "what": "main does not build on macOS: cannot find `keep_awake`",
+      "url": "https://github.com/storytold/lightcraft/issues/6561",
+      "ref": "storytold/lightcraft#6561",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/lightcraft#6562",
+        "url": "https://github.com/storytold/lightcraft/pull/6562",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-lightcraft"
+    },
+    {
+      "date": "2026-12-22",
       "project": "CADCraft",
       "repo": "storytold/cadcraft",
       "what": "Properties shows and sets a sloped line's length in plan, LIST gives it in 3D",
@@ -2532,6 +2912,40 @@
       },
       "status": "OPEN",
       "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Restish",
+      "repo": "rest-sh/restish",
+      "what": "Large numbers become 1e+06 in tables, lines, YAML, form bodies and bulk URLs",
+      "url": "https://github.com/rest-sh/restish/issues/464",
+      "ref": "rest-sh/restish#464",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "rest-sh/restish#465",
+        "url": "https://github.com/rest-sh/restish/pull/465",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "rest-sh"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Sveltos addon-controller",
+      "repo": "projectsveltos/addon-controller",
+      "what": "BUG: an OCI remoteURL with several YAML layers deploys only one of the manifests",
+      "url": "https://github.com/projectsveltos/addon-controller/issues/2186",
+      "ref": "projectsveltos/addon-controller#2186",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "projectsveltos/addon-controller#2187",
+        "url": "https://github.com/projectsveltos/addon-controller/pull/2187",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "projectsveltos"
     },
     {
       "date": "2026-12-22",
@@ -2566,6 +2980,66 @@
       },
       "status": "OPEN",
       "logo": "pb33f"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "oapi-codegen",
+      "repo": "oapi-codegen/oapi-codegen",
+      "what": "Parameters with a JSON content type such as application/vnd.api+json are always answered with 400",
+      "url": "https://github.com/oapi-codegen/oapi-codegen/issues/2732",
+      "ref": "oapi-codegen/oapi-codegen#2732",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "oapi-codegen"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "oapi-codegen",
+      "repo": "oapi-codegen/oapi-codegen",
+      "what": "Text parameter used through $ref does not compile",
+      "url": "https://github.com/oapi-codegen/oapi-codegen/issues/2731",
+      "ref": "oapi-codegen/oapi-codegen#2731",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "oapi-codegen"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "oapi-codegen",
+      "repo": "oapi-codegen/oapi-codegen",
+      "what": "Generated server does not compile when a query or header parameter uses content",
+      "url": "https://github.com/oapi-codegen/oapi-codegen/issues/2729",
+      "ref": "oapi-codegen/oapi-codegen#2729",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "oapi-codegen/oapi-codegen#2730",
+        "url": "https://github.com/oapi-codegen/oapi-codegen/pull/2730",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "oapi-codegen"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "oapi-codegen",
+      "repo": "oapi-codegen/oapi-codegen",
+      "what": "Path parameters named url, server, request, body and others generate code that does not compile",
+      "url": "https://github.com/oapi-codegen/oapi-codegen/issues/2727",
+      "ref": "oapi-codegen/oapi-codegen#2727",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "oapi-codegen/oapi-codegen#2728",
+        "url": "https://github.com/oapi-codegen/oapi-codegen/pull/2728",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "oapi-codegen"
     },
     {
       "date": "2026-12-22",
@@ -2617,6 +3091,57 @@
       },
       "status": "RESOLVED",
       "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "goa",
+      "repo": "goadesign/goa",
+      "what": "OpenAPI YAML is invalid when a description has a date after a colon",
+      "url": "https://github.com/goadesign/goa/issues/4115",
+      "ref": "goadesign/goa#4115",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "goadesign/goa#4116",
+        "url": "https://github.com/goadesign/goa/pull/4116",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "goadesign"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Fuego",
+      "repo": "go-fuego/fuego",
+      "what": "OpenAPI: validate rules of lists and maps are documented on their items",
+      "url": "https://github.com/go-fuego/fuego/issues/954",
+      "ref": "go-fuego/fuego#954",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "go-fuego/fuego#955",
+        "url": "https://github.com/go-fuego/fuego/pull/955",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "go-fuego"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Fuego",
+      "repo": "go-fuego/fuego",
+      "what": "Request bodies are read as JSON when the Content-Type has a parameter",
+      "url": "https://github.com/go-fuego/fuego/issues/952",
+      "ref": "go-fuego/fuego#952",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "go-fuego/fuego#953",
+        "url": "https://github.com/go-fuego/fuego/pull/953",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "go-fuego"
     },
     {
       "date": "2026-12-22",
@@ -2702,6 +3227,91 @@
       },
       "status": "OPEN",
       "logo": "getkin"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "API Sprout",
+      "repo": "danielgtaylor/apisprout",
+      "what": "The mock answers the same request with a random response",
+      "url": "https://github.com/danielgtaylor/apisprout/issues/83",
+      "ref": "danielgtaylor/apisprout#83",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "danielgtaylor/apisprout#84",
+        "url": "https://github.com/danielgtaylor/apisprout/pull/84",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "danielgtaylor"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "go-rest-template",
+      "repo": "antoniopaya22/go-rest-template",
+      "what": "405 responses have no Allow header",
+      "url": "https://github.com/antoniopaya22/go-rest-template/issues/37",
+      "ref": "antoniopaya22/go-rest-template#37",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "antoniopaya22/go-rest-template#39",
+        "url": "https://github.com/antoniopaya22/go-rest-template/pull/39",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "antoniopaya22"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "go-rest-template",
+      "repo": "antoniopaya22/go-rest-template",
+      "what": "A NUL character in a text answers 500 on PostgreSQL",
+      "url": "https://github.com/antoniopaya22/go-rest-template/issues/36",
+      "ref": "antoniopaya22/go-rest-template#36",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "antoniopaya22/go-rest-template#38",
+        "url": "https://github.com/antoniopaya22/go-rest-template/pull/38",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "antoniopaya22"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "Awesome LLM Apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "what": "scope-creep-detector misses new dependencies in longer package.json and pyproject.toml lists",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/issues/1631",
+      "ref": "Shubhamsaboo/awesome-llm-apps#1631",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "Shubhamsaboo/awesome-llm-apps#1633",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1633",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "Shubhamsaboo"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "openapigenerator",
+      "repo": "SIMITGROUP/openapigenerator",
+      "what": "The same document generates different code on each run, or crashes",
+      "url": "https://github.com/SIMITGROUP/openapigenerator/issues/1",
+      "ref": "SIMITGROUP/openapigenerator#1",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "SIMITGROUP/openapigenerator#2",
+        "url": "https://github.com/SIMITGROUP/openapigenerator/pull/2",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "SIMITGROUP"
     },
     {
       "date": "2026-12-20",
@@ -3296,7 +3906,7 @@
         "url": "https://github.com/makeplane/plane/pull/10395",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "makeplane"
     },
     {
@@ -3863,7 +4473,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1669,
+    "total": 1723,
     "weeks": [
       [
         {
@@ -6174,8 +6784,8 @@
         },
         {
           "date": "2026-12-23",
-          "count": 11,
-          "level": 1,
+          "count": 65,
+          "level": 2,
           "weekday": 3
         }
       ]
