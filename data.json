@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 9
+      "count": 10
     },
     {
       "name": "JavaScript",
@@ -377,12 +377,12 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 9,
+      "prs": 10,
       "projects": [
         {
           "name": "kin-openapi",
           "repo": "getkin/kin-openapi",
-          "prs": 4,
+          "prs": 5,
           "logo": null
         },
         {
@@ -492,13 +492,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "108",
+    "Pull requests opened": "109",
     "Merged": "40",
-    "Under review": "57",
+    "Under review": "58",
     "Features built": "25",
     "Projects I contribute to": "39",
     "Issue investigations posted": "1",
-    "Issues filed": "52"
+    "Issues filed": "53"
   },
   "contributing_to": [
     {
@@ -816,7 +816,7 @@
     {
       "name": "kin-openapi",
       "repo": "getkin/kin-openapi",
-      "prs": 4,
+      "prs": 5,
       "merged": 0,
       "closed": 0,
       "features": 0,
@@ -971,6 +971,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "what": "Converting OpenAPI 3 to Swagger 2 left operations that use a shared form pointing at a parameter that did not exist, so the form fields were lost; they are now written in the operation",
+      "url": "https://github.com/getkin/kin-openapi/pull/1521",
+      "ref": "getkin/kin-openapi#1521",
+      "kind": "pr",
+      "feature": false,
+      "logo": null,
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-22",
       "project": "kin-openapi",
@@ -2188,6 +2199,23 @@
       },
       "status": "OPEN",
       "logo": "storytold-cadcraft"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "kin-openapi",
+      "repo": "getkin/kin-openapi",
+      "what": "openapi2conv: FromV3 writes a dangling reference for a shared form body",
+      "url": "https://github.com/getkin/kin-openapi/issues/1520",
+      "ref": "getkin/kin-openapi#1520",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "getkin/kin-openapi#1521",
+        "url": "https://github.com/getkin/kin-openapi/pull/1521",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": null
     },
     {
       "date": "2026-12-22",
@@ -3417,7 +3445,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1573,
+    "total": 1577,
     "weeks": [
       [
         {
@@ -5722,7 +5750,7 @@
         },
         {
           "date": "2026-12-22",
-          "count": 50,
+          "count": 54,
           "level": 3,
           "weekday": 2
         }
