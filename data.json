@@ -550,8 +550,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "124",
-    "Merged": "51",
-    "Under review": "62",
+    "Merged": "53",
+    "Under review": "60",
     "Features built": "25",
     "Projects I contribute to": "44",
     "Issue investigations posted": "1",
@@ -629,6 +629,18 @@
       "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
       "state": "merged",
       "logo": "biomejs"
+    },
+    {
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "prs": 3,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
+      "state": "listed",
+      "logo": "gomarkdown"
     },
     {
       "name": "memos",
@@ -749,18 +761,6 @@
       "link": "https://github.com/oxc-project/oxc/commits?author=ashokram-si",
       "state": "merged",
       "logo": "oxc-project"
-    },
-    {
-      "name": "gomarkdown",
-      "repo": "gomarkdown/markdown",
-      "prs": 3,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
-      "state": "listed",
-      "logo": "gomarkdown"
     },
     {
       "name": "Grafana",
@@ -1097,7 +1097,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-22",
@@ -1108,7 +1108,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-22",
@@ -2579,7 +2579,7 @@
       "fix": {
         "ref": "gomarkdown/markdown#413",
         "url": "https://github.com/gomarkdown/markdown/pull/413",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "gomarkdown"
@@ -2596,7 +2596,7 @@
       "fix": {
         "ref": "gomarkdown/markdown#412",
         "url": "https://github.com/gomarkdown/markdown/pull/412",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "gomarkdown"
@@ -2937,7 +2937,7 @@
       "feature": false,
       "fix": null,
       "status": "RESOLVED",
-      "logo": null
+      "logo": "harehare"
     },
     {
       "date": "2026-12-12",
@@ -3863,7 +3863,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1663,
+    "total": 1666,
     "weeks": [
       [
         {
@@ -6174,7 +6174,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 5,
+          "count": 8,
           "level": 1,
           "weekday": 3
         }
