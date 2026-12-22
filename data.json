@@ -616,8 +616,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "139",
-    "Merged": "53",
-    "Under review": "75",
+    "Merged": "54",
+    "Under review": "74",
     "Features built": "25",
     "Projects I contribute to": "55",
     "Issue investigations posted": "1",
@@ -671,6 +671,18 @@
       "link": "https://github.com/storytold/soundcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-soundcraft"
+    },
+    {
+      "name": "Plane",
+      "repo": "makeplane/plane",
+      "prs": 11,
+      "merged": 3,
+      "closed": 1,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/makeplane/plane/graphs/contributors",
+      "state": "listed",
+      "logo": "makeplane"
     },
     {
       "name": "kin-openapi",
@@ -743,18 +755,6 @@
       "link": "https://github.com/storytold/effectcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-effectcraft"
-    },
-    {
-      "name": "Plane",
-      "repo": "makeplane/plane",
-      "prs": 11,
-      "merged": 2,
-      "closed": 1,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/makeplane/plane/graphs/contributors",
-      "state": "listed",
-      "logo": "makeplane"
     },
     {
       "name": "Turso",
@@ -1977,7 +1977,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "makeplane",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-11-24",
@@ -3904,7 +3904,7 @@
       "fix": {
         "ref": "makeplane/plane#10395",
         "url": "https://github.com/makeplane/plane/pull/10395",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "makeplane"
@@ -4473,7 +4473,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1723,
+    "total": 1726,
     "weeks": [
       [
         {
@@ -6784,8 +6784,8 @@
         },
         {
           "date": "2026-12-23",
-          "count": 65,
-          "level": 2,
+          "count": 68,
+          "level": 3,
           "weekday": 3
         }
       ]
