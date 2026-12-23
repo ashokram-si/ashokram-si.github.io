@@ -26,7 +26,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "count": 18
+      "count": 20
     },
     {
       "name": "AI tooling",
@@ -37,11 +37,6 @@
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
       "count": 57
-    },
-    {
-      "name": "HTML",
-      "logo": null,
-      "count": 2
     },
     {
       "name": "JavaScript",
@@ -63,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 66,
+      "count": 67,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -486,7 +481,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "prs": 18,
+      "prs": 20,
       "projects": [
         {
           "name": "Plane",
@@ -499,6 +494,12 @@
           "repo": "grafana/grafana",
           "prs": 3,
           "logo": "grafana"
+        },
+        {
+          "name": "node-html-parser",
+          "repo": "taoqf/node-html-parser",
+          "prs": 2,
+          "logo": "taoqf"
         },
         {
           "name": "Ghost",
@@ -548,19 +549,6 @@
           "repo": "langgenius/dify",
           "prs": 1,
           "logo": "langgenius"
-        }
-      ]
-    },
-    {
-      "name": "HTML",
-      "logo": null,
-      "prs": 2,
-      "projects": [
-        {
-          "name": "node-html-parser",
-          "repo": "taoqf/node-html-parser",
-          "prs": 2,
-          "logo": "taoqf"
         }
       ]
     },
@@ -633,8 +621,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "161",
-    "Merged": "66",
-    "Under review": "84",
+    "Merged": "67",
+    "Under review": "83",
     "Features built": "27",
     "Projects I contribute to": "57",
     "Issue investigations posted": "1",
@@ -657,7 +645,7 @@
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
       "prs": 9,
-      "merged": 6,
+      "merged": 7,
       "closed": 0,
       "features": 1,
       "comments": 0,
@@ -1330,7 +1318,7 @@
     {
       "date": "2026-12-23",
       "project": "n8n",
-      "what": "RemoveMarkdown() keeps underscores in links and file names and the # in C#, and removes list numbers above 9",
+      "what": "removeMarkdown() keeps underscores in links and file names and the # in C#, and removes list numbers above 9",
       "url": "https://github.com/n8n-io/n8n/pull/48570",
       "ref": "n8n-io/n8n#48570",
       "kind": "pr",
@@ -1963,7 +1951,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-22",
@@ -4581,6 +4569,89 @@
       ]
     },
     {
+      "area": "APIs & OpenAPI",
+      "projects": [
+        {
+          "name": "kin-openapi",
+          "url": "https://github.com/getkin/kin-openapi",
+          "logo": "getkin",
+          "monogram": "KO"
+        },
+        {
+          "name": "Restish",
+          "url": "https://github.com/rest-sh/restish",
+          "logo": "rest-sh",
+          "monogram": "Re"
+        },
+        {
+          "name": "Fuego",
+          "url": "https://github.com/go-fuego/fuego",
+          "logo": "go-fuego",
+          "monogram": "Fu"
+        },
+        {
+          "name": "goa",
+          "url": "https://github.com/goadesign/goa",
+          "logo": "goadesign",
+          "monogram": "Go"
+        },
+        {
+          "name": "oapi-codegen",
+          "url": "https://github.com/oapi-codegen/oapi-codegen",
+          "logo": "oapi-codegen",
+          "monogram": "OC"
+        },
+        {
+          "name": "oasdiff",
+          "url": "https://github.com/oasdiff/oasdiff",
+          "logo": "oasdiff",
+          "monogram": "Oa"
+        },
+        {
+          "name": "libopenapi",
+          "url": "https://github.com/pb33f/libopenapi",
+          "logo": "pb33f",
+          "monogram": "Li"
+        },
+        {
+          "name": "swag",
+          "url": "https://github.com/swaggo/swag",
+          "logo": "swaggo",
+          "monogram": "Sw"
+        },
+        {
+          "name": "Vulcain",
+          "url": "https://github.com/dunglas/vulcain",
+          "logo": "dunglas",
+          "monogram": "Vu"
+        },
+        {
+          "name": "go-rest-template",
+          "url": "https://github.com/antoniopaya22/go-rest-template",
+          "logo": "antoniopaya22",
+          "monogram": "GR"
+        },
+        {
+          "name": "API Sprout",
+          "url": "https://github.com/danielgtaylor/apisprout",
+          "logo": "danielgtaylor",
+          "monogram": "AS"
+        },
+        {
+          "name": "rest",
+          "url": "https://github.com/a-h/rest",
+          "logo": "a-h",
+          "monogram": "Re"
+        },
+        {
+          "name": "openapigenerator",
+          "url": "https://github.com/SIMITGROUP/openapigenerator",
+          "logo": "SIMITGROUP",
+          "monogram": "Op"
+        }
+      ]
+    },
+    {
       "area": "Developer tooling",
       "projects": [
         {
@@ -4594,24 +4665,6 @@
           "url": "https://github.com/oxc-project/oxc",
           "logo": "oxc-project",
           "monogram": "Ox"
-        },
-        {
-          "name": "Deno",
-          "url": "https://github.com/denoland/deno",
-          "logo": "denoland",
-          "monogram": "De"
-        },
-        {
-          "name": "Mantine",
-          "url": "https://github.com/mantinedev/mantine",
-          "logo": "mantinedev",
-          "monogram": "Ma"
-        },
-        {
-          "name": "Strapi",
-          "url": "https://github.com/strapi/strapi",
-          "logo": "strapi",
-          "monogram": "St"
         },
         {
           "name": "Knip",
@@ -4648,12 +4701,84 @@
           "url": "https://github.com/JuliaLang/julia",
           "logo": "JuliaLang",
           "monogram": "Ju"
+        },
+        {
+          "name": "Chroma",
+          "url": "https://github.com/alecthomas/chroma",
+          "logo": "alecthomas",
+          "monogram": "Ch"
+        },
+        {
+          "name": "gomarkdown",
+          "url": "https://github.com/gomarkdown/markdown",
+          "logo": "gomarkdown",
+          "monogram": "Go"
+        },
+        {
+          "name": "node-html-parser",
+          "url": "https://github.com/taoqf/node-html-parser",
+          "logo": "taoqf",
+          "monogram": "NH"
+        },
+        {
+          "name": "Biome",
+          "url": "https://github.com/biomejs/biome",
+          "logo": "biomejs",
+          "monogram": "Bi"
+        },
+        {
+          "name": "qq",
+          "url": "https://github.com/JFryy/qq",
+          "logo": "JFryy",
+          "monogram": "Qq"
+        },
+        {
+          "name": "Deno",
+          "url": "https://github.com/denoland/deno",
+          "logo": "denoland",
+          "monogram": "De"
+        },
+        {
+          "name": "Mantine",
+          "url": "https://github.com/mantinedev/mantine",
+          "logo": "mantinedev",
+          "monogram": "Ma"
+        },
+        {
+          "name": "Strapi",
+          "url": "https://github.com/strapi/strapi",
+          "logo": "strapi",
+          "monogram": "St"
         }
       ]
     },
     {
       "area": "AI agents & LLM tooling",
       "projects": [
+        {
+          "name": "Burn",
+          "url": "https://github.com/tracel-ai/burn",
+          "logo": "tracel-ai",
+          "monogram": "Bu"
+        },
+        {
+          "name": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "logo": "ggml-org",
+          "monogram": "LC"
+        },
+        {
+          "name": "Awesome LLM Apps",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "logo": "Shubhamsaboo",
+          "monogram": "AL"
+        },
+        {
+          "name": "Rerun",
+          "url": "https://github.com/rerun-build/rerun",
+          "logo": "rerun-build",
+          "monogram": "Re"
+        },
         {
           "name": "goose",
           "url": "https://github.com/aaif-goose/goose",
@@ -4689,12 +4814,6 @@
           "url": "https://github.com/Arize-ai/phoenix",
           "logo": "Arize-ai",
           "monogram": "Ph"
-        },
-        {
-          "name": "Burn",
-          "url": "https://github.com/tracel-ai/burn",
-          "logo": "tracel-ai",
-          "monogram": "Bu"
         }
       ]
     },
@@ -4706,6 +4825,30 @@
           "url": "https://github.com/tursodatabase/turso",
           "logo": "tursodatabase",
           "monogram": "Tu"
+        },
+        {
+          "name": "Meltano",
+          "url": "https://github.com/meltano/meltano",
+          "logo": "meltano",
+          "monogram": "Me"
+        },
+        {
+          "name": "Vector",
+          "url": "https://github.com/vectordotdev/vector",
+          "logo": "vectordotdev",
+          "monogram": "Ve"
+        },
+        {
+          "name": "Sveltos addon-controller",
+          "url": "https://github.com/projectsveltos/addon-controller",
+          "logo": "projectsveltos",
+          "monogram": "SA"
+        },
+        {
+          "name": "Grafana",
+          "url": "https://github.com/grafana/grafana",
+          "logo": "grafana",
+          "monogram": "Gr"
         },
         {
           "name": "Valkey",
@@ -4720,12 +4863,6 @@
           "monogram": "Da"
         },
         {
-          "name": "Meltano",
-          "url": "https://github.com/meltano/meltano",
-          "logo": "meltano",
-          "monogram": "Me"
-        },
-        {
           "name": "marimo",
           "url": "https://github.com/marimo-team/marimo",
           "logo": "marimo-team",
@@ -4736,12 +4873,6 @@
           "url": "https://github.com/PostHog/posthog",
           "logo": "PostHog",
           "monogram": "PH"
-        },
-        {
-          "name": "Vector",
-          "url": "https://github.com/vectordotdev/vector",
-          "logo": "vectordotdev",
-          "monogram": "Ve"
         }
       ]
     },
@@ -4777,6 +4908,12 @@
           "url": "https://github.com/langgenius/dify",
           "logo": "langgenius",
           "monogram": "Di"
+        },
+        {
+          "name": "n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "logo": "n8n-io",
+          "monogram": "N8"
         }
       ]
     }
@@ -4922,7 +5059,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1863,
+    "total": 1870,
     "weeks": [
       [
         {
@@ -7227,13 +7364,13 @@
         },
         {
           "date": "2026-12-22",
-          "count": 141,
+          "count": 145,
           "level": 3,
           "weekday": 2
         },
         {
           "date": "2026-12-23",
-          "count": 198,
+          "count": 201,
           "level": 4,
           "weekday": 3
         }
