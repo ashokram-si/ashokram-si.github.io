@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 46
+      "count": 47
     },
     {
       "name": "HTML",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 58,
+      "count": 59,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -365,12 +365,12 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 46,
+      "prs": 47,
       "projects": [
         {
           "name": "Chroma",
           "repo": "alecthomas/chroma",
-          "prs": 10,
+          "prs": 11,
           "logo": "alecthomas"
         },
         {
@@ -620,9 +620,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "149",
-    "Merged": "57",
-    "Under review": "81",
+    "Pull requests opened": "150",
+    "Merged": "59",
+    "Under review": "80",
     "Features built": "25",
     "Projects I contribute to": "55",
     "Issue investigations posted": "1",
@@ -632,8 +632,8 @@
     {
       "name": "Chroma",
       "repo": "alecthomas/chroma",
-      "prs": 10,
-      "merged": 9,
+      "prs": 11,
+      "merged": 11,
       "closed": 0,
       "features": 0,
       "comments": 0,
@@ -1294,13 +1294,24 @@
     {
       "date": "2026-12-23",
       "project": "Chroma",
+      "what": "Svelte 5 blocks were marked as errors, and one 46 KB file took 6 seconds to highlight; it now takes under a tenth of a second, and files with errors went from 157 to 25 of 1,311",
+      "url": "https://github.com/alecthomas/chroma/pull/1751",
+      "ref": "alecthomas/chroma#1751",
+      "kind": "pr",
+      "feature": false,
+      "logo": "alecthomas",
+      "status": "MERGED"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Chroma",
       "what": "More than half of real Vue files were full of highlighting errors; template, script and style are now each read as their own language",
       "url": "https://github.com/alecthomas/chroma/pull/1749",
       "ref": "alecthomas/chroma#1749",
       "kind": "pr",
       "feature": false,
       "logo": "alecthomas",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -4703,7 +4714,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1769,
+    "total": 1777,
     "weeks": [
       [
         {
@@ -7014,7 +7025,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 111,
+          "count": 119,
           "level": 4,
           "weekday": 3
         }
