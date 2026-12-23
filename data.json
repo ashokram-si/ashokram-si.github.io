@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 67,
+      "count": 70,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -86,14 +86,29 @@
       "logo": "alecthomas"
     },
     {
+      "name": "Sveltos addon-controller",
+      "repo": "projectsveltos/addon-controller",
+      "logo": "projectsveltos"
+    },
+    {
       "name": "Restish",
       "repo": "rest-sh/restish",
       "logo": "rest-sh"
     },
     {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "logo": "storytold-lightcraft"
+    },
+    {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "logo": "gomarkdown"
+    },
+    {
+      "name": "node-html-parser",
+      "repo": "taoqf/node-html-parser",
+      "logo": "taoqf"
     },
     {
       "name": "kin-openapi",
@@ -621,8 +636,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "161",
-    "Merged": "67",
-    "Under review": "83",
+    "Merged": "70",
+    "Under review": "80",
     "Features built": "27",
     "Projects I contribute to": "57",
     "Issue investigations posted": "1",
@@ -798,6 +813,18 @@
       "logo": "storytold-photocraft"
     },
     {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "prs": 4,
+      "merged": 1,
+      "closed": 0,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/storytold/lightcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-lightcraft"
+    },
+    {
       "name": "Knip",
       "repo": "webpro-nl/knip",
       "prs": 1,
@@ -846,6 +873,18 @@
       "logo": "grafana"
     },
     {
+      "name": "Sveltos addon-controller",
+      "repo": "projectsveltos/addon-controller",
+      "prs": 2,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/projectsveltos/addon-controller/graphs/contributors",
+      "state": "listed",
+      "logo": "projectsveltos"
+    },
+    {
       "name": "Restish",
       "repo": "rest-sh/restish",
       "prs": 2,
@@ -856,6 +895,18 @@
       "link": "https://github.com/rest-sh/restish/graphs/contributors",
       "state": "listed",
       "logo": "rest-sh"
+    },
+    {
+      "name": "node-html-parser",
+      "repo": "taoqf/node-html-parser",
+      "prs": 2,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/taoqf/node-html-parser/graphs/contributors",
+      "state": "listed",
+      "logo": "taoqf"
     },
     {
       "name": "AnythingLLM",
@@ -966,18 +1017,6 @@
       "logo": "storytold-deckcraft"
     },
     {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "prs": 4,
-      "merged": 0,
-      "closed": 0,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "storytold-lightcraft"
-    },
-    {
       "name": "Meltano",
       "repo": "meltano/meltano",
       "prs": 3,
@@ -1012,18 +1051,6 @@
       "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "goadesign"
-    },
-    {
-      "name": "Sveltos addon-controller",
-      "repo": "projectsveltos/addon-controller",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/projectsveltos/addon-controller/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "projectsveltos"
     },
     {
       "name": "oasdiff",
@@ -1072,18 +1099,6 @@
       "link": "https://github.com/pb33f/libopenapi/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "pb33f"
-    },
-    {
-      "name": "node-html-parser",
-      "repo": "taoqf/node-html-parser",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/taoqf/node-html-parser/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "taoqf"
     },
     {
       "name": "GridCraft",
@@ -1654,7 +1669,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "projectsveltos",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -1709,7 +1724,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-lightcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-22",
@@ -1786,7 +1801,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "taoqf",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-22",
@@ -3162,9 +3177,9 @@
       "fix": {
         "ref": "taoqf/node-html-parser#383",
         "url": "https://github.com/taoqf/node-html-parser/pull/383",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "taoqf"
     },
     {
@@ -3213,9 +3228,9 @@
       "fix": {
         "ref": "storytold/lightcraft#6562",
         "url": "https://github.com/storytold/lightcraft/pull/6562",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-lightcraft"
     },
     {
@@ -3281,9 +3296,9 @@
       "fix": {
         "ref": "projectsveltos/addon-controller#2187",
         "url": "https://github.com/projectsveltos/addon-controller/pull/2187",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "projectsveltos"
     },
     {
@@ -5059,7 +5074,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1879,
+    "total": 1886,
     "weeks": [
       [
         {
@@ -7370,7 +7385,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 210,
+          "count": 217,
           "level": 4,
           "weekday": 3
         }
