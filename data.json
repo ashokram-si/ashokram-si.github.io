@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 4
+      "count": 8
     },
     {
       "name": "Rust",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 73,
+      "count": 74,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -548,35 +548,22 @@
       ]
     },
     {
-      "name": "Python",
-      "logo": "assets/lang/python-original.svg",
-      "prs": 5,
-      "projects": [
-        {
-          "name": "Meltano",
-          "repo": "meltano/meltano",
-          "prs": 3,
-          "logo": "meltano"
-        },
-        {
-          "name": "Awesome LLM Apps",
-          "repo": "Shubhamsaboo/awesome-llm-apps",
-          "prs": 1,
-          "logo": "Shubhamsaboo"
-        },
-        {
-          "name": "Dify",
-          "repo": "langgenius/dify",
-          "prs": 1,
-          "logo": "langgenius"
-        }
-      ]
-    },
-    {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 4,
+      "prs": 8,
       "projects": [
+        {
+          "name": "OpenPDF",
+          "repo": "LibrePDF/OpenPDF",
+          "prs": 2,
+          "logo": "LibrePDF"
+        },
+        {
+          "name": "jte",
+          "repo": "casid/jte",
+          "prs": 2,
+          "logo": "casid"
+        },
         {
           "name": "JSqlParser",
           "repo": "JSQLParser/JSqlParser",
@@ -600,6 +587,31 @@
           "repo": "quarkusio/quarkus",
           "prs": 1,
           "logo": "quarkusio"
+        }
+      ]
+    },
+    {
+      "name": "Python",
+      "logo": "assets/lang/python-original.svg",
+      "prs": 5,
+      "projects": [
+        {
+          "name": "Meltano",
+          "repo": "meltano/meltano",
+          "prs": 3,
+          "logo": "meltano"
+        },
+        {
+          "name": "Awesome LLM Apps",
+          "repo": "Shubhamsaboo/awesome-llm-apps",
+          "prs": 1,
+          "logo": "Shubhamsaboo"
+        },
+        {
+          "name": "Dify",
+          "repo": "langgenius/dify",
+          "prs": 1,
+          "logo": "langgenius"
         }
       ]
     },
@@ -658,13 +670,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "164",
+    "Pull requests opened": "168",
     "Merged": "73",
-    "Under review": "80",
-    "Features built": "28",
-    "Projects I contribute to": "60",
+    "Under review": "84",
+    "Features built": "29",
+    "Projects I contribute to": "62",
     "Issue investigations posted": "1",
-    "Issues filed": "90"
+    "Issues filed": "94"
   },
   "contributing_to": [
     {
@@ -1064,6 +1076,18 @@
       "logo": "meltano"
     },
     {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/LibrePDF/OpenPDF/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "LibrePDF"
+    },
+    {
       "name": "JSqlParser",
       "repo": "JSQLParser/JSqlParser",
       "prs": 1,
@@ -1098,6 +1122,18 @@
       "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "goadesign"
+    },
+    {
+      "name": "jte",
+      "repo": "casid/jte",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/casid/jte/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "casid"
     },
     {
       "name": "oasdiff",
@@ -1389,6 +1425,50 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "jte",
+      "what": "Templates can use quotes and braces in character literals, in Java and Kotlin",
+      "url": "https://github.com/casid/jte/pull/607",
+      "ref": "casid/jte#607",
+      "kind": "pr",
+      "feature": false,
+      "logo": "casid",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "jte",
+      "what": "Scripts with a URL in a template literal or a regular expression are no longer cut off, and comments after them stay private",
+      "url": "https://github.com/casid/jte/pull/606",
+      "ref": "casid/jte#606",
+      "kind": "pr",
+      "feature": false,
+      "logo": "casid",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "OpenPDF",
+      "what": "GS1 barcodes for retail, healthcare and transport accept all current application identifiers, with the separators that scanners need",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1920",
+      "ref": "LibrePDF/OpenPDF#1920",
+      "kind": "pr",
+      "feature": true,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "OpenPDF",
+      "what": "The document metadata keeps the time zone of a creation date that has no seconds",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1919",
+      "ref": "LibrePDF/OpenPDF#1919",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "Pebble",
@@ -3220,7 +3300,7 @@
         "url": "https://github.com/projectsveltos/addon-controller/pull/2189",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "projectsveltos"
     },
     {
@@ -3276,6 +3356,40 @@
     },
     {
       "date": "2026-12-23",
+      "project": "jte",
+      "repo": "casid/jte",
+      "what": "Quotes and braces in character literals break the template",
+      "url": "https://github.com/casid/jte/issues/605",
+      "ref": "casid/jte#605",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "casid/jte#607",
+        "url": "https://github.com/casid/jte/pull/607",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "casid"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "jte",
+      "repo": "casid/jte",
+      "what": "Code that looks like a comment is removed from JavaScript template literals and regular expressions",
+      "url": "https://github.com/casid/jte/issues/604",
+      "ref": "casid/jte#604",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "casid/jte#606",
+        "url": "https://github.com/casid/jte/pull/606",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "casid"
+    },
+    {
+      "date": "2026-12-23",
       "project": "Pebble",
       "repo": "PebbleTemplates/pebble",
       "what": "contains does not find a number of another type, although == does",
@@ -3303,6 +3417,40 @@
       },
       "status": "OPEN",
       "logo": "PebbleTemplates"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "what": "Barcode128 rejects current GS1 application identifiers and leaves out required separators",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1918",
+      "ref": "LibrePDF/OpenPDF#1918",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1920",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1920",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "what": "PdfDate.getW3CDate loses the time zone of a date without seconds",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1917",
+      "ref": "LibrePDF/OpenPDF#1917",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1919",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1919",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
     },
     {
       "date": "2026-12-23",
@@ -4938,6 +5086,18 @@
           "url": "https://github.com/PebbleTemplates/pebble",
           "logo": "PebbleTemplates",
           "monogram": "Pe"
+        },
+        {
+          "name": "OpenPDF",
+          "url": "https://github.com/LibrePDF/OpenPDF",
+          "logo": "LibrePDF",
+          "monogram": "OPD"
+        },
+        {
+          "name": "jte",
+          "url": "https://github.com/casid/jte",
+          "logo": "casid",
+          "monogram": "Jt"
         }
       ]
     },
@@ -5248,7 +5408,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1914,
+    "total": 1928,
     "weeks": [
       [
         {
@@ -7559,7 +7719,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 245,
+          "count": 259,
           "level": 4,
           "weekday": 3
         }
