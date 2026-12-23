@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 1
+      "count": 4
     },
     {
       "name": "Rust",
@@ -573,6 +573,37 @@
       ]
     },
     {
+      "name": "Java",
+      "logo": "assets/lang/java-original.svg",
+      "prs": 4,
+      "projects": [
+        {
+          "name": "JSqlParser",
+          "repo": "JSQLParser/JSqlParser",
+          "prs": 1,
+          "logo": "JSQLParser"
+        },
+        {
+          "name": "Jooby",
+          "repo": "jooby-project/jooby",
+          "prs": 1,
+          "logo": "jooby-project"
+        },
+        {
+          "name": "Pebble",
+          "repo": "PebbleTemplates/pebble",
+          "prs": 1,
+          "logo": "PebbleTemplates"
+        },
+        {
+          "name": "Quarkus",
+          "repo": "quarkusio/quarkus",
+          "prs": 1,
+          "logo": "quarkusio"
+        }
+      ]
+    },
+    {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
       "prs": 2,
@@ -588,19 +619,6 @@
           "repo": "prettier/prettier",
           "prs": 1,
           "logo": "prettier"
-        }
-      ]
-    },
-    {
-      "name": "Java",
-      "logo": "assets/lang/java-original.svg",
-      "prs": 1,
-      "projects": [
-        {
-          "name": "Quarkus",
-          "repo": "quarkusio/quarkus",
-          "prs": 1,
-          "logo": "quarkusio"
         }
       ]
     },
@@ -640,13 +658,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "161",
+    "Pull requests opened": "164",
     "Merged": "73",
-    "Under review": "77",
-    "Features built": "27",
-    "Projects I contribute to": "57",
+    "Under review": "80",
+    "Features built": "28",
+    "Projects I contribute to": "60",
     "Issue investigations posted": "1",
-    "Issues filed": "86"
+    "Issues filed": "90"
   },
   "contributing_to": [
     {
@@ -1046,6 +1064,18 @@
       "logo": "meltano"
     },
     {
+      "name": "JSqlParser",
+      "repo": "JSQLParser/JSqlParser",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "JSQLParser"
+    },
+    {
       "name": "Fuego",
       "repo": "go-fuego/fuego",
       "prs": 3,
@@ -1140,6 +1170,30 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
+    },
+    {
+      "name": "Pebble",
+      "repo": "PebbleTemplates/pebble",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/PebbleTemplates/pebble/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "PebbleTemplates"
+    },
+    {
+      "name": "Jooby",
+      "repo": "jooby-project/jooby",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/jooby-project/jooby/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "jooby-project"
     },
     {
       "name": "n8n",
@@ -1335,6 +1389,39 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "Pebble",
+      "what": "The rsort and reverse filters work on arrays, so the result of split can be sorted or turned around",
+      "url": "https://github.com/PebbleTemplates/pebble/pull/887",
+      "ref": "PebbleTemplates/pebble#887",
+      "kind": "pr",
+      "feature": false,
+      "logo": "PebbleTemplates",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Jooby",
+      "what": "Lists sent with indexed parameters keep their order when they have more than ten items",
+      "url": "https://github.com/jooby-project/jooby/pull/4080",
+      "ref": "jooby-project/jooby#4080",
+      "kind": "pr",
+      "feature": false,
+      "logo": "jooby-project",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "JSqlParser",
+      "what": "SQL Server DELETE TOP (n) and UPDATE TOP (n) can be parsed, inspected and printed back",
+      "url": "https://github.com/JSQLParser/JSqlParser/pull/3033",
+      "ref": "JSQLParser/JSqlParser#3033",
+      "kind": "pr",
+      "feature": true,
+      "logo": "JSQLParser",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "n8n",
@@ -3155,6 +3242,23 @@
     },
     {
       "date": "2026-12-23",
+      "project": "Jooby",
+      "repo": "jooby-project/jooby",
+      "what": "Indexed parameters are out of order when a list has more than ten items",
+      "url": "https://github.com/jooby-project/jooby/issues/4079",
+      "ref": "jooby-project/jooby#4079",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "jooby-project/jooby#4080",
+        "url": "https://github.com/jooby-project/jooby/pull/4080",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "jooby-project"
+    },
+    {
+      "date": "2026-12-23",
       "project": "Vulcain",
       "repo": "dunglas/vulcain",
       "what": "OpenAPI: relations are wrong when the description has servers",
@@ -3169,6 +3273,53 @@
       },
       "status": "OPEN",
       "logo": "dunglas"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Pebble",
+      "repo": "PebbleTemplates/pebble",
+      "what": "contains does not find a number of another type, although == does",
+      "url": "https://github.com/PebbleTemplates/pebble/issues/886",
+      "ref": "PebbleTemplates/pebble#886",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "PebbleTemplates"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Pebble",
+      "repo": "PebbleTemplates/pebble",
+      "what": "rsort and reverse fail with a ClassCastException on arrays",
+      "url": "https://github.com/PebbleTemplates/pebble/issues/885",
+      "ref": "PebbleTemplates/pebble#885",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "PebbleTemplates/pebble#887",
+        "url": "https://github.com/PebbleTemplates/pebble/pull/887",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "PebbleTemplates"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "JSqlParser",
+      "repo": "JSQLParser/JSqlParser",
+      "what": "JSqlParser 5.5-SNAPSHOT: SQL Server: DELETE TOP (n) and UPDATE TOP (n) do not parse",
+      "url": "https://github.com/JSQLParser/JSqlParser/issues/3032",
+      "ref": "JSQLParser/JSqlParser#3032",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "JSQLParser/JSqlParser#3033",
+        "url": "https://github.com/JSQLParser/JSqlParser/pull/3033",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "JSQLParser"
     },
     {
       "date": "2026-12-22",
@@ -4668,6 +4819,12 @@
           "url": "https://github.com/SIMITGROUP/openapigenerator",
           "logo": "SIMITGROUP",
           "monogram": "Op"
+        },
+        {
+          "name": "Jooby",
+          "url": "https://github.com/jooby-project/jooby",
+          "logo": "jooby-project",
+          "monogram": "Jo"
         }
       ]
     },
@@ -4769,6 +4926,18 @@
           "url": "https://github.com/strapi/strapi",
           "logo": "strapi",
           "monogram": "St"
+        },
+        {
+          "name": "JSqlParser",
+          "url": "https://github.com/JSQLParser/JSqlParser",
+          "logo": "JSQLParser",
+          "monogram": "JSP"
+        },
+        {
+          "name": "Pebble",
+          "url": "https://github.com/PebbleTemplates/pebble",
+          "logo": "PebbleTemplates",
+          "monogram": "Pe"
         }
       ]
     },
@@ -5079,7 +5248,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1898,
+    "total": 1911,
     "weeks": [
       [
         {
@@ -7203,7 +7372,7 @@
         {
           "date": "2026-11-23",
           "count": 59,
-          "level": 2,
+          "level": 1,
           "weekday": 1
         },
         {
@@ -7390,7 +7559,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 229,
+          "count": 242,
           "level": 4,
           "weekday": 3
         }
