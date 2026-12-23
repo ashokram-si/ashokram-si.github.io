@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 74
+      "count": 75
     },
     {
       "name": "C++",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 77,
+      "count": 78,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -245,7 +245,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 74,
+      "prs": 75,
       "projects": [
         {
           "name": "CADCraft",
@@ -272,6 +272,12 @@
           "logo": "storytold-anicraft"
         },
         {
+          "name": "LightCraft",
+          "repo": "storytold/lightcraft",
+          "prs": 5,
+          "logo": "storytold-lightcraft"
+        },
+        {
           "name": "SoundCraft",
           "repo": "storytold/soundcraft",
           "prs": 5,
@@ -282,12 +288,6 @@
           "repo": "biomejs/biome",
           "prs": 4,
           "logo": "biomejs"
-        },
-        {
-          "name": "LightCraft",
-          "repo": "storytold/lightcraft",
-          "prs": 4,
-          "logo": "storytold-lightcraft"
         },
         {
           "name": "VectorCraft",
@@ -680,9 +680,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "169",
+    "Pull requests opened": "170",
     "Merged": "77",
-    "Under review": "81",
+    "Under review": "82",
     "Features built": "29",
     "Projects I contribute to": "62",
     "Issue investigations posted": "1",
@@ -908,7 +908,7 @@
     {
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
-      "prs": 4,
+      "prs": 5,
       "merged": 1,
       "closed": 0,
       "features": 2,
@@ -1435,6 +1435,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "LightCraft",
+      "what": "The project's own check no longer fails at random when it takes its lock again",
+      "url": "https://github.com/storytold/lightcraft/pull/6653",
+      "ref": "storytold/lightcraft#6653",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-lightcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "OpenPDF",
@@ -5429,7 +5440,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1946,
+    "total": 1952,
     "weeks": [
       [
         {
@@ -7740,7 +7751,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 277,
+          "count": 283,
           "level": 4,
           "weekday": 3
         }
