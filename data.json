@@ -621,8 +621,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "156",
-    "Merged": "61",
-    "Under review": "84",
+    "Merged": "62",
+    "Under review": "83",
     "Features built": "26",
     "Projects I contribute to": "55",
     "Issue investigations posted": "1",
@@ -633,7 +633,7 @@
       "name": "Chroma",
       "repo": "alecthomas/chroma",
       "prs": 16,
-      "merged": 13,
+      "merged": 14,
       "closed": 0,
       "features": 1,
       "comments": 0,
@@ -1300,7 +1300,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "alecthomas",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -4797,7 +4797,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1804,
+    "total": 1807,
     "weeks": [
       [
         {
@@ -7065,7 +7065,7 @@
         {
           "date": "2026-12-16",
           "count": 37,
-          "level": 2,
+          "level": 1,
           "weekday": 3
         },
         {
@@ -7108,7 +7108,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 146,
+          "count": 149,
           "level": 4,
           "weekday": 3
         }
