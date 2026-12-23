@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 56
+      "count": 57
     },
     {
       "name": "HTML",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 64,
+      "count": 66,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -365,7 +365,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 56,
+      "prs": 57,
       "projects": [
         {
           "name": "Chroma",
@@ -450,6 +450,12 @@
           "repo": "gohugoio/hugo",
           "prs": 1,
           "logo": "gohugoio"
+        },
+        {
+          "name": "Vulcain",
+          "repo": "dunglas/vulcain",
+          "prs": 1,
+          "logo": "dunglas"
         },
         {
           "name": "openapigenerator",
@@ -620,13 +626,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "159",
+    "Pull requests opened": "160",
     "Merged": "64",
-    "Under review": "84",
+    "Under review": "85",
     "Features built": "27",
-    "Projects I contribute to": "55",
+    "Projects I contribute to": "56",
     "Issue investigations posted": "1",
-    "Issues filed": "84"
+    "Issues filed": "85"
   },
   "contributing_to": [
     {
@@ -1122,6 +1128,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Vulcain",
+      "repo": "dunglas/vulcain",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/dunglas/vulcain/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "dunglas"
+    },
+    {
       "name": "Awesome LLM Apps",
       "repo": "Shubhamsaboo/awesome-llm-apps",
       "prs": 1,
@@ -1291,6 +1309,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "Vulcain",
+      "what": "Links made from an OpenAPI file keep the base path of the server, and files with a full server URL work",
+      "url": "https://github.com/dunglas/vulcain/pull/201",
+      "ref": "dunglas/vulcain#201",
+      "kind": "pr",
+      "feature": false,
+      "logo": "dunglas",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "Chroma",
@@ -3071,6 +3100,23 @@
       "logo": "projectsveltos"
     },
     {
+      "date": "2026-12-23",
+      "project": "Vulcain",
+      "repo": "dunglas/vulcain",
+      "what": "OpenAPI: relations are wrong when the description has servers",
+      "url": "https://github.com/dunglas/vulcain/issues/200",
+      "ref": "dunglas/vulcain#200",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "dunglas/vulcain#201",
+        "url": "https://github.com/dunglas/vulcain/pull/201",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "dunglas"
+    },
+    {
       "date": "2026-12-22",
       "project": "node-html-parser",
       "repo": "taoqf/node-html-parser",
@@ -3152,7 +3198,7 @@
         "url": "https://github.com/storytold/cadcraft/pull/4510",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-cadcraft"
     },
     {
@@ -3684,7 +3730,7 @@
         "url": "https://github.com/storytold/cadcraft/pull/4405",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-cadcraft"
     },
     {
@@ -4830,7 +4876,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1829,
+    "total": 1845,
     "weeks": [
       [
         {
@@ -7123,7 +7169,7 @@
       [
         {
           "date": "2026-12-20",
-          "count": 9,
+          "count": 10,
           "level": 1,
           "weekday": 0
         },
@@ -7135,13 +7181,13 @@
         },
         {
           "date": "2026-12-22",
-          "count": 135,
+          "count": 141,
           "level": 4,
           "weekday": 2
         },
         {
           "date": "2026-12-23",
-          "count": 171,
+          "count": 180,
           "level": 4,
           "weekday": 3
         }
