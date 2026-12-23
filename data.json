@@ -4830,7 +4830,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1826,
+    "total": 1829,
     "weeks": [
       [
         {
@@ -7141,7 +7141,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 168,
+          "count": 171,
           "level": 4,
           "weekday": 3
         }
