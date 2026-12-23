@@ -86,14 +86,14 @@
       "logo": "alecthomas"
     },
     {
-      "name": "go-rest-template",
-      "repo": "antoniopaya22/go-rest-template",
-      "logo": "antoniopaya22"
-    },
-    {
       "name": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
       "logo": "projectsveltos"
+    },
+    {
+      "name": "go-rest-template",
+      "repo": "antoniopaya22/go-rest-template",
+      "logo": "antoniopaya22"
     },
     {
       "name": "Restish",
@@ -671,8 +671,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "168",
-    "Merged": "73",
-    "Under review": "84",
+    "Merged": "74",
+    "Under review": "83",
     "Features built": "29",
     "Projects I contribute to": "62",
     "Issue investigations posted": "1",
@@ -848,6 +848,18 @@
       "logo": "storytold-photocraft"
     },
     {
+      "name": "Sveltos addon-controller",
+      "repo": "projectsveltos/addon-controller",
+      "prs": 2,
+      "merged": 2,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/projectsveltos/addon-controller/graphs/contributors",
+      "state": "listed",
+      "logo": "projectsveltos"
+    },
+    {
       "name": "go-rest-template",
       "repo": "antoniopaya22/go-rest-template",
       "prs": 2,
@@ -930,18 +942,6 @@
       "link": "https://github.com/grafana/grafana/commits?author=ashokram-si",
       "state": "merged",
       "logo": "grafana"
-    },
-    {
-      "name": "Sveltos addon-controller",
-      "repo": "projectsveltos/addon-controller",
-      "prs": 2,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/projectsveltos/addon-controller/graphs/contributors",
-      "state": "listed",
-      "logo": "projectsveltos"
     },
     {
       "name": "Restish",
@@ -1577,7 +1577,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "projectsveltos",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -3298,7 +3298,7 @@
       "fix": {
         "ref": "projectsveltos/addon-controller#2189",
         "url": "https://github.com/projectsveltos/addon-controller/pull/2189",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "projectsveltos"
@@ -5408,7 +5408,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1928,
+    "total": 1931,
     "weeks": [
       [
         {
@@ -7719,7 +7719,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 259,
+          "count": 262,
           "level": 4,
           "weekday": 3
         }
