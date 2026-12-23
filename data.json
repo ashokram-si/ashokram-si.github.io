@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 40
+      "count": 46
     },
     {
       "name": "HTML",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 55,
+      "count": 57,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -86,6 +86,11 @@
   ],
   "shipped_to": [
     {
+      "name": "Chroma",
+      "repo": "alecthomas/chroma",
+      "logo": "alecthomas"
+    },
+    {
       "name": "Restish",
       "repo": "rest-sh/restish",
       "logo": "rest-sh"
@@ -94,11 +99,6 @@
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "logo": "gomarkdown"
-    },
-    {
-      "name": "Chroma",
-      "repo": "alecthomas/chroma",
-      "logo": "alecthomas"
     },
     {
       "name": "kin-openapi",
@@ -365,13 +365,19 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 40,
+      "prs": 46,
       "projects": [
         {
           "name": "Chroma",
           "repo": "alecthomas/chroma",
-          "prs": 7,
+          "prs": 10,
           "logo": "alecthomas"
+        },
+        {
+          "name": "gomarkdown",
+          "repo": "gomarkdown/markdown",
+          "prs": 5,
+          "logo": "gomarkdown"
         },
         {
           "name": "kin-openapi",
@@ -390,12 +396,6 @@
           "repo": "goadesign/goa",
           "prs": 3,
           "logo": "goadesign"
-        },
-        {
-          "name": "gomarkdown",
-          "repo": "gomarkdown/markdown",
-          "prs": 3,
-          "logo": "gomarkdown"
         },
         {
           "name": "memos",
@@ -428,6 +428,12 @@
           "logo": "oapi-codegen"
         },
         {
+          "name": "oasdiff",
+          "repo": "oasdiff/oasdiff",
+          "prs": 2,
+          "logo": "oasdiff"
+        },
+        {
           "name": "API Sprout",
           "repo": "danielgtaylor/apisprout",
           "prs": 1,
@@ -444,12 +450,6 @@
           "repo": "projectsveltos/addon-controller",
           "prs": 1,
           "logo": "projectsveltos"
-        },
-        {
-          "name": "oasdiff",
-          "repo": "oasdiff/oasdiff",
-          "prs": 1,
-          "logo": "oasdiff"
         },
         {
           "name": "openapigenerator",
@@ -620,20 +620,20 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "143",
-    "Merged": "55",
-    "Under review": "77",
+    "Pull requests opened": "149",
+    "Merged": "57",
+    "Under review": "81",
     "Features built": "25",
     "Projects I contribute to": "55",
     "Issue investigations posted": "1",
-    "Issues filed": "81"
+    "Issues filed": "83"
   },
   "contributing_to": [
     {
       "name": "Chroma",
       "repo": "alecthomas/chroma",
-      "prs": 7,
-      "merged": 7,
+      "prs": 10,
+      "merged": 9,
       "closed": 0,
       "features": 0,
       "comments": 0,
@@ -690,6 +690,18 @@
       "logo": "makeplane"
     },
     {
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "prs": 5,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
+      "state": "listed",
+      "logo": "gomarkdown"
+    },
+    {
       "name": "kin-openapi",
       "repo": "getkin/kin-openapi",
       "prs": 5,
@@ -712,18 +724,6 @@
       "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
       "state": "merged",
       "logo": "biomejs"
-    },
-    {
-      "name": "gomarkdown",
-      "repo": "gomarkdown/markdown",
-      "prs": 3,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
-      "state": "listed",
-      "logo": "gomarkdown"
     },
     {
       "name": "memos",
@@ -1014,6 +1014,18 @@
       "logo": "goadesign"
     },
     {
+      "name": "oasdiff",
+      "repo": "oasdiff/oasdiff",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/oasdiff/oasdiff/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "oasdiff"
+    },
+    {
       "name": "oapi-codegen",
       "repo": "oapi-codegen/oapi-codegen",
       "prs": 2,
@@ -1158,18 +1170,6 @@
       "logo": "projectsveltos"
     },
     {
-      "name": "oasdiff",
-      "repo": "oasdiff/oasdiff",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/oasdiff/oasdiff/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "oasdiff"
-    },
-    {
       "name": "swag",
       "repo": "swaggo/swag",
       "prs": 1,
@@ -1291,6 +1291,72 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "Chroma",
+      "what": "More than half of real Vue files were full of highlighting errors; template, script and style are now each read as their own language",
+      "url": "https://github.com/alecthomas/chroma/pull/1749",
+      "ref": "alecthomas/chroma#1749",
+      "kind": "pr",
+      "feature": false,
+      "logo": "alecthomas",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Chroma",
+      "what": "Handlebars templates with comments over several lines, quoted partials or inline CSS were marked as errors; files with errors went from 111 to 2 of 289",
+      "url": "https://github.com/alecthomas/chroma/pull/1748",
+      "ref": "alecthomas/chroma#1748",
+      "kind": "pr",
+      "feature": false,
+      "logo": "alecthomas",
+      "status": "MERGED"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Chroma",
+      "what": "Animations in SCSS and Sass files (50% {) and variables after @error were marked as errors; both are now read correctly",
+      "url": "https://github.com/alecthomas/chroma/pull/1746",
+      "ref": "alecthomas/chroma#1746",
+      "kind": "pr",
+      "feature": false,
+      "logo": "alecthomas",
+      "status": "MERGED"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "gomarkdown",
+      "what": "Code samples in list items lost part of their indentation, so Python and YAML samples no longer worked when copied; they now keep it",
+      "url": "https://github.com/gomarkdown/markdown/pull/417",
+      "ref": "gomarkdown/markdown#417",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "gomarkdown",
+      "what": "A line that starts with inline code in three backticks turned the text after it into a code block; it is now read as inline code",
+      "url": "https://github.com/gomarkdown/markdown/pull/416",
+      "ref": "gomarkdown/markdown#416",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "oasdiff",
+      "what": "Changes to a request parameter that describes its value with content went unnoticed when comparing two versions of an API, even a changed type; they are now checked like any other parameter",
+      "url": "https://github.com/oasdiff/oasdiff/pull/1668",
+      "ref": "oasdiff/oasdiff#1668",
+      "kind": "pr",
+      "feature": false,
+      "logo": "oasdiff",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "Fuego",
@@ -3111,6 +3177,40 @@
       "date": "2026-12-22",
       "project": "gomarkdown",
       "repo": "gomarkdown/markdown",
+      "what": "Fenced code in a list item loses its indentation, or becomes a nested list",
+      "url": "https://github.com/gomarkdown/markdown/issues/415",
+      "ref": "gomarkdown/markdown#415",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#417",
+        "url": "https://github.com/gomarkdown/markdown/pull/417",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "A line that starts with a ```code span``` opens a fenced code block",
+      "url": "https://github.com/gomarkdown/markdown/issues/414",
+      "ref": "gomarkdown/markdown#414",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#416",
+        "url": "https://github.com/gomarkdown/markdown/pull/416",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-22",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
       "what": "md: a reference link before text in parentheses becomes another link",
       "url": "https://github.com/gomarkdown/markdown/issues/410",
       "ref": "gomarkdown/markdown#410",
@@ -4603,7 +4703,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1746,
+    "total": 1765,
     "weeks": [
       [
         {
@@ -6914,8 +7014,8 @@
         },
         {
           "date": "2026-12-23",
-          "count": 88,
-          "level": 3,
+          "count": 107,
+          "level": 4,
           "weekday": 3
         }
       ]
