@@ -81,6 +81,16 @@
   ],
   "shipped_to": [
     {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "logo": "LibrePDF"
+    },
+    {
+      "name": "Pebble",
+      "repo": "PebbleTemplates/pebble",
+      "logo": "PebbleTemplates"
+    },
+    {
       "name": "Chroma",
       "repo": "alecthomas/chroma",
       "logo": "alecthomas"
@@ -671,8 +681,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "168",
-    "Merged": "74",
-    "Under review": "83",
+    "Merged": "77",
+    "Under review": "80",
     "Features built": "29",
     "Projects I contribute to": "62",
     "Issue investigations posted": "1",
@@ -836,6 +846,18 @@
       "logo": "storytold-wordcraft"
     },
     {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "prs": 2,
+      "merged": 2,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/LibrePDF/OpenPDF/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "LibrePDF"
+    },
+    {
       "name": "PhotoCraft",
       "repo": "storytold/photocraft",
       "prs": 2,
@@ -954,6 +976,18 @@
       "link": "https://github.com/rest-sh/restish/graphs/contributors",
       "state": "listed",
       "logo": "rest-sh"
+    },
+    {
+      "name": "Pebble",
+      "repo": "PebbleTemplates/pebble",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/PebbleTemplates/pebble/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "PebbleTemplates"
     },
     {
       "name": "AnythingLLM",
@@ -1076,18 +1110,6 @@
       "logo": "meltano"
     },
     {
-      "name": "OpenPDF",
-      "repo": "LibrePDF/OpenPDF",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/LibrePDF/OpenPDF/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "LibrePDF"
-    },
-    {
       "name": "JSqlParser",
       "repo": "JSQLParser/JSqlParser",
       "prs": 1,
@@ -1206,18 +1228,6 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
-    },
-    {
-      "name": "Pebble",
-      "repo": "PebbleTemplates/pebble",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/PebbleTemplates/pebble/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "PebbleTemplates"
     },
     {
       "name": "Jooby",
@@ -1456,7 +1466,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -1467,7 +1477,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -1478,7 +1488,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "PebbleTemplates",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -3413,7 +3423,7 @@
       "fix": {
         "ref": "PebbleTemplates/pebble#887",
         "url": "https://github.com/PebbleTemplates/pebble/pull/887",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "PebbleTemplates"
@@ -3430,7 +3440,7 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1920",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1920",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "LibrePDF"
@@ -3447,7 +3457,7 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1919",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1919",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "LibrePDF"
@@ -5408,7 +5418,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1937,
+    "total": 1940,
     "weeks": [
       [
         {
@@ -7719,7 +7729,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 268,
+          "count": 271,
           "level": 4,
           "weekday": 3
         }
