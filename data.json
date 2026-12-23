@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 51
+      "count": 53
     },
     {
       "name": "HTML",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 61,
+      "count": 62,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -365,12 +365,12 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 51,
+      "prs": 53,
       "projects": [
         {
           "name": "Chroma",
           "repo": "alecthomas/chroma",
-          "prs": 15,
+          "prs": 16,
           "logo": "alecthomas"
         },
         {
@@ -410,6 +410,12 @@
           "logo": "rest-sh"
         },
         {
+          "name": "Sveltos addon-controller",
+          "repo": "projectsveltos/addon-controller",
+          "prs": 2,
+          "logo": "projectsveltos"
+        },
+        {
           "name": "go-rest-template",
           "repo": "antoniopaya22/go-rest-template",
           "prs": 2,
@@ -444,12 +450,6 @@
           "repo": "gohugoio/hugo",
           "prs": 1,
           "logo": "gohugoio"
-        },
-        {
-          "name": "Sveltos addon-controller",
-          "repo": "projectsveltos/addon-controller",
-          "prs": 1,
-          "logo": "projectsveltos"
         },
         {
           "name": "openapigenerator",
@@ -620,19 +620,19 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "154",
+    "Pull requests opened": "156",
     "Merged": "61",
-    "Under review": "82",
+    "Under review": "84",
     "Features built": "26",
     "Projects I contribute to": "55",
     "Issue investigations posted": "1",
-    "Issues filed": "83"
+    "Issues filed": "84"
   },
   "contributing_to": [
     {
       "name": "Chroma",
       "repo": "alecthomas/chroma",
-      "prs": 15,
+      "prs": 16,
       "merged": 13,
       "closed": 0,
       "features": 1,
@@ -1014,6 +1014,18 @@
       "logo": "goadesign"
     },
     {
+      "name": "Sveltos addon-controller",
+      "repo": "projectsveltos/addon-controller",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/projectsveltos/addon-controller/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "projectsveltos"
+    },
+    {
       "name": "oasdiff",
       "repo": "oasdiff/oasdiff",
       "prs": 2,
@@ -1158,18 +1170,6 @@
       "logo": "a-h"
     },
     {
-      "name": "Sveltos addon-controller",
-      "repo": "projectsveltos/addon-controller",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/projectsveltos/addon-controller/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "projectsveltos"
-    },
-    {
       "name": "swag",
       "repo": "swaggo/swag",
       "prs": 1,
@@ -1291,6 +1291,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "Chroma",
+      "what": "Quotes inside long CUE strings ended the string, so the rest of the file was highlighted as code",
+      "url": "https://github.com/alecthomas/chroma/pull/1765",
+      "ref": "alecthomas/chroma#1765",
+      "kind": "pr",
+      "feature": false,
+      "logo": "alecthomas",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-23",
+      "project": "Sveltos addon-controller",
+      "what": "Behind a company proxy, content from a server with its own certificate could not be fetched, and every fetch left a connection open",
+      "url": "https://github.com/projectsveltos/addon-controller/pull/2189",
+      "ref": "projectsveltos/addon-controller#2189",
+      "kind": "pr",
+      "feature": false,
+      "logo": "projectsveltos",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "Chroma",
@@ -2998,6 +3020,23 @@
     }
   ],
   "issues": [
+    {
+      "date": "2026-12-23",
+      "project": "Sveltos addon-controller",
+      "repo": "projectsveltos/addon-controller",
+      "what": "BUG: the proxy is ignored when a caFile or insecureSkipTLSVerify is set",
+      "url": "https://github.com/projectsveltos/addon-controller/issues/2188",
+      "ref": "projectsveltos/addon-controller#2188",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "projectsveltos/addon-controller#2189",
+        "url": "https://github.com/projectsveltos/addon-controller/pull/2189",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "projectsveltos"
+    },
     {
       "date": "2026-12-22",
       "project": "node-html-parser",
@@ -4758,7 +4797,7 @@
     "total": 24
   },
   "calendar": {
-    "total": 1794,
+    "total": 1804,
     "weeks": [
       [
         {
@@ -6706,7 +6745,7 @@
         {
           "date": "2026-10-26",
           "count": 105,
-          "level": 4,
+          "level": 3,
           "weekday": 1
         },
         {
@@ -6724,13 +6763,13 @@
         {
           "date": "2026-10-29",
           "count": 35,
-          "level": 2,
+          "level": 1,
           "weekday": 4
         },
         {
           "date": "2026-10-30",
           "count": 71,
-          "level": 3,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -6750,7 +6789,7 @@
         {
           "date": "2026-11-02",
           "count": 36,
-          "level": 2,
+          "level": 1,
           "weekday": 1
         },
         {
@@ -6894,7 +6933,7 @@
         {
           "date": "2026-11-25",
           "count": 69,
-          "level": 3,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -6920,7 +6959,7 @@
         {
           "date": "2026-11-29",
           "count": 35,
-          "level": 2,
+          "level": 1,
           "weekday": 0
         },
         {
@@ -7069,7 +7108,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 136,
+          "count": 146,
           "level": 4,
           "weekday": 3
         }
