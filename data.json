@@ -26,7 +26,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "count": 17
+      "count": 18
     },
     {
       "name": "AI tooling",
@@ -486,7 +486,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "prs": 17,
+      "prs": 18,
       "projects": [
         {
           "name": "Plane",
@@ -517,6 +517,12 @@
           "repo": "rerun-build/rerun",
           "prs": 1,
           "logo": "rerun-build"
+        },
+        {
+          "name": "n8n",
+          "repo": "n8n-io/n8n",
+          "prs": 1,
+          "logo": "n8n-io"
         }
       ]
     },
@@ -626,13 +632,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "160",
+    "Pull requests opened": "161",
     "Merged": "66",
-    "Under review": "83",
+    "Under review": "84",
     "Features built": "27",
-    "Projects I contribute to": "56",
+    "Projects I contribute to": "57",
     "Issue investigations posted": "1",
-    "Issues filed": "85"
+    "Issues filed": "86"
   },
   "contributing_to": [
     {
@@ -1128,6 +1134,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "n8n",
+      "repo": "n8n-io/n8n",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/n8n-io/n8n/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "n8n-io"
+    },
+    {
       "name": "Vulcain",
       "repo": "dunglas/vulcain",
       "prs": 1,
@@ -1309,6 +1327,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "n8n",
+      "what": "RemoveMarkdown() keeps underscores in links and file names and the # in C#, and removes list numbers above 9",
+      "url": "https://github.com/n8n-io/n8n/pull/48570",
+      "ref": "n8n-io/n8n#48570",
+      "kind": "pr",
+      "feature": false,
+      "logo": "n8n-io",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "Vulcain",
@@ -3101,6 +3130,23 @@
     },
     {
       "date": "2026-12-23",
+      "project": "n8n",
+      "repo": "n8n-io/n8n",
+      "what": "removeMarkdown() strips underscores and # outside of markdown formatting",
+      "url": "https://github.com/n8n-io/n8n/issues/48569",
+      "ref": "n8n-io/n8n#48569",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "n8n-io/n8n#48570",
+        "url": "https://github.com/n8n-io/n8n/pull/48570",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "n8n-io"
+    },
+    {
+      "date": "2026-12-23",
       "project": "Vulcain",
       "repo": "dunglas/vulcain",
       "what": "OpenAPI: relations are wrong when the description has servers",
@@ -4876,7 +4922,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1853,
+    "total": 1859,
     "weeks": [
       [
         {
@@ -6936,7 +6982,7 @@
         {
           "date": "2026-11-13",
           "count": 48,
-          "level": 2,
+          "level": 1,
           "weekday": 5
         },
         {
@@ -7187,7 +7233,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 188,
+          "count": 194,
           "level": 4,
           "weekday": 3
         }
