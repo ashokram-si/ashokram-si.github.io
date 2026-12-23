@@ -627,8 +627,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "160",
-    "Merged": "64",
-    "Under review": "85",
+    "Merged": "66",
+    "Under review": "83",
     "Features built": "27",
     "Projects I contribute to": "56",
     "Issue investigations posted": "1",
@@ -648,6 +648,18 @@
       "logo": "alecthomas"
     },
     {
+      "name": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "prs": 9,
+      "merged": 6,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/cadcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-cadcraft"
+    },
+    {
       "name": "VectorCraft",
       "repo": "storytold/vectorcraft",
       "prs": 4,
@@ -658,18 +670,6 @@
       "link": "https://github.com/storytold/vectorcraft/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold-vectorcraft"
-    },
-    {
-      "name": "CADCraft",
-      "repo": "storytold/cadcraft",
-      "prs": 9,
-      "merged": 4,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/cadcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-cadcraft"
     },
     {
       "name": "SoundCraft",
@@ -1923,7 +1923,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-22",
@@ -1956,7 +1956,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-17",
@@ -3196,7 +3196,7 @@
       "fix": {
         "ref": "storytold/cadcraft#4510",
         "url": "https://github.com/storytold/cadcraft/pull/4510",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-cadcraft"
@@ -3728,7 +3728,7 @@
       "fix": {
         "ref": "storytold/cadcraft#4405",
         "url": "https://github.com/storytold/cadcraft/pull/4405",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-cadcraft"
@@ -4848,6 +4848,11 @@
     ],
     "posts": [
       {
+        "num": "25",
+        "title": "Why Memos previews showed Markdown escapes instead of the text you wrote",
+        "url": "https://ashokramsi.hashnode.dev/memos-snippet-escapes"
+      },
+      {
         "num": "24",
         "title": "Why an upsert in Turso updated the same row twice, or panicked",
         "url": "https://ashokramsi.hashnode.dev/turso-upsert-seek"
@@ -4866,17 +4871,12 @@
         "num": "21",
         "title": "Shape Size in EffectCraft gets a Constrain Proportions chain",
         "url": "https://ashokramsi.hashnode.dev/effectcraft-constrain-proportions"
-      },
-      {
-        "num": "20",
-        "title": "DesignCraft now shows where the pages of a spread meet",
-        "url": "https://ashokramsi.hashnode.dev/designcraft-spread-spine"
       }
     ],
-    "total": 24
+    "total": 25
   },
   "calendar": {
-    "total": 1845,
+    "total": 1850,
     "weeks": [
       [
         {
@@ -6836,7 +6836,7 @@
         {
           "date": "2026-10-28",
           "count": 91,
-          "level": 3,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -7187,7 +7187,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 180,
+          "count": 185,
           "level": 4,
           "weekday": 3
         }
