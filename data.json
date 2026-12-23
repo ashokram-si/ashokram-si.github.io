@@ -681,8 +681,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "170",
-    "Merged": "77",
-    "Under review": "82",
+    "Merged": "78",
+    "Under review": "81",
     "Features built": "29",
     "Projects I contribute to": "62",
     "Issue investigations posted": "1",
@@ -748,6 +748,18 @@
       "link": "https://github.com/makeplane/plane/graphs/contributors",
       "state": "listed",
       "logo": "makeplane"
+    },
+    {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "prs": 3,
+      "merged": 3,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/LibrePDF/OpenPDF/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "LibrePDF"
     },
     {
       "name": "gomarkdown",
@@ -844,18 +856,6 @@
       "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold-wordcraft"
-    },
-    {
-      "name": "OpenPDF",
-      "repo": "LibrePDF/OpenPDF",
-      "prs": 3,
-      "merged": 2,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/LibrePDF/OpenPDF/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "LibrePDF"
     },
     {
       "name": "PhotoCraft",
@@ -1455,7 +1455,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -5440,7 +5440,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1955,
+    "total": 1957,
     "weeks": [
       [
         {
@@ -7751,7 +7751,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 286,
+          "count": 288,
           "level": 4,
           "weekday": 3
         }
