@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Rust",
@@ -560,12 +560,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 8,
+      "prs": 9,
       "projects": [
         {
           "name": "OpenPDF",
           "repo": "LibrePDF/OpenPDF",
-          "prs": 2,
+          "prs": 3,
           "logo": "LibrePDF"
         },
         {
@@ -680,9 +680,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "168",
+    "Pull requests opened": "169",
     "Merged": "77",
-    "Under review": "80",
+    "Under review": "81",
     "Features built": "29",
     "Projects I contribute to": "62",
     "Issue investigations posted": "1",
@@ -848,7 +848,7 @@
     {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
-      "prs": 2,
+      "prs": 3,
       "merged": 2,
       "closed": 0,
       "features": 1,
@@ -1435,6 +1435,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-23",
+      "project": "OpenPDF",
+      "what": "Listed among the contributors",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1921",
+      "ref": "LibrePDF/OpenPDF#1921",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-23",
       "project": "jte",
@@ -5418,7 +5429,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1943,
+    "total": 1946,
     "weeks": [
       [
         {
@@ -7554,7 +7565,7 @@
         {
           "date": "2026-11-25",
           "count": 69,
-          "level": 2,
+          "level": 1,
           "weekday": 3
         },
         {
@@ -7729,7 +7740,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 274,
+          "count": 277,
           "level": 4,
           "weekday": 3
         }
