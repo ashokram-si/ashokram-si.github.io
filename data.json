@@ -4922,7 +4922,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1859,
+    "total": 1863,
     "weeks": [
       [
         {
@@ -7233,7 +7233,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 194,
+          "count": 198,
           "level": 4,
           "weekday": 3
         }
