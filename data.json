@@ -687,8 +687,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "178",
-    "Merged": "81",
-    "Under review": "86",
+    "Merged": "82",
+    "Under review": "85",
     "Features built": "30",
     "Projects I contribute to": "63",
     "Issue investigations posted": "1",
@@ -828,6 +828,18 @@
       "logo": "storytold-designcraft"
     },
     {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "prs": 5,
+      "merged": 2,
+      "closed": 0,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/storytold/lightcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-lightcraft"
+    },
+    {
       "name": "EffectCraft",
       "repo": "storytold/effectcraft",
       "prs": 2,
@@ -910,18 +922,6 @@
       "link": "https://github.com/taoqf/node-html-parser/graphs/contributors",
       "state": "listed",
       "logo": "taoqf"
-    },
-    {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "prs": 5,
-      "merged": 1,
-      "closed": 0,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/lightcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-lightcraft"
     },
     {
       "name": "Knip",
@@ -2309,7 +2309,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-lightcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-17",
@@ -5664,7 +5664,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2005,
+    "total": 2009,
     "weeks": [
       [
         {
@@ -7987,7 +7987,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 10,
+          "count": 14,
           "level": 1,
           "weekday": 5
         }
