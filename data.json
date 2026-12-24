@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 80
+      "count": 87
     },
     {
       "name": "C++",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 82,
+      "count": 83,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -245,7 +245,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 80,
+      "prs": 87,
       "projects": [
         {
           "name": "CADCraft",
@@ -264,6 +264,12 @@
           "repo": "storytold/anicraft",
           "prs": 8,
           "logo": "storytold-anicraft"
+        },
+        {
+          "name": "StencilCraft",
+          "repo": "storytold/stencilcraft",
+          "prs": 7,
+          "logo": "storytold-stencilcraft"
         },
         {
           "name": "oxc",
@@ -692,13 +698,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "182",
+    "Pull requests opened": "189",
     "Merged": "82",
-    "Under review": "89",
+    "Under review": "96",
     "Features built": "30",
-    "Projects I contribute to": "64",
+    "Projects I contribute to": "65",
     "Issue investigations posted": "1",
-    "Issues filed": "104"
+    "Issues filed": "108"
   },
   "contributing_to": [
     {
@@ -1134,6 +1140,18 @@
       "logo": "JSQLParser"
     },
     {
+      "name": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "prs": 7,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/storytold/stencilcraft/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "storytold-stencilcraft"
+    },
+    {
       "name": "tablewriter",
       "repo": "olekukonko/tablewriter",
       "prs": 3,
@@ -1141,8 +1159,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/olekukonko/tablewriter/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "state": "listed",
       "logo": "olekukonko"
     },
     {
@@ -1471,6 +1489,83 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "StencilCraft",
+      "what": "Pathfinder keeps holes; a shape cut out of the middle of another gave two solid shapes instead of a ring",
+      "url": "https://github.com/storytold/stencilcraft/pull/378",
+      "ref": "storytold/stencilcraft#378",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-stencilcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "StencilCraft",
+      "what": "Drawing or deleting a shape no longer puts score lines and other shapes back into the plain cut, where they were cut through; pieces and pasted copies keep their operations too",
+      "url": "https://github.com/storytold/stencilcraft/pull/377",
+      "ref": "storytold/stencilcraft#377",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-stencilcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "StencilCraft",
+      "what": "The tiled sheet preview shows the sheets upright and in page order, with the marks in the right corners",
+      "url": "https://github.com/storytold/stencilcraft/pull/374",
+      "ref": "storytold/stencilcraft#374",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-stencilcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "StencilCraft",
+      "what": "The app tests give the same result on every machine; one always failed on a Mac, so the full check could not pass there",
+      "url": "https://github.com/storytold/stencilcraft/pull/372",
+      "ref": "storytold/stencilcraft#372",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-stencilcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "StencilCraft",
+      "what": "Print Then Cut artwork prints the right way up; text came out mirrored top to bottom",
+      "url": "https://github.com/storytold/stencilcraft/pull/370",
+      "ref": "storytold/stencilcraft#370",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-stencilcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "StencilCraft",
+      "what": "Combine, Weld, Slice, Clipping Mask, Copy and other commands follow the stacking order set with Bring to Front and Send to Back; Subtract failed when the back shape was drawn last",
+      "url": "https://github.com/storytold/stencilcraft/pull/369",
+      "ref": "storytold/stencilcraft#369",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-stencilcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "StencilCraft",
+      "what": "Exports work right after Make Compound and after erasing a whole shape; before, every export failed until the file was reopened",
+      "url": "https://github.com/storytold/stencilcraft/pull/368",
+      "ref": "storytold/stencilcraft#368",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-stencilcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "tablewriter",
@@ -3522,6 +3617,74 @@
     },
     {
       "date": "2026-12-24",
+      "project": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "what": "Pathfinder loses the hole when a shape is subtracted from inside another",
+      "url": "https://github.com/storytold/stencilcraft/issues/376",
+      "ref": "storytold/stencilcraft#376",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/stencilcraft#378",
+        "url": "https://github.com/storytold/stencilcraft/pull/378",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-stencilcraft"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "what": "Drawing or deleting a shape adds all other shapes back to the cut operation, so score lines are cut through",
+      "url": "https://github.com/storytold/stencilcraft/issues/375",
+      "ref": "storytold/stencilcraft#375",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/stencilcraft#377",
+        "url": "https://github.com/storytold/stencilcraft/pull/377",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-stencilcraft"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "what": "Tiling preview shows the sheets upside down and the rows in the wrong order",
+      "url": "https://github.com/storytold/stencilcraft/issues/373",
+      "ref": "storytold/stencilcraft#373",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/stencilcraft#374",
+        "url": "https://github.com/storytold/stencilcraft/pull/374",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-stencilcraft"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "what": "A UI test always fails on macOS, so cargo xtask ci cannot pass there",
+      "url": "https://github.com/storytold/stencilcraft/issues/371",
+      "ref": "storytold/stencilcraft#371",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/stencilcraft#372",
+        "url": "https://github.com/storytold/stencilcraft/pull/372",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-stencilcraft"
+    },
+    {
+      "date": "2026-12-24",
       "project": "AniCraft",
       "repo": "storytold/anicraft",
       "what": "Paste can put a symbol inside itself (frames, groups, another document)",
@@ -3581,7 +3744,7 @@
         "url": "https://github.com/olekukonko/tablewriter/pull/454",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "olekukonko"
     },
     {
@@ -5240,6 +5403,12 @@
           "monogram": "SOU"
         },
         {
+          "name": "StencilCraft",
+          "url": "https://github.com/storytold/stencilcraft",
+          "logo": "storytold-stencilcraft",
+          "monogram": "STE"
+        },
+        {
           "name": "Craft Launcher",
           "url": "https://github.com/storytold/craft-launcher",
           "logo": "storytold-craft-launcher",
@@ -5796,7 +5965,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2030,
+    "total": 2048,
     "weeks": [
       [
         {
@@ -8119,7 +8288,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 35,
+          "count": 53,
           "level": 1,
           "weekday": 5
         }
