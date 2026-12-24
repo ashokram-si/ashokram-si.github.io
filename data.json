@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 90
+      "count": 91
     },
     {
       "name": "C++",
@@ -255,7 +255,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 90,
+      "prs": 91,
       "projects": [
         {
           "name": "CADCraft",
@@ -276,6 +276,12 @@
           "logo": "storytold-anicraft"
         },
         {
+          "name": "DesignCraft",
+          "repo": "storytold/designcraft",
+          "prs": 7,
+          "logo": "storytold-designcraft"
+        },
+        {
           "name": "StencilCraft",
           "repo": "storytold/stencilcraft",
           "prs": 7,
@@ -286,12 +292,6 @@
           "repo": "oxc-project/oxc",
           "prs": 7,
           "logo": "oxc-project"
-        },
-        {
-          "name": "DesignCraft",
-          "repo": "storytold/designcraft",
-          "prs": 6,
-          "logo": "storytold-designcraft"
         },
         {
           "name": "LightCraft",
@@ -714,10 +714,10 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "194",
+    "Pull requests opened": "195",
     "Merged": "85",
-    "Under review": "98",
-    "Features built": "30",
+    "Under review": "99",
+    "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
     "Issues filed": "109"
@@ -846,10 +846,10 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 6,
+      "prs": 7,
       "merged": 2,
       "closed": 0,
-      "features": 3,
+      "features": 4,
       "comments": 0,
       "link": "https://github.com/storytold/designcraft/graphs/contributors",
       "state": "listed",
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "DesignCraft",
+      "what": "Next Style: Return at the end of a heading starts the next paragraph in the style that follows it, and a whole selection can take a style and its chain in one step",
+      "url": "https://github.com/storytold/designcraft/pull/5029",
+      "ref": "storytold/designcraft#5029",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "DesignCraft",
@@ -6075,7 +6086,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2081,
+    "total": 2086,
     "weeks": [
       [
         {
@@ -8398,7 +8409,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 86,
+          "count": 91,
           "level": 2,
           "weekday": 5
         }
