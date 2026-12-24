@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 77
+      "count": 79
     },
     {
       "name": "C++",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 58
+      "count": 60
     },
     {
       "name": "JavaScript",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 80,
+      "count": 82,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -81,6 +81,11 @@
   ],
   "shipped_to": [
     {
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "logo": "gomarkdown"
+    },
+    {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
       "logo": "LibrePDF"
@@ -99,11 +104,6 @@
       "name": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
       "logo": "projectsveltos"
-    },
-    {
-      "name": "gomarkdown",
-      "repo": "gomarkdown/markdown",
-      "logo": "gomarkdown"
     },
     {
       "name": "go-rest-template",
@@ -245,7 +245,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 77,
+      "prs": 79,
       "projects": [
         {
           "name": "CADCraft",
@@ -262,7 +262,7 @@
         {
           "name": "AniCraft",
           "repo": "storytold/anicraft",
-          "prs": 7,
+          "prs": 8,
           "logo": "storytold-anicraft"
         },
         {
@@ -314,6 +314,12 @@
           "logo": "storytold-designcraft"
         },
         {
+          "name": "PhotoCraft",
+          "repo": "storytold/photocraft",
+          "prs": 3,
+          "logo": "storytold-photocraft"
+        },
+        {
           "name": "Craft Launcher",
           "repo": "storytold/craft-launcher",
           "prs": 2,
@@ -336,12 +342,6 @@
           "repo": "storytold/gridcraft",
           "prs": 2,
           "logo": "storytold-gridcraft"
-        },
-        {
-          "name": "PhotoCraft",
-          "repo": "storytold/photocraft",
-          "prs": 2,
-          "logo": "storytold-photocraft"
         },
         {
           "name": "Burn",
@@ -390,7 +390,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 58,
+      "prs": 60,
       "projects": [
         {
           "name": "Chroma",
@@ -463,6 +463,12 @@
           "repo": "oasdiff/oasdiff",
           "prs": 2,
           "logo": "oasdiff"
+        },
+        {
+          "name": "urfave/cli",
+          "repo": "urfave/cli",
+          "prs": 2,
+          "logo": "urfave"
         },
         {
           "name": "API Sprout",
@@ -680,13 +686,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "174",
-    "Merged": "80",
-    "Under review": "83",
+    "Pull requests opened": "178",
+    "Merged": "81",
+    "Under review": "86",
     "Features built": "30",
-    "Projects I contribute to": "62",
+    "Projects I contribute to": "63",
     "Issue investigations posted": "1",
-    "Issues filed": "97"
+    "Issues filed": "100"
   },
   "contributing_to": [
     {
@@ -717,7 +723,7 @@
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "prs": 6,
-      "merged": 5,
+      "merged": 6,
       "closed": 0,
       "features": 0,
       "comments": 0,
@@ -860,7 +866,7 @@
     {
       "name": "PhotoCraft",
       "repo": "storytold/photocraft",
-      "prs": 2,
+      "prs": 3,
       "merged": 2,
       "closed": 0,
       "features": 1,
@@ -1076,7 +1082,7 @@
     {
       "name": "AniCraft",
       "repo": "storytold/anicraft",
-      "prs": 7,
+      "prs": 8,
       "merged": 0,
       "closed": 0,
       "features": 5,
@@ -1156,6 +1162,18 @@
       "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "goadesign"
+    },
+    {
+      "name": "urfave/cli",
+      "repo": "urfave/cli",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/urfave/cli/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "urfave"
     },
     {
       "name": "oasdiff",
@@ -1436,6 +1454,50 @@
   ],
   "contributions": [
     {
+      "date": "2026-12-25",
+      "project": "PhotoCraft",
+      "what": "Loading an empty vector mask as a selection selects the whole canvas, also for a mask that hides everything",
+      "url": "https://github.com/storytold/photocraft/pull/31623",
+      "ref": "storytold/photocraft#31623",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-photocraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "urfave/cli",
+      "what": "Flags after a negative number argument, as in app -5 --verbose, are read as flags again",
+      "url": "https://github.com/urfave/cli/pull/2666",
+      "ref": "urfave/cli#2666",
+      "kind": "pr",
+      "feature": false,
+      "logo": "urfave",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "urfave/cli",
+      "what": "Zsh completion works with the cursor in the middle of the line and for programs run as ~/bin/app",
+      "url": "https://github.com/urfave/cli/pull/2664",
+      "ref": "urfave/cli#2664",
+      "kind": "pr",
+      "feature": false,
+      "logo": "urfave",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "AniCraft",
+      "what": "A symbol can no longer be pasted inside itself, not by Paste Frames, in a group or from another document",
+      "url": "https://github.com/storytold/anicraft/pull/1016",
+      "ref": "storytold/anicraft#1016",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
+    {
       "date": "2026-12-24",
       "project": "AniCraft",
       "what": "Copied frames can be pasted after creating or opening another document, as copied artwork can",
@@ -1466,7 +1528,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-24",
@@ -3364,6 +3426,57 @@
   "issues": [
     {
       "date": "2026-12-24",
+      "project": "urfave/cli",
+      "repo": "urfave/cli",
+      "what": "Flags after a negative number argument are ignored",
+      "url": "https://github.com/urfave/cli/issues/2665",
+      "ref": "urfave/cli#2665",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "urfave/cli#2666",
+        "url": "https://github.com/urfave/cli/pull/2666",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "urfave"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "urfave/cli",
+      "repo": "urfave/cli",
+      "what": "zsh completion ignores the cursor position and fails for ~/bin/app",
+      "url": "https://github.com/urfave/cli/issues/2663",
+      "ref": "urfave/cli#2663",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "urfave/cli#2664",
+        "url": "https://github.com/urfave/cli/pull/2664",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "urfave"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "AniCraft",
+      "repo": "storytold/anicraft",
+      "what": "Paste can put a symbol inside itself (frames, groups, another document)",
+      "url": "https://github.com/storytold/anicraft/issues/1015",
+      "ref": "storytold/anicraft#1015",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/anicraft#1016",
+        "url": "https://github.com/storytold/anicraft/pull/1016",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-anicraft"
+    },
+    {
+      "date": "2026-12-24",
       "project": "AniCraft",
       "repo": "storytold/anicraft",
       "what": "Copied frames can't be pasted after File › New or Open",
@@ -3391,9 +3504,9 @@
       "fix": {
         "ref": "gomarkdown/markdown#422",
         "url": "https://github.com/gomarkdown/markdown/pull/422",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "gomarkdown"
     },
     {
@@ -5225,6 +5338,12 @@
           "url": "https://github.com/casid/jte",
           "logo": "casid",
           "monogram": "Jt"
+        },
+        {
+          "name": "urfave/cli",
+          "url": "https://github.com/urfave/cli",
+          "logo": "urfave",
+          "monogram": "UC"
         }
       ]
     },
@@ -5420,7 +5539,17 @@
       "text": "only targets in scope under each program's rules, reported privately, published only once fixed and disclosed."
     }
   ],
-  "security": [],
+  "security": [
+    {
+      "date": "2026-12-24",
+      "program": "gomarkdown",
+      "program_url": "https://github.com/gomarkdown/markdown",
+      "finding": "One long line of code spans took time proportional to the square of its length to parse (denial of service, moderate)",
+      "credit": "Reporter",
+      "url": "https://github.com/gomarkdown/markdown/security/advisories/GHSA-54j2-vhqv-pjwc",
+      "ref": "GHSA-54j2-vhqv-pjwc"
+    }
+  ],
   "security_intro": "I look for security bugs in bug bounty programs and open source projects, only in scope and under each program's rules, and I report them privately. A finding is listed here once the program has fixed it and made it public.",
   "security_focus": [
     "Access control",
@@ -5535,7 +5664,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1990,
+    "total": 2005,
     "weeks": [
       [
         {
@@ -7808,7 +7937,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 47,
+          "count": 48,
           "level": 1,
           "weekday": 4
         },
@@ -7852,9 +7981,15 @@
         },
         {
           "date": "2026-12-24",
-          "count": 28,
+          "count": 32,
           "level": 1,
           "weekday": 4
+        },
+        {
+          "date": "2026-12-25",
+          "count": 10,
+          "level": 1,
+          "weekday": 5
         }
       ]
     ]
