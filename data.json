@@ -5468,7 +5468,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1968,
+    "total": 1971,
     "weeks": [
       [
         {
@@ -7785,7 +7785,7 @@
         },
         {
           "date": "2026-12-24",
-          "count": 6,
+          "count": 9,
           "level": 1,
           "weekday": 4
         }
