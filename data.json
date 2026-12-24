@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 89
+      "count": 90
     },
     {
       "name": "C++",
@@ -255,7 +255,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 89,
+      "prs": 90,
       "projects": [
         {
           "name": "CADCraft",
@@ -290,7 +290,7 @@
         {
           "name": "DesignCraft",
           "repo": "storytold/designcraft",
-          "prs": 5,
+          "prs": 6,
           "logo": "storytold-designcraft"
         },
         {
@@ -714,9 +714,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "193",
+    "Pull requests opened": "194",
     "Merged": "85",
-    "Under review": "97",
+    "Under review": "98",
     "Features built": "30",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
@@ -846,7 +846,7 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 5,
+      "prs": 6,
       "merged": 2,
       "closed": 0,
       "features": 3,
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "DesignCraft",
+      "what": "Engine tests no longer fail now and then because another test changed the shared font list or colour settings",
+      "url": "https://github.com/storytold/designcraft/pull/5028",
+      "ref": "storytold/designcraft#5028",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "go-redis",
@@ -6064,7 +6075,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2074,
+    "total": 2081,
     "weeks": [
       [
         {
@@ -8387,7 +8398,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 79,
+          "count": 86,
           "level": 2,
           "weekday": 5
         }
