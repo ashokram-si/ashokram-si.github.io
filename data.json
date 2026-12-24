@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 75
+      "count": 77
     },
     {
       "name": "C++",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 57
+      "count": 58
     },
     {
       "name": "JavaScript",
@@ -245,7 +245,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 75,
+      "prs": 77,
       "projects": [
         {
           "name": "CADCraft",
@@ -260,16 +260,16 @@
           "logo": "tursodatabase"
         },
         {
+          "name": "AniCraft",
+          "repo": "storytold/anicraft",
+          "prs": 7,
+          "logo": "storytold-anicraft"
+        },
+        {
           "name": "oxc",
           "repo": "oxc-project/oxc",
           "prs": 7,
           "logo": "oxc-project"
-        },
-        {
-          "name": "AniCraft",
-          "repo": "storytold/anicraft",
-          "prs": 5,
-          "logo": "storytold-anicraft"
         },
         {
           "name": "LightCraft",
@@ -390,7 +390,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 57,
+      "prs": 58,
       "projects": [
         {
           "name": "Chroma",
@@ -401,7 +401,7 @@
         {
           "name": "gomarkdown",
           "repo": "gomarkdown/markdown",
-          "prs": 5,
+          "prs": 6,
           "logo": "gomarkdown"
         },
         {
@@ -680,13 +680,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "171",
+    "Pull requests opened": "174",
     "Merged": "80",
-    "Under review": "80",
-    "Features built": "29",
+    "Under review": "83",
+    "Features built": "30",
     "Projects I contribute to": "62",
     "Issue investigations posted": "1",
-    "Issues filed": "95"
+    "Issues filed": "97"
   },
   "contributing_to": [
     {
@@ -716,7 +716,7 @@
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
-      "prs": 5,
+      "prs": 6,
       "merged": 5,
       "closed": 0,
       "features": 0,
@@ -1009,8 +1009,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/storytold/craft-libs/graphs/contributors",
-      "state": "listed",
+      "link": "https://github.com/storytold/craft-libs/commits?author=ashokram-si",
+      "state": "merged",
       "logo": "storytold"
     },
     {
@@ -1076,10 +1076,10 @@
     {
       "name": "AniCraft",
       "repo": "storytold/anicraft",
-      "prs": 5,
+      "prs": 7,
       "merged": 0,
       "closed": 0,
-      "features": 4,
+      "features": 5,
       "comments": 0,
       "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
@@ -1435,6 +1435,39 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-24",
+      "project": "AniCraft",
+      "what": "Copied frames can be pasted after creating or opening another document, as copied artwork can",
+      "url": "https://github.com/storytold/anicraft/pull/1010",
+      "ref": "storytold/anicraft#1010",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "AniCraft",
+      "what": "Copy, paste and duplicate whole timeline layers and layer folders, with their masks, layer parents and armatures, also into another document",
+      "url": "https://github.com/storytold/anicraft/pull/1008",
+      "ref": "storytold/anicraft#1008",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-anicraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "gomarkdown",
+      "what": "A heading that ends in C# or F# keeps its #",
+      "url": "https://github.com/gomarkdown/markdown/pull/422",
+      "ref": "gomarkdown/markdown#422",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-24",
       "project": "jte",
@@ -3329,6 +3362,40 @@
     }
   ],
   "issues": [
+    {
+      "date": "2026-12-24",
+      "project": "AniCraft",
+      "repo": "storytold/anicraft",
+      "what": "Copied frames can't be pasted after File › New or Open",
+      "url": "https://github.com/storytold/anicraft/issues/1009",
+      "ref": "storytold/anicraft#1009",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/anicraft#1010",
+        "url": "https://github.com/storytold/anicraft/pull/1010",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-anicraft"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "A heading that ends in C# loses its #",
+      "url": "https://github.com/gomarkdown/markdown/issues/421",
+      "ref": "gomarkdown/markdown#421",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#422",
+        "url": "https://github.com/gomarkdown/markdown/pull/422",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gomarkdown"
+    },
     {
       "date": "2026-12-24",
       "project": "jte",
@@ -5468,7 +5535,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1976,
+    "total": 1987,
     "weeks": [
       [
         {
@@ -7785,7 +7852,7 @@
         },
         {
           "date": "2026-12-24",
-          "count": 14,
+          "count": 25,
           "level": 1,
           "weekday": 4
         }
