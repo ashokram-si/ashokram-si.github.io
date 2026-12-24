@@ -86,6 +86,11 @@
       "logo": "olekukonko"
     },
     {
+      "name": "urfave/cli",
+      "repo": "urfave/cli",
+      "logo": "urfave"
+    },
+    {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "logo": "gomarkdown"
@@ -710,8 +715,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "193",
-    "Merged": "83",
-    "Under review": "99",
+    "Merged": "85",
+    "Under review": "97",
     "Features built": "30",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
@@ -911,6 +916,18 @@
       "logo": "storytold-photocraft"
     },
     {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "prs": 4,
+      "merged": 2,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "state": "listed",
+      "logo": "olekukonko"
+    },
+    {
       "name": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
       "prs": 2,
@@ -983,18 +1000,6 @@
       "logo": "oxc-project"
     },
     {
-      "name": "tablewriter",
-      "repo": "olekukonko/tablewriter",
-      "prs": 4,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
-      "state": "listed",
-      "logo": "olekukonko"
-    },
-    {
       "name": "Grafana",
       "repo": "grafana/grafana",
       "prs": 3,
@@ -1017,6 +1022,18 @@
       "link": "https://github.com/storytold/craft-libs/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold"
+    },
+    {
+      "name": "urfave/cli",
+      "repo": "urfave/cli",
+      "prs": 2,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/urfave/cli/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "urfave"
     },
     {
       "name": "Restish",
@@ -1209,18 +1226,6 @@
       "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "goadesign"
-    },
-    {
-      "name": "urfave/cli",
-      "repo": "urfave/cli",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/urfave/cli/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "urfave"
     },
     {
       "name": "oasdiff",
@@ -1653,7 +1658,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "olekukonko",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1708,7 +1713,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "urfave",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-24",
@@ -3677,7 +3682,7 @@
       "fix": {
         "ref": "urfave/cli#2664",
         "url": "https://github.com/urfave/cli/pull/2664",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "urfave"
@@ -3847,7 +3852,7 @@
       "fix": {
         "ref": "olekukonko/tablewriter#452",
         "url": "https://github.com/olekukonko/tablewriter/pull/452",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "olekukonko"
@@ -6059,7 +6064,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2071,
+    "total": 2074,
     "weeks": [
       [
         {
@@ -8382,7 +8387,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 76,
+          "count": 79,
           "level": 2,
           "weekday": 5
         }
