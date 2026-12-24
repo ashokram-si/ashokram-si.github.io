@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 87
+      "count": 89
     },
     {
       "name": "C++",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 84,
+      "count": 85,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -250,7 +250,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 87,
+      "prs": 89,
       "projects": [
         {
           "name": "CADCraft",
@@ -281,6 +281,12 @@
           "repo": "oxc-project/oxc",
           "prs": 7,
           "logo": "oxc-project"
+        },
+        {
+          "name": "DesignCraft",
+          "repo": "storytold/designcraft",
+          "prs": 5,
+          "logo": "storytold-designcraft"
         },
         {
           "name": "LightCraft",
@@ -317,12 +323,6 @@
           "repo": "storytold/deckcraft",
           "prs": 3,
           "logo": "storytold-deckcraft"
-        },
-        {
-          "name": "DesignCraft",
-          "repo": "storytold/designcraft",
-          "prs": 3,
-          "logo": "storytold-designcraft"
         },
         {
           "name": "PhotoCraft",
@@ -703,9 +703,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "190",
+    "Pull requests opened": "192",
     "Merged": "83",
-    "Under review": "96",
+    "Under review": "98",
     "Features built": "30",
     "Projects I contribute to": "65",
     "Issue investigations posted": "1",
@@ -835,7 +835,7 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 3,
+      "prs": 5,
       "merged": 2,
       "closed": 0,
       "features": 3,
@@ -1494,6 +1494,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "DesignCraft",
+      "what": "Unlock All on Spread selects the objects it unlocked, so they can be moved or edited at once",
+      "url": "https://github.com/storytold/designcraft/pull/5027",
+      "ref": "storytold/designcraft#5027",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "DesignCraft",
+      "what": "Pasted and placed objects go to the active layer instead of an unrelated, maybe locked, layer",
+      "url": "https://github.com/storytold/designcraft/pull/5026",
+      "ref": "storytold/designcraft#5026",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "tablewriter",
@@ -3628,7 +3650,7 @@
         "url": "https://github.com/urfave/cli/pull/2664",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "urfave"
     },
     {
@@ -3781,7 +3803,7 @@
         "url": "https://github.com/olekukonko/tablewriter/pull/452",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "olekukonko"
     },
     {
@@ -5985,7 +6007,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2058,
+    "total": 2065,
     "weeks": [
       [
         {
@@ -8308,7 +8330,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 63,
+          "count": 70,
           "level": 1,
           "weekday": 5
         }
