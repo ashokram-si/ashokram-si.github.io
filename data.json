@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 64
+      "count": 65
     },
     {
       "name": "JavaScript",
@@ -401,7 +401,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 64,
+      "prs": 65,
       "projects": [
         {
           "name": "Chroma",
@@ -504,6 +504,12 @@
           "repo": "dunglas/vulcain",
           "prs": 1,
           "logo": "dunglas"
+        },
+        {
+          "name": "go-redis",
+          "repo": "redis/go-redis",
+          "prs": 1,
+          "logo": "redis"
         },
         {
           "name": "openapigenerator",
@@ -703,13 +709,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "192",
+    "Pull requests opened": "193",
     "Merged": "83",
-    "Under review": "98",
+    "Under review": "99",
     "Features built": "30",
-    "Projects I contribute to": "65",
+    "Projects I contribute to": "66",
     "Issue investigations posted": "1",
-    "Issues filed": "108"
+    "Issues filed": "109"
   },
   "contributing_to": [
     {
@@ -1289,6 +1295,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "go-redis",
+      "repo": "redis/go-redis",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/redis/go-redis/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "redis"
+    },
+    {
       "name": "Jooby",
       "repo": "jooby-project/jooby",
       "prs": 1,
@@ -1494,6 +1512,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "go-redis",
+      "what": "Changing a nested value in a cloned command no longer changes the original command",
+      "url": "https://github.com/redis/go-redis/pull/4619",
+      "ref": "redis/go-redis#4619",
+      "kind": "pr",
+      "feature": false,
+      "logo": "redis",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "DesignCraft",
@@ -3757,6 +3786,23 @@
     },
     {
       "date": "2026-12-24",
+      "project": "go-redis",
+      "repo": "redis/go-redis",
+      "what": "Clone shares nested reply values with the original command",
+      "url": "https://github.com/redis/go-redis/issues/4618",
+      "ref": "redis/go-redis#4618",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "redis/go-redis#4619",
+        "url": "https://github.com/redis/go-redis/pull/4619",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "redis"
+    },
+    {
+      "date": "2026-12-24",
       "project": "tablewriter",
       "repo": "olekukonko/tablewriter",
       "what": "SVG renderer takes cells after a merged cell from the wrong column",
@@ -5765,6 +5811,12 @@
           "monogram": "Tu"
         },
         {
+          "name": "go-redis",
+          "url": "https://github.com/redis/go-redis",
+          "logo": "redis",
+          "monogram": "GR"
+        },
+        {
           "name": "Meltano",
           "url": "https://github.com/meltano/meltano",
           "logo": "meltano",
@@ -6007,7 +6059,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2065,
+    "total": 2071,
     "weeks": [
       [
         {
@@ -8330,8 +8382,8 @@
         },
         {
           "date": "2026-12-25",
-          "count": 70,
-          "level": 1,
+          "count": 76,
+          "level": 2,
           "weekday": 5
         }
       ]
