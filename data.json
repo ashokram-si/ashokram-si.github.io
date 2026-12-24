@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 63
+      "count": 64
     },
     {
       "name": "JavaScript",
@@ -80,6 +80,11 @@
     }
   ],
   "shipped_to": [
+    {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "logo": "olekukonko"
+    },
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
@@ -396,7 +401,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 63,
+      "prs": 64,
       "projects": [
         {
           "name": "Chroma",
@@ -417,6 +422,12 @@
           "logo": "getkin"
         },
         {
+          "name": "tablewriter",
+          "repo": "olekukonko/tablewriter",
+          "prs": 4,
+          "logo": "olekukonko"
+        },
+        {
           "name": "Fuego",
           "repo": "go-fuego/fuego",
           "prs": 3,
@@ -433,12 +444,6 @@
           "repo": "usememos/memos",
           "prs": 3,
           "logo": "usememos"
-        },
-        {
-          "name": "tablewriter",
-          "repo": "olekukonko/tablewriter",
-          "prs": 3,
-          "logo": "olekukonko"
         },
         {
           "name": "Restish",
@@ -698,8 +703,8 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "189",
-    "Merged": "82",
+    "Pull requests opened": "190",
+    "Merged": "83",
     "Under review": "96",
     "Features built": "30",
     "Projects I contribute to": "65",
@@ -972,6 +977,18 @@
       "logo": "oxc-project"
     },
     {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "prs": 4,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "state": "listed",
+      "logo": "olekukonko"
+    },
+    {
       "name": "Grafana",
       "repo": "grafana/grafana",
       "prs": 3,
@@ -1150,18 +1167,6 @@
       "link": "https://github.com/storytold/stencilcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-stencilcraft"
-    },
-    {
-      "name": "tablewriter",
-      "repo": "olekukonko/tablewriter",
-      "prs": 3,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
-      "state": "listed",
-      "logo": "olekukonko"
     },
     {
       "name": "jte",
@@ -1491,6 +1496,17 @@
   "contributions": [
     {
       "date": "2026-12-25",
+      "project": "tablewriter",
+      "what": "In SVG tables, the cells after a merged cell show their own text and get the width they need; an empty cell could repeat its neighbour",
+      "url": "https://github.com/olekukonko/tablewriter/pull/461",
+      "ref": "olekukonko/tablewriter#461",
+      "kind": "pr",
+      "feature": false,
+      "logo": "olekukonko",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
       "project": "StencilCraft",
       "what": "Pathfinder keeps holes; a shape cut out of the middle of another gave two solid shapes instead of a ring",
       "url": "https://github.com/storytold/stencilcraft/pull/378",
@@ -1575,7 +1591,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "olekukonko",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -3726,7 +3742,11 @@
       "ref": "olekukonko/tablewriter#455",
       "kind": "issue",
       "feature": false,
-      "fix": null,
+      "fix": {
+        "ref": "olekukonko/tablewriter#461",
+        "url": "https://github.com/olekukonko/tablewriter/pull/461",
+        "merged": false
+      },
       "status": "OPEN",
       "logo": "olekukonko"
     },
@@ -3742,7 +3762,7 @@
       "fix": {
         "ref": "olekukonko/tablewriter#454",
         "url": "https://github.com/olekukonko/tablewriter/pull/454",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "olekukonko"
@@ -5965,7 +5985,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2048,
+    "total": 2053,
     "weeks": [
       [
         {
@@ -8288,7 +8308,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 53,
+          "count": 58,
           "level": 1,
           "weekday": 5
         }
