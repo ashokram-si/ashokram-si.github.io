@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 79
+      "count": 80
     },
     {
       "name": "C++",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 60
+      "count": 63
     },
     {
       "name": "JavaScript",
@@ -245,7 +245,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 79,
+      "prs": 80,
       "projects": [
         {
           "name": "CADCraft",
@@ -344,6 +344,12 @@
           "logo": "storytold-gridcraft"
         },
         {
+          "name": "craft-libs",
+          "repo": "storytold/craft-libs",
+          "prs": 2,
+          "logo": "storytold"
+        },
+        {
           "name": "Burn",
           "repo": "tracel-ai/burn",
           "prs": 1,
@@ -378,19 +384,13 @@
           "repo": "vectordotdev/vector",
           "prs": 1,
           "logo": "vectordotdev"
-        },
-        {
-          "name": "craft-libs",
-          "repo": "storytold/craft-libs",
-          "prs": 1,
-          "logo": "storytold"
         }
       ]
     },
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 60,
+      "prs": 63,
       "projects": [
         {
           "name": "Chroma",
@@ -427,6 +427,12 @@
           "repo": "usememos/memos",
           "prs": 3,
           "logo": "usememos"
+        },
+        {
+          "name": "tablewriter",
+          "repo": "olekukonko/tablewriter",
+          "prs": 3,
+          "logo": "olekukonko"
         },
         {
           "name": "Restish",
@@ -686,13 +692,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "178",
+    "Pull requests opened": "182",
     "Merged": "82",
-    "Under review": "85",
+    "Under review": "89",
     "Features built": "30",
-    "Projects I contribute to": "63",
+    "Projects I contribute to": "64",
     "Issue investigations posted": "1",
-    "Issues filed": "100"
+    "Issues filed": "104"
   },
   "contributing_to": [
     {
@@ -972,6 +978,18 @@
       "logo": "grafana"
     },
     {
+      "name": "craft-libs",
+      "repo": "storytold/craft-libs",
+      "prs": 2,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/storytold/craft-libs/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold"
+    },
+    {
       "name": "Restish",
       "repo": "rest-sh/restish",
       "prs": 2,
@@ -1006,18 +1024,6 @@
       "link": "https://github.com/Mintplex-Labs/anything-llm/commits?author=ashokram-si",
       "state": "merged",
       "logo": "Mintplex-Labs"
-    },
-    {
-      "name": "craft-libs",
-      "repo": "storytold/craft-libs",
-      "prs": 1,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/storytold/craft-libs/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold"
     },
     {
       "name": "Rerun",
@@ -1126,6 +1132,18 @@
       "link": "https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "JSQLParser"
+    },
+    {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/olekukonko/tablewriter/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "olekukonko"
     },
     {
       "name": "jte",
@@ -1453,6 +1471,50 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "tablewriter",
+      "what": "An SVG table with a width limit renders and wraps its text; before, it always crashed",
+      "url": "https://github.com/olekukonko/tablewriter/pull/454",
+      "ref": "olekukonko/tablewriter#454",
+      "kind": "pr",
+      "feature": false,
+      "logo": "olekukonko",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "tablewriter",
+      "what": "A merged footer cell keeps all of its lines; only the first one was printed",
+      "url": "https://github.com/olekukonko/tablewriter/pull/452",
+      "ref": "olekukonko/tablewriter#452",
+      "kind": "pr",
+      "feature": false,
+      "logo": "olekukonko",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "tablewriter",
+      "what": "A footer with a line break stays one row in Markdown tables",
+      "url": "https://github.com/olekukonko/tablewriter/pull/450",
+      "ref": "olekukonko/tablewriter#450",
+      "kind": "pr",
+      "feature": false,
+      "logo": "olekukonko",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "craft-libs",
+      "what": "Picking the Solid or Dashed line style gives flat line ends again, also for a line that was dotted before",
+      "url": "https://github.com/storytold/craft-libs/pull/11359",
+      "ref": "storytold/craft-libs#11359",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "PhotoCraft",
@@ -3494,6 +3556,70 @@
     },
     {
       "date": "2026-12-24",
+      "project": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "what": "SVG renderer takes cells after a merged cell from the wrong column",
+      "url": "https://github.com/olekukonko/tablewriter/issues/455",
+      "ref": "olekukonko/tablewriter#455",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "olekukonko"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "what": "SVG renderer panics with WithMaxWidth",
+      "url": "https://github.com/olekukonko/tablewriter/issues/453",
+      "ref": "olekukonko/tablewriter#453",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "olekukonko/tablewriter#454",
+        "url": "https://github.com/olekukonko/tablewriter/pull/454",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "olekukonko"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "what": "A merged footer cell loses every line after the first",
+      "url": "https://github.com/olekukonko/tablewriter/issues/451",
+      "ref": "olekukonko/tablewriter#451",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "olekukonko/tablewriter#452",
+        "url": "https://github.com/olekukonko/tablewriter/pull/452",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "olekukonko"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "what": "Markdown renderer splits a multi-line footer into separate rows",
+      "url": "https://github.com/olekukonko/tablewriter/issues/449",
+      "ref": "olekukonko/tablewriter#449",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "olekukonko/tablewriter#450",
+        "url": "https://github.com/olekukonko/tablewriter/pull/450",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "olekukonko"
+    },
+    {
+      "date": "2026-12-24",
       "project": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "what": "A heading that ends in C# loses its #",
@@ -5344,6 +5470,12 @@
           "url": "https://github.com/urfave/cli",
           "logo": "urfave",
           "monogram": "UC"
+        },
+        {
+          "name": "tablewriter",
+          "url": "https://github.com/olekukonko/tablewriter",
+          "logo": "olekukonko",
+          "monogram": "Ta"
         }
       ]
     },
@@ -5664,7 +5796,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2012,
+    "total": 2026,
     "weeks": [
       [
         {
@@ -7987,7 +8119,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 17,
+          "count": 31,
           "level": 1,
           "weekday": 5
         }
