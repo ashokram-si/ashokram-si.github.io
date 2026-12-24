@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Rust",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 78,
+      "count": 80,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -101,6 +101,11 @@
       "logo": "projectsveltos"
     },
     {
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "logo": "gomarkdown"
+    },
+    {
       "name": "go-rest-template",
       "repo": "antoniopaya22/go-rest-template",
       "logo": "antoniopaya22"
@@ -114,11 +119,6 @@
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
       "logo": "storytold-lightcraft"
-    },
-    {
-      "name": "gomarkdown",
-      "repo": "gomarkdown/markdown",
-      "logo": "gomarkdown"
     },
     {
       "name": "node-html-parser",
@@ -560,7 +560,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 9,
+      "prs": 10,
       "projects": [
         {
           "name": "OpenPDF",
@@ -571,7 +571,7 @@
         {
           "name": "jte",
           "repo": "casid/jte",
-          "prs": 2,
+          "prs": 3,
           "logo": "casid"
         },
         {
@@ -680,13 +680,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "170",
-    "Merged": "78",
-    "Under review": "81",
+    "Pull requests opened": "171",
+    "Merged": "80",
+    "Under review": "80",
     "Features built": "29",
     "Projects I contribute to": "62",
     "Issue investigations posted": "1",
-    "Issues filed": "94"
+    "Issues filed": "95"
   },
   "contributing_to": [
     {
@@ -712,6 +712,18 @@
       "link": "https://github.com/storytold/cadcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-cadcraft"
+    },
+    {
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "prs": 5,
+      "merged": 5,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
+      "state": "listed",
+      "logo": "gomarkdown"
     },
     {
       "name": "VectorCraft",
@@ -757,21 +769,9 @@
       "closed": 0,
       "features": 1,
       "comments": 0,
-      "link": "https://github.com/LibrePDF/OpenPDF/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "LibrePDF"
-    },
-    {
-      "name": "gomarkdown",
-      "repo": "gomarkdown/markdown",
-      "prs": 5,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
+      "link": "https://github.com/LibrePDF/OpenPDF/graphs/contributors",
       "state": "listed",
-      "logo": "gomarkdown"
+      "logo": "LibrePDF"
     },
     {
       "name": "kin-openapi",
@@ -985,8 +985,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/PebbleTemplates/pebble/commits?author=ashokram-si",
-      "state": "merged",
+      "link": "https://github.com/PebbleTemplates/pebble/graphs/contributors",
+      "state": "listed",
       "logo": "PebbleTemplates"
     },
     {
@@ -1122,6 +1122,18 @@
       "logo": "JSQLParser"
     },
     {
+      "name": "jte",
+      "repo": "casid/jte",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/casid/jte/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "casid"
+    },
+    {
       "name": "Fuego",
       "repo": "go-fuego/fuego",
       "prs": 3,
@@ -1144,18 +1156,6 @@
       "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "goadesign"
-    },
-    {
-      "name": "jte",
-      "repo": "casid/jte",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/casid/jte/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "casid"
     },
     {
       "name": "oasdiff",
@@ -1436,6 +1436,17 @@
   ],
   "contributions": [
     {
+      "date": "2026-12-24",
+      "project": "jte",
+      "what": "Pages no longer lose everything before their first comment when a script contains code like i <= 2",
+      "url": "https://github.com/casid/jte/pull/615",
+      "ref": "casid/jte#615",
+      "kind": "pr",
+      "feature": false,
+      "logo": "casid",
+      "status": "IN REVIEW"
+    },
+    {
       "date": "2026-12-23",
       "project": "LightCraft",
       "what": "The project's own check no longer fails at random when it takes its lock again",
@@ -1708,7 +1719,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -1719,7 +1730,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -3319,6 +3330,23 @@
   ],
   "issues": [
     {
+      "date": "2026-12-24",
+      "project": "jte",
+      "repo": "casid/jte",
+      "what": "Text before the first comment is lost if a < that is not a tag follows",
+      "url": "https://github.com/casid/jte/issues/614",
+      "ref": "casid/jte#614",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "casid/jte#615",
+        "url": "https://github.com/casid/jte/pull/615",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "casid"
+    },
+    {
       "date": "2026-12-23",
       "project": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
@@ -3743,9 +3771,9 @@
       "fix": {
         "ref": "gomarkdown/markdown#417",
         "url": "https://github.com/gomarkdown/markdown/pull/417",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "gomarkdown"
     },
     {
@@ -3760,9 +3788,9 @@
       "fix": {
         "ref": "gomarkdown/markdown#416",
         "url": "https://github.com/gomarkdown/markdown/pull/416",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "gomarkdown"
     },
     {
@@ -5440,7 +5468,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 1960,
+    "total": 1968,
     "weeks": [
       [
         {
@@ -7751,9 +7779,15 @@
         },
         {
           "date": "2026-12-23",
-          "count": 291,
+          "count": 293,
           "level": 4,
           "weekday": 3
+        },
+        {
+          "date": "2026-12-24",
+          "count": 6,
+          "level": 1,
+          "weekday": 4
         }
       ]
     ]
