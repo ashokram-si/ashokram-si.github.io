@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 67
+      "count": 68
     },
     {
       "name": "JavaScript",
@@ -421,7 +421,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 67,
+      "prs": 68,
       "projects": [
         {
           "name": "Chroma",
@@ -432,7 +432,7 @@
         {
           "name": "gomarkdown",
           "repo": "gomarkdown/markdown",
-          "prs": 6,
+          "prs": 7,
           "logo": "gomarkdown"
         },
         {
@@ -753,13 +753,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "217",
+    "Pull requests opened": "218",
     "Merged": "104",
-    "Under review": "102",
+    "Under review": "103",
     "Features built": "31",
     "Projects I contribute to": "70",
     "Issue investigations posted": "1",
-    "Issues filed": "124"
+    "Issues filed": "125"
   },
   "contributing_to": [
     {
@@ -813,7 +813,7 @@
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
-      "prs": 6,
+      "prs": 7,
       "merged": 6,
       "closed": 0,
       "features": 0,
@@ -1604,6 +1604,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "gomarkdown",
+      "what": "Inline code that contains a longer run of backticks, such as the start of a code block, is no longer cut or lost",
+      "url": "https://github.com/gomarkdown/markdown/pull/487",
+      "ref": "gomarkdown/markdown#487",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "OpenPDF",
@@ -4105,6 +4116,23 @@
       },
       "status": "OPEN",
       "logo": "grpc-ecosystem"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "Inline code with a longer run of backticks inside is cut or lost",
+      "url": "https://github.com/gomarkdown/markdown/issues/486",
+      "ref": "gomarkdown/markdown#486",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#487",
+        "url": "https://github.com/gomarkdown/markdown/pull/487",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gomarkdown"
     },
     {
       "date": "2026-12-25",
@@ -6694,7 +6722,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2304,
+    "total": 2309,
     "weeks": [
       [
         {
@@ -9023,7 +9051,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 82,
+          "count": 87,
           "level": 2,
           "weekday": 6
         }
