@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Rust",
@@ -621,12 +621,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 16,
+      "prs": 17,
       "projects": [
         {
           "name": "OpenPDF",
           "repo": "LibrePDF/OpenPDF",
-          "prs": 7,
+          "prs": 8,
           "logo": "LibrePDF"
         },
         {
@@ -753,13 +753,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "215",
+    "Pull requests opened": "216",
     "Merged": "103",
-    "Under review": "101",
+    "Under review": "102",
     "Features built": "31",
     "Projects I contribute to": "70",
     "Issue investigations posted": "1",
-    "Issues filed": "122"
+    "Issues filed": "123"
   },
   "contributing_to": [
     {
@@ -789,7 +789,7 @@
     {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
-      "prs": 7,
+      "prs": 8,
       "merged": 7,
       "closed": 0,
       "features": 1,
@@ -1604,6 +1604,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "OpenPDF",
+      "what": "Lines of HTML text with a relative line height no longer overlap, and the other styles next to it are kept",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1946",
+      "ref": "LibrePDF/OpenPDF#1946",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "OpenPDF",
@@ -4117,6 +4128,23 @@
       },
       "status": "RESOLVED",
       "logo": "chinabugotech"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "what": "Lines overlap in HTMLWorker with a line-height in percent, and other styles are ignored",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1945",
+      "ref": "LibrePDF/OpenPDF#1945",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1946",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1946",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
     },
     {
       "date": "2026-12-25",
@@ -6638,7 +6666,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2286,
+    "total": 2291,
     "weeks": [
       [
         {
@@ -8967,7 +8995,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 64,
+          "count": 69,
           "level": 2,
           "weekday": 6
         }
