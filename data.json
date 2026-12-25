@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Rust",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 66
+      "count": 67
     },
     {
       "name": "JavaScript",
@@ -421,7 +421,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 66,
+      "prs": 67,
       "projects": [
         {
           "name": "Chroma",
@@ -532,6 +532,12 @@
           "logo": "dunglas"
         },
         {
+          "name": "go-grpc-middleware",
+          "repo": "grpc-ecosystem/go-grpc-middleware",
+          "prs": 1,
+          "logo": "grpc-ecosystem"
+        },
+        {
           "name": "go-redis",
           "repo": "redis/go-redis",
           "prs": 1,
@@ -615,12 +621,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 14,
+      "prs": 15,
       "projects": [
         {
           "name": "OpenPDF",
           "repo": "LibrePDF/OpenPDF",
-          "prs": 5,
+          "prs": 6,
           "logo": "LibrePDF"
         },
         {
@@ -747,13 +753,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "212",
+    "Pull requests opened": "214",
     "Merged": "101",
-    "Under review": "100",
+    "Under review": "102",
     "Features built": "31",
-    "Projects I contribute to": "69",
+    "Projects I contribute to": "70",
     "Issue investigations posted": "1",
-    "Issues filed": "119"
+    "Issues filed": "121"
   },
   "contributing_to": [
     {
@@ -819,7 +825,7 @@
     {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
-      "prs": 5,
+      "prs": 6,
       "merged": 5,
       "closed": 0,
       "features": 1,
@@ -1357,6 +1363,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "go-grpc-middleware",
+      "repo": "grpc-ecosystem/go-grpc-middleware",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/grpc-ecosystem/go-grpc-middleware/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "grpc-ecosystem"
+    },
+    {
       "name": "Nuclei",
       "repo": "projectdiscovery/nuclei",
       "prs": 1,
@@ -1586,6 +1604,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "go-grpc-middleware",
+      "what": "The client's real address is found behind trusted proxies whatever the header's case and however the proxy's address is written",
+      "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/862",
+      "ref": "grpc-ecosystem/go-grpc-middleware#862",
+      "kind": "pr",
+      "feature": false,
+      "logo": "grpc-ecosystem",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "OpenPDF",
+      "what": "Justified lines end at the right margin when parts of them have their own character spacing or scaling",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1941",
+      "ref": "LibrePDF/OpenPDF#1941",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "Nuclei",
@@ -4018,6 +4058,23 @@
     },
     {
       "date": "2026-12-25",
+      "project": "go-grpc-middleware",
+      "repo": "grpc-ecosystem/go-grpc-middleware",
+      "what": "realip: trusted proxies are ignored for a lowercase header name and for IPv4-mapped IPv6 addresses",
+      "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/issues/861",
+      "ref": "grpc-ecosystem/go-grpc-middleware#861",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "grpc-ecosystem/go-grpc-middleware#862",
+        "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/862",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "grpc-ecosystem"
+    },
+    {
+      "date": "2026-12-25",
       "project": "Hutool",
       "repo": "chinabugotech/hutool",
       "what": "CronPatternUtil.nextDateAfter 对组合表达式返回错误时间，无下次匹配时抛异常",
@@ -4049,6 +4106,23 @@
       },
       "status": "RESOLVED",
       "logo": "chinabugotech"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "what": "Justified lines miss the right margin when a chunk has character spacing or horizontal scaling",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1940",
+      "ref": "LibrePDF/OpenPDF#1940",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1941",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1941",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
     },
     {
       "date": "2026-12-25",
@@ -5967,6 +6041,12 @@
       "area": "APIs & OpenAPI",
       "projects": [
         {
+          "name": "go-grpc-middleware",
+          "url": "https://github.com/grpc-ecosystem/go-grpc-middleware",
+          "logo": "grpc-ecosystem",
+          "monogram": "GG"
+        },
+        {
           "name": "kin-openapi",
           "url": "https://github.com/getkin/kin-openapi",
           "logo": "getkin",
@@ -6530,7 +6610,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2255,
+    "total": 2267,
     "weeks": [
       [
         {
@@ -8859,7 +8939,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 33,
+          "count": 45,
           "level": 1,
           "weekday": 6
         }
