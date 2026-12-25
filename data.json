@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 85,
+      "count": 101,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -80,6 +80,16 @@
     }
   ],
   "shipped_to": [
+    {
+      "name": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "logo": "storytold-cadcraft"
+    },
+    {
+      "name": "SoundCraft",
+      "repo": "storytold/soundcraft",
+      "logo": "storytold-soundcraft"
+    },
     {
       "name": "tablewriter",
       "repo": "olekukonko/tablewriter",
@@ -141,11 +151,6 @@
       "logo": "getkin"
     },
     {
-      "name": "CADCraft",
-      "repo": "storytold/cadcraft",
-      "logo": "storytold-cadcraft"
-    },
-    {
       "name": "WordCraft",
       "repo": "storytold/wordcraft",
       "logo": "storytold-wordcraft"
@@ -194,11 +199,6 @@
       "name": "FigCraft",
       "repo": "storytold/figcraft",
       "logo": "storytold-figcraft"
-    },
-    {
-      "name": "SoundCraft",
-      "repo": "storytold/soundcraft",
-      "logo": "storytold-soundcraft"
     },
     {
       "name": "VectorCraft",
@@ -721,8 +721,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "208",
-    "Merged": "85",
-    "Under review": "112",
+    "Merged": "87",
+    "Under review": "110",
     "Features built": "31",
     "Projects I contribute to": "67",
     "Issue investigations posted": "1",
@@ -745,7 +745,7 @@
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
       "prs": 11,
-      "merged": 7,
+      "merged": 8,
       "closed": 0,
       "features": 1,
       "comments": 0,
@@ -766,6 +766,18 @@
       "logo": "gomarkdown"
     },
     {
+      "name": "SoundCraft",
+      "repo": "storytold/soundcraft",
+      "prs": 6,
+      "merged": 4,
+      "closed": 1,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/storytold/soundcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-soundcraft"
+    },
+    {
       "name": "VectorCraft",
       "repo": "storytold/vectorcraft",
       "prs": 4,
@@ -776,18 +788,6 @@
       "link": "https://github.com/storytold/vectorcraft/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold-vectorcraft"
-    },
-    {
-      "name": "SoundCraft",
-      "repo": "storytold/soundcraft",
-      "prs": 6,
-      "merged": 3,
-      "closed": 1,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/soundcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-soundcraft"
     },
     {
       "name": "Plane",
@@ -1145,8 +1145,8 @@
       "closed": 0,
       "features": 5,
       "comments": 0,
-      "link": "https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "link": "https://github.com/storytold/anicraft/graphs/contributors",
+      "state": "listed",
       "logo": "storytold-anicraft"
     },
     {
@@ -1193,8 +1193,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/storytold/stencilcraft/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "link": "https://github.com/storytold/stencilcraft/graphs/contributors",
+      "state": "listed",
       "logo": "storytold-stencilcraft"
     },
     {
@@ -1599,7 +1599,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1610,7 +1610,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-soundcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -3867,7 +3867,7 @@
         "url": "https://github.com/chinabugotech/hutool/pull/4482",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "chinabugotech"
     },
     {
@@ -3884,7 +3884,7 @@
         "url": "https://github.com/chinabugotech/hutool/pull/4480",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "chinabugotech"
     },
     {
@@ -3901,7 +3901,7 @@
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1926",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "LibrePDF"
     },
     {
@@ -3918,7 +3918,7 @@
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1925",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "LibrePDF"
     },
     {
@@ -3969,7 +3969,7 @@
         "url": "https://github.com/storytold/stencilcraft/pull/378",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
     },
     {
@@ -3986,7 +3986,7 @@
         "url": "https://github.com/storytold/stencilcraft/pull/377",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
     },
     {
@@ -4003,7 +4003,7 @@
         "url": "https://github.com/storytold/stencilcraft/pull/374",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
     },
     {
@@ -4020,7 +4020,7 @@
         "url": "https://github.com/storytold/stencilcraft/pull/372",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
     },
     {
@@ -5093,7 +5093,7 @@
         "url": "https://github.com/storytold/anicraft/pull/929",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-anicraft"
     },
     {
@@ -6355,7 +6355,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2160,
+    "total": 2223,
     "weeks": [
       [
         {
@@ -8315,7 +8315,7 @@
         {
           "date": "2026-10-28",
           "count": 91,
-          "level": 3,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -8326,7 +8326,7 @@
         },
         {
           "date": "2026-10-30",
-          "count": 71,
+          "count": 74,
           "level": 2,
           "weekday": 5
         },
@@ -8346,7 +8346,7 @@
         },
         {
           "date": "2026-11-02",
-          "count": 36,
+          "count": 37,
           "level": 1,
           "weekday": 1
         },
@@ -8384,13 +8384,13 @@
       [
         {
           "date": "2026-11-08",
-          "count": 9,
+          "count": 13,
           "level": 1,
           "weekday": 0
         },
         {
           "date": "2026-11-09",
-          "count": 6,
+          "count": 7,
           "level": 1,
           "weekday": 1
         },
@@ -8414,7 +8414,7 @@
         },
         {
           "date": "2026-11-13",
-          "count": 48,
+          "count": 51,
           "level": 2,
           "weekday": 5
         },
@@ -8440,14 +8440,14 @@
         },
         {
           "date": "2026-11-17",
-          "count": 40,
+          "count": 41,
           "level": 1,
           "weekday": 2
         },
         {
           "date": "2026-11-18",
-          "count": 42,
-          "level": 2,
+          "count": 43,
+          "level": 1,
           "weekday": 3
         },
         {
@@ -8458,7 +8458,7 @@
         },
         {
           "date": "2026-11-20",
-          "count": 68,
+          "count": 75,
           "level": 2,
           "weekday": 5
         },
@@ -8540,7 +8540,7 @@
         },
         {
           "date": "2026-12-03",
-          "count": 15,
+          "count": 17,
           "level": 1,
           "weekday": 4
         },
@@ -8560,7 +8560,7 @@
       [
         {
           "date": "2026-12-06",
-          "count": 9,
+          "count": 10,
           "level": 1,
           "weekday": 0
         },
@@ -8590,7 +8590,7 @@
         },
         {
           "date": "2026-12-11",
-          "count": 15,
+          "count": 17,
           "level": 1,
           "weekday": 5
         },
@@ -8610,7 +8610,7 @@
         },
         {
           "date": "2026-12-14",
-          "count": 7,
+          "count": 9,
           "level": 1,
           "weekday": 1
         },
@@ -8660,27 +8660,33 @@
         },
         {
           "date": "2026-12-22",
-          "count": 145,
+          "count": 150,
           "level": 4,
           "weekday": 2
         },
         {
           "date": "2026-12-23",
-          "count": 293,
+          "count": 295,
           "level": 4,
           "weekday": 3
         },
         {
           "date": "2026-12-24",
-          "count": 32,
+          "count": 36,
           "level": 1,
           "weekday": 4
         },
         {
           "date": "2026-12-25",
-          "count": 165,
+          "count": 188,
           "level": 4,
           "weekday": 5
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1,
+          "level": 1,
+          "weekday": 6
         }
       ]
     ]
