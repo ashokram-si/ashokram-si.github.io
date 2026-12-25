@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Rust",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 103,
+      "count": 104,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -621,12 +621,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 17,
+      "prs": 18,
       "projects": [
         {
           "name": "OpenPDF",
           "repo": "LibrePDF/OpenPDF",
-          "prs": 8,
+          "prs": 9,
           "logo": "LibrePDF"
         },
         {
@@ -753,13 +753,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "216",
-    "Merged": "103",
+    "Pull requests opened": "217",
+    "Merged": "104",
     "Under review": "102",
     "Features built": "31",
     "Projects I contribute to": "70",
     "Issue investigations posted": "1",
-    "Issues filed": "123"
+    "Issues filed": "124"
   },
   "contributing_to": [
     {
@@ -789,8 +789,8 @@
     {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
-      "prs": 8,
-      "merged": 7,
+      "prs": 9,
+      "merged": 8,
       "closed": 0,
       "features": 1,
       "comments": 0,
@@ -1607,13 +1607,24 @@
     {
       "date": "2026-12-26",
       "project": "OpenPDF",
+      "what": "Text on small pages such as labels is no longer lost when only one line fits on a page",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1948",
+      "ref": "LibrePDF/OpenPDF#1948",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "OpenPDF",
       "what": "Lines of HTML text with a relative line height no longer overlap, and the other styles next to it are kept",
       "url": "https://github.com/LibrePDF/OpenPDF/pull/1946",
       "ref": "LibrePDF/OpenPDF#1946",
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -4133,6 +4144,23 @@
       "date": "2026-12-25",
       "project": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
+      "what": "Text is lost when a page has room for only one line",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1947",
+      "ref": "LibrePDF/OpenPDF#1947",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1948",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1948",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
       "what": "Lines overlap in HTMLWorker with a line-height in percent, and other styles are ignored",
       "url": "https://github.com/LibrePDF/OpenPDF/issues/1945",
       "ref": "LibrePDF/OpenPDF#1945",
@@ -4141,9 +4169,9 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1946",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1946",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "LibrePDF"
     },
     {
@@ -6666,7 +6694,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2294,
+    "total": 2301,
     "weeks": [
       [
         {
@@ -8995,7 +9023,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 72,
+          "count": 79,
           "level": 2,
           "weekday": 6
         }
