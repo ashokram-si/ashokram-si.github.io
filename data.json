@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 96
+      "count": 97
     },
     {
       "name": "C++",
@@ -255,7 +255,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 96,
+      "prs": 97,
       "projects": [
         {
           "name": "CADCraft",
@@ -282,6 +282,12 @@
           "logo": "storytold-anicraft"
         },
         {
+          "name": "LightCraft",
+          "repo": "storytold/lightcraft",
+          "prs": 7,
+          "logo": "storytold-lightcraft"
+        },
+        {
           "name": "StencilCraft",
           "repo": "storytold/stencilcraft",
           "prs": 7,
@@ -292,12 +298,6 @@
           "repo": "oxc-project/oxc",
           "prs": 7,
           "logo": "oxc-project"
-        },
-        {
-          "name": "LightCraft",
-          "repo": "storytold/lightcraft",
-          "prs": 6,
-          "logo": "storytold-lightcraft"
         },
         {
           "name": "PhotoCraft",
@@ -714,9 +714,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "200",
+    "Pull requests opened": "201",
     "Merged": "85",
-    "Under review": "104",
+    "Under review": "105",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
@@ -858,7 +858,7 @@
     {
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
-      "prs": 6,
+      "prs": 7,
       "merged": 2,
       "closed": 0,
       "features": 2,
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "LightCraft",
+      "what": "A script whose export takes longer than a request waits can look up which files were written, or the error, instead of exporting again",
+      "url": "https://github.com/storytold/lightcraft/pull/6829",
+      "ref": "storytold/lightcraft#6829",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-lightcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "PhotoCraft",
@@ -6175,7 +6186,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2114,
+    "total": 2119,
     "weeks": [
       [
         {
@@ -8135,7 +8146,7 @@
         {
           "date": "2026-10-28",
           "count": 91,
-          "level": 4,
+          "level": 3,
           "weekday": 3
         },
         {
@@ -8329,7 +8340,7 @@
         {
           "date": "2026-11-28",
           "count": 30,
-          "level": 2,
+          "level": 1,
           "weekday": 6
         }
       ],
@@ -8498,7 +8509,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 119,
+          "count": 124,
           "level": 4,
           "weekday": 5
         }
