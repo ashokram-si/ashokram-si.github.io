@@ -6,12 +6,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 99
+      "count": 100
     },
     {
       "name": "C++",
@@ -255,12 +255,12 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 99,
+      "prs": 100,
       "projects": [
         {
           "name": "CADCraft",
           "repo": "storytold/cadcraft",
-          "prs": 10,
+          "prs": 11,
           "logo": "storytold-cadcraft"
         },
         {
@@ -594,12 +594,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 10,
+      "prs": 12,
       "projects": [
         {
           "name": "OpenPDF",
           "repo": "LibrePDF/OpenPDF",
-          "prs": 3,
+          "prs": 5,
           "logo": "LibrePDF"
         },
         {
@@ -714,13 +714,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "203",
+    "Pull requests opened": "206",
     "Merged": "85",
-    "Under review": "107",
+    "Under review": "110",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
-    "Issues filed": "111"
+    "Issues filed": "113"
   },
   "contributing_to": [
     {
@@ -738,7 +738,7 @@
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
-      "prs": 10,
+      "prs": 11,
       "merged": 7,
       "closed": 0,
       "features": 1,
@@ -798,7 +798,7 @@
     {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
-      "prs": 3,
+      "prs": 5,
       "merged": 3,
       "closed": 0,
       "features": 1,
@@ -1517,6 +1517,39 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "CADCraft",
+      "what": "A LISP routine's pause ends once the point it waits for is made, also with FROM, M2P or an angle override",
+      "url": "https://github.com/storytold/cadcraft/pull/4941",
+      "ref": "storytold/cadcraft#4941",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "what": "Text colored grey or darkgrey keeps its color, both names were missing",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1926",
+      "ref": "LibrePDF/OpenPDF#1926",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "what": "The sign date of a PDF signature is no longer half an hour off when its time zone has no apostrophe",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1925",
+      "ref": "LibrePDF/OpenPDF#1925",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "CADCraft",
@@ -3779,6 +3812,40 @@
       },
       "status": "OPEN",
       "logo": "storytold-photocraft"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "what": "WebColors does not know the color names grey and darkgrey",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1924",
+      "ref": "LibrePDF/OpenPDF#1924",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1926",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1926",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "what": "PdfDate.decode loses the minutes of a time zone without an apostrophe",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1923",
+      "ref": "LibrePDF/OpenPDF#1923",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1925",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1925",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
     },
     {
       "date": "2026-12-24",
@@ -6208,7 +6275,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2131,
+    "total": 2141,
     "weeks": [
       [
         {
@@ -8156,7 +8223,7 @@
         {
           "date": "2026-10-26",
           "count": 105,
-          "level": 4,
+          "level": 3,
           "weekday": 1
         },
         {
@@ -8174,13 +8241,13 @@
         {
           "date": "2026-10-29",
           "count": 35,
-          "level": 2,
+          "level": 1,
           "weekday": 4
         },
         {
           "date": "2026-10-30",
           "count": 71,
-          "level": 3,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -8200,7 +8267,7 @@
         {
           "date": "2026-11-02",
           "count": 36,
-          "level": 2,
+          "level": 1,
           "weekday": 1
         },
         {
@@ -8344,7 +8411,7 @@
         {
           "date": "2026-11-25",
           "count": 69,
-          "level": 3,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -8370,7 +8437,7 @@
         {
           "date": "2026-11-29",
           "count": 35,
-          "level": 2,
+          "level": 1,
           "weekday": 0
         },
         {
@@ -8531,7 +8598,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 136,
+          "count": 146,
           "level": 4,
           "weekday": 5
         }
