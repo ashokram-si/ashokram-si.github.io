@@ -81,6 +81,16 @@
   ],
   "shipped_to": [
     {
+      "name": "Hutool",
+      "repo": "chinabugotech/hutool",
+      "logo": "chinabugotech"
+    },
+    {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "logo": "LibrePDF"
+    },
+    {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
       "logo": "storytold-cadcraft"
@@ -89,6 +99,11 @@
       "name": "SoundCraft",
       "repo": "storytold/soundcraft",
       "logo": "storytold-soundcraft"
+    },
+    {
+      "name": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "logo": "storytold-stencilcraft"
     },
     {
       "name": "tablewriter",
@@ -106,9 +121,9 @@
       "logo": "gomarkdown"
     },
     {
-      "name": "OpenPDF",
-      "repo": "LibrePDF/OpenPDF",
-      "logo": "LibrePDF"
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "logo": "storytold-lightcraft"
     },
     {
       "name": "Pebble",
@@ -136,11 +151,6 @@
       "logo": "rest-sh"
     },
     {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "logo": "storytold-lightcraft"
-    },
-    {
       "name": "node-html-parser",
       "repo": "taoqf/node-html-parser",
       "logo": "taoqf"
@@ -149,6 +159,11 @@
       "name": "kin-openapi",
       "repo": "getkin/kin-openapi",
       "logo": "getkin"
+    },
+    {
+      "name": "AniCraft",
+      "repo": "storytold/anicraft",
+      "logo": "storytold-anicraft"
     },
     {
       "name": "WordCraft",
@@ -721,8 +736,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "208",
-    "Merged": "87",
-    "Under review": "110",
+    "Merged": "101",
+    "Under review": "96",
     "Features built": "31",
     "Projects I contribute to": "67",
     "Issue investigations posted": "1",
@@ -754,6 +769,18 @@
       "logo": "storytold-cadcraft"
     },
     {
+      "name": "StencilCraft",
+      "repo": "storytold/stencilcraft",
+      "prs": 7,
+      "merged": 7,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/storytold/stencilcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-stencilcraft"
+    },
+    {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "prs": 6,
@@ -769,13 +796,25 @@
       "name": "SoundCraft",
       "repo": "storytold/soundcraft",
       "prs": 6,
-      "merged": 4,
+      "merged": 5,
       "closed": 1,
       "features": 2,
       "comments": 0,
       "link": "https://github.com/storytold/soundcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-soundcraft"
+    },
+    {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "prs": 5,
+      "merged": 5,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/LibrePDF/OpenPDF/graphs/contributors",
+      "state": "listed",
+      "logo": "LibrePDF"
     },
     {
       "name": "VectorCraft",
@@ -790,6 +829,18 @@
       "logo": "storytold-vectorcraft"
     },
     {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "prs": 7,
+      "merged": 3,
+      "closed": 0,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/storytold/lightcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-lightcraft"
+    },
+    {
       "name": "Plane",
       "repo": "makeplane/plane",
       "prs": 11,
@@ -800,18 +851,6 @@
       "link": "https://github.com/makeplane/plane/graphs/contributors",
       "state": "listed",
       "logo": "makeplane"
-    },
-    {
-      "name": "OpenPDF",
-      "repo": "LibrePDF/OpenPDF",
-      "prs": 5,
-      "merged": 3,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/LibrePDF/OpenPDF/graphs/contributors",
-      "state": "listed",
-      "logo": "LibrePDF"
     },
     {
       "name": "kin-openapi",
@@ -860,18 +899,6 @@
       "link": "https://github.com/storytold/designcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-designcraft"
-    },
-    {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "prs": 7,
-      "merged": 2,
-      "closed": 0,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/lightcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-lightcraft"
     },
     {
       "name": "EffectCraft",
@@ -934,6 +961,18 @@
       "logo": "olekukonko"
     },
     {
+      "name": "Hutool",
+      "repo": "chinabugotech/hutool",
+      "prs": 2,
+      "merged": 2,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/chinabugotech/hutool/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "chinabugotech"
+    },
+    {
       "name": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
       "prs": 2,
@@ -968,6 +1007,18 @@
       "link": "https://github.com/taoqf/node-html-parser/graphs/contributors",
       "state": "listed",
       "logo": "taoqf"
+    },
+    {
+      "name": "AniCraft",
+      "repo": "storytold/anicraft",
+      "prs": 8,
+      "merged": 1,
+      "closed": 0,
+      "features": 5,
+      "comments": 0,
+      "link": "https://github.com/storytold/anicraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-anicraft"
     },
     {
       "name": "Knip",
@@ -1138,18 +1189,6 @@
       "logo": "quarkusio"
     },
     {
-      "name": "AniCraft",
-      "repo": "storytold/anicraft",
-      "prs": 8,
-      "merged": 0,
-      "closed": 0,
-      "features": 5,
-      "comments": 0,
-      "link": "https://github.com/storytold/anicraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-anicraft"
-    },
-    {
       "name": "DeckCraft",
       "repo": "storytold/deckcraft",
       "prs": 3,
@@ -1186,18 +1225,6 @@
       "logo": "JSQLParser"
     },
     {
-      "name": "StencilCraft",
-      "repo": "storytold/stencilcraft",
-      "prs": 7,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/storytold/stencilcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-stencilcraft"
-    },
-    {
       "name": "jte",
       "repo": "casid/jte",
       "prs": 3,
@@ -1232,18 +1259,6 @@
       "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "goadesign"
-    },
-    {
-      "name": "Hutool",
-      "repo": "chinabugotech/hutool",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/chinabugotech/hutool/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "chinabugotech"
     },
     {
       "name": "oasdiff",
@@ -1544,7 +1559,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "chinabugotech",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1555,7 +1570,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "chinabugotech",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1577,7 +1592,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1588,7 +1603,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1753,7 +1768,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-stencilcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1764,7 +1779,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-stencilcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1775,7 +1790,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-stencilcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1786,7 +1801,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-stencilcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1797,7 +1812,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-stencilcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1808,7 +1823,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-stencilcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1819,7 +1834,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-stencilcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -1962,7 +1977,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-lightcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -2732,7 +2747,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-anicraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-17",
@@ -3458,7 +3473,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "storytold-soundcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-10-30",
@@ -3865,7 +3880,7 @@
       "fix": {
         "ref": "chinabugotech/hutool#4482",
         "url": "https://github.com/chinabugotech/hutool/pull/4482",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "chinabugotech"
@@ -3882,7 +3897,7 @@
       "fix": {
         "ref": "chinabugotech/hutool#4480",
         "url": "https://github.com/chinabugotech/hutool/pull/4480",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "chinabugotech"
@@ -3899,7 +3914,7 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1926",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1926",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "LibrePDF"
@@ -3916,7 +3931,7 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1925",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1925",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "LibrePDF"
@@ -3967,7 +3982,7 @@
       "fix": {
         "ref": "storytold/stencilcraft#378",
         "url": "https://github.com/storytold/stencilcraft/pull/378",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
@@ -3984,7 +3999,7 @@
       "fix": {
         "ref": "storytold/stencilcraft#377",
         "url": "https://github.com/storytold/stencilcraft/pull/377",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
@@ -4001,7 +4016,7 @@
       "fix": {
         "ref": "storytold/stencilcraft#374",
         "url": "https://github.com/storytold/stencilcraft/pull/374",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
@@ -4018,7 +4033,7 @@
       "fix": {
         "ref": "storytold/stencilcraft#372",
         "url": "https://github.com/storytold/stencilcraft/pull/372",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-stencilcraft"
@@ -5091,7 +5106,7 @@
       "fix": {
         "ref": "storytold/anicraft#929",
         "url": "https://github.com/storytold/anicraft/pull/929",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-anicraft"
@@ -6355,7 +6370,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2227,
+    "total": 2229,
     "weeks": [
       [
         {
@@ -8684,7 +8699,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 5,
+          "count": 7,
           "level": 1,
           "weekday": 6
         }
