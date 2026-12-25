@@ -21,7 +21,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "count": 5
+      "count": 8
     },
     {
       "name": "TypeScript",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 65
+      "count": 66
     },
     {
       "name": "JavaScript",
@@ -421,7 +421,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 65,
+      "prs": 66,
       "projects": [
         {
           "name": "Chroma",
@@ -518,6 +518,12 @@
           "repo": "gohugoio/hugo",
           "prs": 1,
           "logo": "gohugoio"
+        },
+        {
+          "name": "Nuclei",
+          "repo": "projectdiscovery/nuclei",
+          "prs": 1,
+          "logo": "projectdiscovery"
         },
         {
           "name": "Vulcain",
@@ -658,13 +664,19 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "prs": 5,
+      "prs": 8,
       "projects": [
         {
           "name": "Meltano",
           "repo": "meltano/meltano",
           "prs": 3,
           "logo": "meltano"
+        },
+        {
+          "name": "Pillow",
+          "repo": "python-pillow/Pillow",
+          "prs": 3,
+          "logo": "python-pillow"
         },
         {
           "name": "Awesome LLM Apps",
@@ -735,13 +747,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "208",
+    "Pull requests opened": "212",
     "Merged": "101",
-    "Under review": "96",
+    "Under review": "100",
     "Features built": "31",
-    "Projects I contribute to": "67",
+    "Projects I contribute to": "69",
     "Issue investigations posted": "1",
-    "Issues filed": "115"
+    "Issues filed": "119"
   },
   "contributing_to": [
     {
@@ -1225,6 +1237,18 @@
       "logo": "JSQLParser"
     },
     {
+      "name": "Pillow",
+      "repo": "python-pillow/Pillow",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/python-pillow/Pillow/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "python-pillow"
+    },
+    {
       "name": "jte",
       "repo": "casid/jte",
       "prs": 3,
@@ -1331,6 +1355,18 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
+    },
+    {
+      "name": "Nuclei",
+      "repo": "projectdiscovery/nuclei",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "projectdiscovery"
     },
     {
       "name": "go-redis",
@@ -1550,6 +1586,50 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "Nuclei",
+      "what": "Markdown reports and tracker issues show the request, response and curl command without added backslashes",
+      "url": "https://github.com/projectdiscovery/nuclei/pull/9135",
+      "ref": "projectdiscovery/nuclei#9135",
+      "kind": "pr",
+      "feature": false,
+      "logo": "projectdiscovery",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "Pillow",
+      "what": "A multi-page TIFF keeps the Exif and GPS data of its later pages when saved",
+      "url": "https://github.com/python-pillow/Pillow/pull/11060",
+      "ref": "python-pillow/Pillow#11060",
+      "kind": "pr",
+      "feature": false,
+      "logo": "python-pillow",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "Pillow",
+      "what": "Compressed TIFF images can be saved as BigTIFF, where the option was ignored before",
+      "url": "https://github.com/python-pillow/Pillow/pull/11059",
+      "ref": "python-pillow/Pillow#11059",
+      "kind": "pr",
+      "feature": false,
+      "logo": "python-pillow",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "Pillow",
+      "what": "PNG and AVIF images keep Exif data that is only in the Exif or GPS part",
+      "url": "https://github.com/python-pillow/Pillow/pull/11058",
+      "ref": "python-pillow/Pillow#11058",
+      "kind": "pr",
+      "feature": false,
+      "logo": "python-pillow",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "Hutool",
@@ -3870,6 +3950,74 @@
     },
     {
       "date": "2026-12-25",
+      "project": "Pillow",
+      "repo": "python-pillow/Pillow",
+      "what": "Exif and GPS data of later pages is lost when saving a multi-page TIFF",
+      "url": "https://github.com/python-pillow/Pillow/issues/11057",
+      "ref": "python-pillow/Pillow#11057",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "python-pillow/Pillow#11060",
+        "url": "https://github.com/python-pillow/Pillow/pull/11060",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "python-pillow"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "Pillow",
+      "repo": "python-pillow/Pillow",
+      "what": "big_tiff is ignored when saving a compressed TIFF",
+      "url": "https://github.com/python-pillow/Pillow/issues/11056",
+      "ref": "python-pillow/Pillow#11056",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "python-pillow/Pillow#11059",
+        "url": "https://github.com/python-pillow/Pillow/pull/11059",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "python-pillow"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "Pillow",
+      "repo": "python-pillow/Pillow",
+      "what": "Exif data that is only in the GPS or Exif IFD is not saved in PNG and AVIF images",
+      "url": "https://github.com/python-pillow/Pillow/issues/11055",
+      "ref": "python-pillow/Pillow#11055",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "python-pillow/Pillow#11058",
+        "url": "https://github.com/python-pillow/Pillow/pull/11058",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "python-pillow"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "Nuclei",
+      "repo": "projectdiscovery/nuclei",
+      "what": "Markdown reports add backslashes to the request, response and curl command",
+      "url": "https://github.com/projectdiscovery/nuclei/issues/9134",
+      "ref": "projectdiscovery/nuclei#9134",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "projectdiscovery/nuclei#9135",
+        "url": "https://github.com/projectdiscovery/nuclei/pull/9135",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "projectdiscovery"
+    },
+    {
+      "date": "2026-12-25",
       "project": "Hutool",
       "repo": "chinabugotech/hutool",
       "what": "CronPatternUtil.nextDateAfter 对组合表达式返回错误时间，无下次匹配时抛异常",
@@ -5908,6 +6056,18 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "Nuclei",
+          "url": "https://github.com/projectdiscovery/nuclei",
+          "logo": "projectdiscovery",
+          "monogram": "Nu"
+        },
+        {
+          "name": "Pillow",
+          "url": "https://github.com/python-pillow/Pillow",
+          "logo": "python-pillow",
+          "monogram": "Pi"
+        },
+        {
           "name": "Tauri",
           "url": "https://github.com/tauri-apps/tauri",
           "logo": "tauri-apps",
@@ -6370,7 +6530,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2238,
+    "total": 2252,
     "weeks": [
       [
         {
@@ -8699,7 +8859,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 16,
+          "count": 30,
           "level": 1,
           "weekday": 6
         }
