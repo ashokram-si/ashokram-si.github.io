@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Rust",
@@ -594,7 +594,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 13,
+      "prs": 14,
       "projects": [
         {
           "name": "OpenPDF",
@@ -611,7 +611,7 @@
         {
           "name": "Hutool",
           "repo": "chinabugotech/hutool",
-          "prs": 1,
+          "prs": 2,
           "logo": "chinabugotech"
         },
         {
@@ -720,13 +720,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "207",
+    "Pull requests opened": "208",
     "Merged": "85",
-    "Under review": "111",
+    "Under review": "112",
     "Features built": "31",
     "Projects I contribute to": "67",
     "Issue investigations posted": "1",
-    "Issues filed": "114"
+    "Issues filed": "115"
   },
   "contributing_to": [
     {
@@ -1234,6 +1234,18 @@
       "logo": "goadesign"
     },
     {
+      "name": "Hutool",
+      "repo": "chinabugotech/hutool",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/chinabugotech/hutool/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "chinabugotech"
+    },
+    {
       "name": "oasdiff",
       "repo": "oasdiff/oasdiff",
       "prs": 2,
@@ -1304,18 +1316,6 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
-    },
-    {
-      "name": "Hutool",
-      "repo": "chinabugotech/hutool",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/chinabugotech/hutool/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "chinabugotech"
     },
     {
       "name": "go-redis",
@@ -1535,6 +1535,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "Hutool",
+      "what": "The next run time of combined cron patterns is right, and a pattern that never runs again no longer crashes",
+      "url": "https://github.com/chinabugotech/hutool/pull/4482",
+      "ref": "chinabugotech/hutool#4482",
+      "kind": "pr",
+      "feature": false,
+      "logo": "chinabugotech",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "Hutool",
@@ -3841,6 +3852,23 @@
       },
       "status": "OPEN",
       "logo": "storytold-photocraft"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "Hutool",
+      "repo": "chinabugotech/hutool",
+      "what": "CronPatternUtil.nextDateAfter 对组合表达式返回错误时间，无下次匹配时抛异常",
+      "url": "https://github.com/chinabugotech/hutool/issues/4481",
+      "ref": "chinabugotech/hutool#4481",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "chinabugotech/hutool#4482",
+        "url": "https://github.com/chinabugotech/hutool/pull/4482",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "chinabugotech"
     },
     {
       "date": "2026-12-25",
@@ -6327,7 +6355,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2153,
+    "total": 2157,
     "weeks": [
       [
         {
@@ -8375,7 +8403,7 @@
         {
           "date": "2026-11-11",
           "count": 81,
-          "level": 3,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -8413,7 +8441,7 @@
         {
           "date": "2026-11-17",
           "count": 40,
-          "level": 2,
+          "level": 1,
           "weekday": 2
         },
         {
@@ -8457,7 +8485,7 @@
         {
           "date": "2026-11-24",
           "count": 80,
-          "level": 3,
+          "level": 2,
           "weekday": 2
         },
         {
@@ -8650,7 +8678,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 158,
+          "count": 162,
           "level": 4,
           "weekday": 5
         }
