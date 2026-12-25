@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 91
+      "count": 93
     },
     {
       "name": "C++",
@@ -255,13 +255,19 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 91,
+      "prs": 93,
       "projects": [
         {
           "name": "CADCraft",
           "repo": "storytold/cadcraft",
           "prs": 9,
           "logo": "storytold-cadcraft"
+        },
+        {
+          "name": "DesignCraft",
+          "repo": "storytold/designcraft",
+          "prs": 9,
+          "logo": "storytold-designcraft"
         },
         {
           "name": "Turso",
@@ -274,12 +280,6 @@
           "repo": "storytold/anicraft",
           "prs": 8,
           "logo": "storytold-anicraft"
-        },
-        {
-          "name": "DesignCraft",
-          "repo": "storytold/designcraft",
-          "prs": 7,
-          "logo": "storytold-designcraft"
         },
         {
           "name": "StencilCraft",
@@ -714,13 +714,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "195",
+    "Pull requests opened": "197",
     "Merged": "85",
-    "Under review": "99",
+    "Under review": "101",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
-    "Issues filed": "109"
+    "Issues filed": "110"
   },
   "contributing_to": [
     {
@@ -846,7 +846,7 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 7,
+      "prs": 9,
       "merged": 2,
       "closed": 0,
       "features": 4,
@@ -1517,6 +1517,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "DesignCraft",
+      "what": "With Smart Text Reflow on, a command that changes nothing no longer adds an empty undo step or clears Redo",
+      "url": "https://github.com/storytold/designcraft/pull/5032",
+      "ref": "storytold/designcraft#5032",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "DesignCraft",
+      "what": "Return and doubled letters in the Story Editor keep the style of the text they are typed after, also after undo",
+      "url": "https://github.com/storytold/designcraft/pull/5031",
+      "ref": "storytold/designcraft#5031",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "DesignCraft",
@@ -3776,6 +3798,23 @@
       },
       "status": "OPEN",
       "logo": "storytold-stencilcraft"
+    },
+    {
+      "date": "2026-12-24",
+      "project": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "what": "Story Editor: Return at the end of a paragraph takes the style of the paragraph below",
+      "url": "https://github.com/storytold/designcraft/issues/5030",
+      "ref": "storytold/designcraft#5030",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/designcraft#5031",
+        "url": "https://github.com/storytold/designcraft/pull/5031",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-designcraft"
     },
     {
       "date": "2026-12-24",
@@ -6086,7 +6125,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2089,
+    "total": 2095,
     "weeks": [
       [
         {
@@ -8409,7 +8448,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 94,
+          "count": 100,
           "level": 2,
           "weekday": 5
         }
