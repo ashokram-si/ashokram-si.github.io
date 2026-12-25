@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 95
+      "count": 96
     },
     {
       "name": "C++",
@@ -255,7 +255,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 95,
+      "prs": 96,
       "projects": [
         {
           "name": "CADCraft",
@@ -300,6 +300,12 @@
           "logo": "storytold-lightcraft"
         },
         {
+          "name": "PhotoCraft",
+          "repo": "storytold/photocraft",
+          "prs": 5,
+          "logo": "storytold-photocraft"
+        },
+        {
           "name": "SoundCraft",
           "repo": "storytold/soundcraft",
           "prs": 5,
@@ -310,12 +316,6 @@
           "repo": "biomejs/biome",
           "prs": 4,
           "logo": "biomejs"
-        },
-        {
-          "name": "PhotoCraft",
-          "repo": "storytold/photocraft",
-          "prs": 4,
-          "logo": "storytold-photocraft"
         },
         {
           "name": "VectorCraft",
@@ -714,9 +714,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "199",
+    "Pull requests opened": "200",
     "Merged": "85",
-    "Under review": "103",
+    "Under review": "104",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
@@ -894,7 +894,7 @@
     {
       "name": "PhotoCraft",
       "repo": "storytold/photocraft",
-      "prs": 4,
+      "prs": 5,
       "merged": 2,
       "closed": 0,
       "features": 1,
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "PhotoCraft",
+      "what": "A Layers filter test that failed in many runs passes every time: each thread keeps its own list of the empty layers it found",
+      "url": "https://github.com/storytold/photocraft/pull/32536",
+      "ref": "storytold/photocraft#32536",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-photocraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "LightCraft",
@@ -3728,7 +3739,11 @@
       "ref": "storytold/photocraft#32529",
       "kind": "issue",
       "feature": false,
-      "fix": null,
+      "fix": {
+        "ref": "storytold/photocraft#32536",
+        "url": "https://github.com/storytold/photocraft/pull/32536",
+        "merged": false
+      },
       "status": "OPEN",
       "logo": "storytold-photocraft"
     },
@@ -6160,7 +6175,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2109,
+    "total": 2114,
     "weeks": [
       [
         {
@@ -8284,7 +8299,7 @@
         {
           "date": "2026-11-23",
           "count": 59,
-          "level": 3,
+          "level": 2,
           "weekday": 1
         },
         {
@@ -8483,7 +8498,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 114,
+          "count": 119,
           "level": 4,
           "weekday": 5
         }
