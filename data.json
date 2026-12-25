@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 97
+      "count": 98
     },
     {
       "name": "C++",
@@ -255,7 +255,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 97,
+      "prs": 98,
       "projects": [
         {
           "name": "CADCraft",
@@ -300,16 +300,16 @@
           "logo": "oxc-project"
         },
         {
+          "name": "SoundCraft",
+          "repo": "storytold/soundcraft",
+          "prs": 6,
+          "logo": "storytold-soundcraft"
+        },
+        {
           "name": "PhotoCraft",
           "repo": "storytold/photocraft",
           "prs": 5,
           "logo": "storytold-photocraft"
-        },
-        {
-          "name": "SoundCraft",
-          "repo": "storytold/soundcraft",
-          "prs": 5,
-          "logo": "storytold-soundcraft"
         },
         {
           "name": "Biome",
@@ -714,9 +714,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "201",
+    "Pull requests opened": "202",
     "Merged": "85",
-    "Under review": "105",
+    "Under review": "106",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
@@ -774,7 +774,7 @@
     {
       "name": "SoundCraft",
       "repo": "storytold/soundcraft",
-      "prs": 5,
+      "prs": 6,
       "merged": 3,
       "closed": 1,
       "features": 2,
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "SoundCraft",
+      "what": "Open Recent waits for the take being recorded instead of ending it",
+      "url": "https://github.com/storytold/soundcraft/pull/3799",
+      "ref": "storytold/soundcraft#3799",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-soundcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "LightCraft",
@@ -6186,7 +6197,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2123,
+    "total": 2127,
     "weeks": [
       [
         {
@@ -8240,7 +8251,7 @@
         {
           "date": "2026-11-12",
           "count": 33,
-          "level": 2,
+          "level": 1,
           "weekday": 4
         },
         {
@@ -8509,7 +8520,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 128,
+          "count": 132,
           "level": 4,
           "weekday": 5
         }
