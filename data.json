@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Rust",
@@ -81,14 +81,14 @@
   ],
   "shipped_to": [
     {
-      "name": "Hutool",
-      "repo": "chinabugotech/hutool",
-      "logo": "chinabugotech"
-    },
-    {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
       "logo": "LibrePDF"
+    },
+    {
+      "name": "Hutool",
+      "repo": "chinabugotech/hutool",
+      "logo": "chinabugotech"
     },
     {
       "name": "CADCraft",
@@ -621,12 +621,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 15,
+      "prs": 16,
       "projects": [
         {
           "name": "OpenPDF",
           "repo": "LibrePDF/OpenPDF",
-          "prs": 6,
+          "prs": 7,
           "logo": "LibrePDF"
         },
         {
@@ -753,13 +753,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "214",
-    "Merged": "101",
+    "Pull requests opened": "215",
+    "Merged": "102",
     "Under review": "102",
     "Features built": "31",
     "Projects I contribute to": "70",
     "Issue investigations posted": "1",
-    "Issues filed": "121"
+    "Issues filed": "122"
   },
   "contributing_to": [
     {
@@ -799,6 +799,18 @@
       "logo": "storytold-stencilcraft"
     },
     {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "prs": 7,
+      "merged": 6,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/LibrePDF/OpenPDF/graphs/contributors",
+      "state": "listed",
+      "logo": "LibrePDF"
+    },
+    {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "prs": 6,
@@ -821,18 +833,6 @@
       "link": "https://github.com/storytold/soundcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-soundcraft"
-    },
-    {
-      "name": "OpenPDF",
-      "repo": "LibrePDF/OpenPDF",
-      "prs": 6,
-      "merged": 5,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/LibrePDF/OpenPDF/graphs/contributors",
-      "state": "listed",
-      "logo": "LibrePDF"
     },
     {
       "name": "VectorCraft",
@@ -1606,6 +1606,17 @@
   "contributions": [
     {
       "date": "2026-12-26",
+      "project": "OpenPDF",
+      "what": "Bold and italic text stays in its own font family when the family has no font in that style, so text in other scripts is no longer lost",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1943",
+      "ref": "LibrePDF/OpenPDF#1943",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-26",
       "project": "go-grpc-middleware",
       "what": "The client's real address is found behind trusted proxies whatever the header's case and however the proxy's address is written",
       "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/862",
@@ -1624,7 +1635,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -4111,6 +4122,23 @@
       "date": "2026-12-25",
       "project": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
+      "what": "FontFactory.getFont falls back to Helvetica for a registered font family without the requested style",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1942",
+      "ref": "LibrePDF/OpenPDF#1942",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1943",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1943",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
       "what": "Justified lines miss the right margin when a chunk has character spacing or horizontal scaling",
       "url": "https://github.com/LibrePDF/OpenPDF/issues/1940",
       "ref": "LibrePDF/OpenPDF#1940",
@@ -4119,7 +4147,7 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1941",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1941",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "LibrePDF"
@@ -6610,7 +6638,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2271,
+    "total": 2278,
     "weeks": [
       [
         {
@@ -8939,7 +8967,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 49,
+          "count": 56,
           "level": 2,
           "weekday": 6
         }
