@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 94
+      "count": 95
     },
     {
       "name": "C++",
@@ -255,7 +255,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 94,
+      "prs": 95,
       "projects": [
         {
           "name": "CADCraft",
@@ -296,7 +296,7 @@
         {
           "name": "LightCraft",
           "repo": "storytold/lightcraft",
-          "prs": 5,
+          "prs": 6,
           "logo": "storytold-lightcraft"
         },
         {
@@ -714,13 +714,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "198",
+    "Pull requests opened": "199",
     "Merged": "85",
-    "Under review": "102",
+    "Under review": "103",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
-    "Issues filed": "110"
+    "Issues filed": "111"
   },
   "contributing_to": [
     {
@@ -858,7 +858,7 @@
     {
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
-      "prs": 5,
+      "prs": 6,
       "merged": 2,
       "closed": 0,
       "features": 2,
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "LightCraft",
+      "what": "Scripts and CI jobs now see from the exit status that an export left photos out, instead of a success",
+      "url": "https://github.com/storytold/lightcraft/pull/6828",
+      "ref": "storytold/lightcraft#6828",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-lightcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "PhotoCraft",
@@ -3708,6 +3719,19 @@
     }
   ],
   "issues": [
+    {
+      "date": "2026-12-25",
+      "project": "PhotoCraft",
+      "repo": "storytold/photocraft",
+      "what": "Tests: the_empty_layers_are_found_once_per_document fails now and then",
+      "url": "https://github.com/storytold/photocraft/issues/32529",
+      "ref": "storytold/photocraft#32529",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "storytold-photocraft"
+    },
     {
       "date": "2026-12-24",
       "project": "urfave/cli",
@@ -6136,7 +6160,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2103,
+    "total": 2109,
     "weeks": [
       [
         {
@@ -8084,31 +8108,31 @@
         {
           "date": "2026-10-26",
           "count": 105,
-          "level": 2,
+          "level": 4,
           "weekday": 1
         },
         {
           "date": "2026-10-27",
           "count": 51,
-          "level": 1,
+          "level": 2,
           "weekday": 2
         },
         {
           "date": "2026-10-28",
           "count": 91,
-          "level": 2,
+          "level": 4,
           "weekday": 3
         },
         {
           "date": "2026-10-29",
           "count": 35,
-          "level": 1,
+          "level": 2,
           "weekday": 4
         },
         {
           "date": "2026-10-30",
           "count": 71,
-          "level": 1,
+          "level": 3,
           "weekday": 5
         },
         {
@@ -8128,7 +8152,7 @@
         {
           "date": "2026-11-02",
           "count": 36,
-          "level": 1,
+          "level": 2,
           "weekday": 1
         },
         {
@@ -8152,7 +8176,7 @@
         {
           "date": "2026-11-06",
           "count": 67,
-          "level": 1,
+          "level": 3,
           "weekday": 5
         },
         {
@@ -8184,19 +8208,19 @@
         {
           "date": "2026-11-11",
           "count": 81,
-          "level": 2,
+          "level": 3,
           "weekday": 3
         },
         {
           "date": "2026-11-12",
           "count": 33,
-          "level": 1,
+          "level": 2,
           "weekday": 4
         },
         {
           "date": "2026-11-13",
           "count": 48,
-          "level": 1,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -8222,13 +8246,13 @@
         {
           "date": "2026-11-17",
           "count": 40,
-          "level": 1,
+          "level": 2,
           "weekday": 2
         },
         {
           "date": "2026-11-18",
           "count": 42,
-          "level": 1,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -8240,7 +8264,7 @@
         {
           "date": "2026-11-20",
           "count": 68,
-          "level": 1,
+          "level": 3,
           "weekday": 5
         },
         {
@@ -8260,19 +8284,19 @@
         {
           "date": "2026-11-23",
           "count": 59,
-          "level": 1,
+          "level": 3,
           "weekday": 1
         },
         {
           "date": "2026-11-24",
           "count": 80,
-          "level": 2,
+          "level": 3,
           "weekday": 2
         },
         {
           "date": "2026-11-25",
           "count": 69,
-          "level": 1,
+          "level": 3,
           "weekday": 3
         },
         {
@@ -8290,7 +8314,7 @@
         {
           "date": "2026-11-28",
           "count": 30,
-          "level": 1,
+          "level": 2,
           "weekday": 6
         }
       ],
@@ -8298,7 +8322,7 @@
         {
           "date": "2026-11-29",
           "count": 35,
-          "level": 1,
+          "level": 2,
           "weekday": 0
         },
         {
@@ -8310,7 +8334,7 @@
         {
           "date": "2026-12-01",
           "count": 32,
-          "level": 1,
+          "level": 2,
           "weekday": 2
         },
         {
@@ -8378,7 +8402,7 @@
         {
           "date": "2026-12-12",
           "count": 38,
-          "level": 1,
+          "level": 2,
           "weekday": 6
         }
       ],
@@ -8404,13 +8428,13 @@
         {
           "date": "2026-12-16",
           "count": 37,
-          "level": 1,
+          "level": 2,
           "weekday": 3
         },
         {
           "date": "2026-12-17",
           "count": 48,
-          "level": 1,
+          "level": 2,
           "weekday": 4
         },
         {
@@ -8442,7 +8466,7 @@
         {
           "date": "2026-12-22",
           "count": 145,
-          "level": 2,
+          "level": 4,
           "weekday": 2
         },
         {
@@ -8454,13 +8478,13 @@
         {
           "date": "2026-12-24",
           "count": 32,
-          "level": 1,
+          "level": 2,
           "weekday": 4
         },
         {
           "date": "2026-12-25",
-          "count": 108,
-          "level": 2,
+          "count": 114,
+          "level": 4,
           "weekday": 5
         }
       ]
