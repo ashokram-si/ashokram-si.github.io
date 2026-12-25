@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 93
+      "count": 94
     },
     {
       "name": "C++",
@@ -255,7 +255,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 93,
+      "prs": 94,
       "projects": [
         {
           "name": "CADCraft",
@@ -312,6 +312,12 @@
           "logo": "biomejs"
         },
         {
+          "name": "PhotoCraft",
+          "repo": "storytold/photocraft",
+          "prs": 4,
+          "logo": "storytold-photocraft"
+        },
+        {
           "name": "VectorCraft",
           "repo": "storytold/vectorcraft",
           "prs": 4,
@@ -328,12 +334,6 @@
           "repo": "storytold/deckcraft",
           "prs": 3,
           "logo": "storytold-deckcraft"
-        },
-        {
-          "name": "PhotoCraft",
-          "repo": "storytold/photocraft",
-          "prs": 3,
-          "logo": "storytold-photocraft"
         },
         {
           "name": "Craft Launcher",
@@ -714,9 +714,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "197",
+    "Pull requests opened": "198",
     "Merged": "85",
-    "Under review": "101",
+    "Under review": "102",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
@@ -892,6 +892,18 @@
       "logo": "tursodatabase"
     },
     {
+      "name": "PhotoCraft",
+      "repo": "storytold/photocraft",
+      "prs": 4,
+      "merged": 2,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/photocraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-photocraft"
+    },
+    {
       "name": "WordCraft",
       "repo": "storytold/wordcraft",
       "prs": 4,
@@ -902,18 +914,6 @@
       "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold-wordcraft"
-    },
-    {
-      "name": "PhotoCraft",
-      "repo": "storytold/photocraft",
-      "prs": 3,
-      "merged": 2,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/photocraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-photocraft"
     },
     {
       "name": "tablewriter",
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "PhotoCraft",
+      "what": "18 filters, from Radial Blur to Unsharp Mask, say so when the layer has nothing on it, instead of adding a history step that changes nothing",
+      "url": "https://github.com/storytold/photocraft/pull/32527",
+      "ref": "storytold/photocraft#32527",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-photocraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "DesignCraft",
@@ -6125,7 +6136,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2098,
+    "total": 2103,
     "weeks": [
       [
         {
@@ -8448,7 +8459,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 103,
+          "count": 108,
           "level": 2,
           "weekday": 5
         }
