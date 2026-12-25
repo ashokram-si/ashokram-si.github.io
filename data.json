@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 101,
+      "count": 102,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -4121,7 +4121,7 @@
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1941",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "LibrePDF"
     },
     {
@@ -6610,7 +6610,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2267,
+    "total": 2271,
     "weeks": [
       [
         {
@@ -8939,8 +8939,8 @@
         },
         {
           "date": "2026-12-26",
-          "count": 45,
-          "level": 1,
+          "count": 49,
+          "level": 2,
           "weekday": 6
         }
       ]
