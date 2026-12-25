@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 98
+      "count": 99
     },
     {
       "name": "C++",
@@ -255,12 +255,12 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 98,
+      "prs": 99,
       "projects": [
         {
           "name": "CADCraft",
           "repo": "storytold/cadcraft",
-          "prs": 9,
+          "prs": 10,
           "logo": "storytold-cadcraft"
         },
         {
@@ -714,9 +714,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "202",
+    "Pull requests opened": "203",
     "Merged": "85",
-    "Under review": "106",
+    "Under review": "107",
     "Features built": "31",
     "Projects I contribute to": "66",
     "Issue investigations posted": "1",
@@ -738,7 +738,7 @@
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
-      "prs": 9,
+      "prs": 10,
       "merged": 7,
       "closed": 0,
       "features": 1,
@@ -1517,6 +1517,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "CADCraft",
+      "what": "TABLE refuses rows it has no room for instead of dropping them without a word",
+      "url": "https://github.com/storytold/cadcraft/pull/4938",
+      "ref": "storytold/cadcraft#4938",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "SoundCraft",
@@ -6197,7 +6208,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2127,
+    "total": 2131,
     "weeks": [
       [
         {
@@ -8213,7 +8224,7 @@
         {
           "date": "2026-11-06",
           "count": 67,
-          "level": 3,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -8301,7 +8312,7 @@
         {
           "date": "2026-11-20",
           "count": 68,
-          "level": 3,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -8520,7 +8531,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 132,
+          "count": 136,
           "level": 4,
           "weekday": 5
         }
