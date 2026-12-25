@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Rust",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 68
+      "count": 69
     },
     {
       "name": "JavaScript",
@@ -421,7 +421,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 68,
+      "prs": 69,
       "projects": [
         {
           "name": "Chroma",
@@ -432,7 +432,7 @@
         {
           "name": "gomarkdown",
           "repo": "gomarkdown/markdown",
-          "prs": 7,
+          "prs": 8,
           "logo": "gomarkdown"
         },
         {
@@ -621,12 +621,12 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 18,
+      "prs": 19,
       "projects": [
         {
           "name": "OpenPDF",
           "repo": "LibrePDF/OpenPDF",
-          "prs": 9,
+          "prs": 10,
           "logo": "LibrePDF"
         },
         {
@@ -753,13 +753,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "218",
+    "Pull requests opened": "220",
     "Merged": "105",
-    "Under review": "102",
+    "Under review": "104",
     "Features built": "31",
     "Projects I contribute to": "70",
     "Issue investigations posted": "1",
-    "Issues filed": "125"
+    "Issues filed": "127"
   },
   "contributing_to": [
     {
@@ -789,7 +789,7 @@
     {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
-      "prs": 9,
+      "prs": 10,
       "merged": 8,
       "closed": 0,
       "features": 1,
@@ -801,7 +801,7 @@
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
-      "prs": 7,
+      "prs": 8,
       "merged": 7,
       "closed": 0,
       "features": 0,
@@ -1604,6 +1604,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "gomarkdown",
+      "what": "Bold and italic text no longer ends at a star inside inline code",
+      "url": "https://github.com/gomarkdown/markdown/pull/490",
+      "ref": "gomarkdown/markdown#490",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "OpenPDF",
+      "what": "Right page numbers in documents with chapters and after newPage() on an empty page",
+      "url": "https://github.com/LibrePDF/OpenPDF/pull/1950",
+      "ref": "LibrePDF/OpenPDF#1950",
+      "kind": "pr",
+      "feature": false,
+      "logo": "LibrePDF",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "gomarkdown",
@@ -4121,6 +4143,23 @@
       "date": "2026-12-25",
       "project": "gomarkdown",
       "repo": "gomarkdown/markdown",
+      "what": "Emphasis ends at a star inside inline code",
+      "url": "https://github.com/gomarkdown/markdown/issues/489",
+      "ref": "gomarkdown/markdown#489",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#490",
+        "url": "https://github.com/gomarkdown/markdown/pull/490",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
       "what": "Inline code with a longer run of backticks inside is cut or lost",
       "url": "https://github.com/gomarkdown/markdown/issues/486",
       "ref": "gomarkdown/markdown#486",
@@ -4167,6 +4206,23 @@
       },
       "status": "RESOLVED",
       "logo": "chinabugotech"
+    },
+    {
+      "date": "2026-12-25",
+      "project": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "what": "Page numbers are too high after newPage() on an empty page, for example with chapters",
+      "url": "https://github.com/LibrePDF/OpenPDF/issues/1949",
+      "ref": "LibrePDF/OpenPDF#1949",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "LibrePDF/OpenPDF#1950",
+        "url": "https://github.com/LibrePDF/OpenPDF/pull/1950",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "LibrePDF"
     },
     {
       "date": "2026-12-25",
@@ -6722,7 +6778,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2320,
+    "total": 2328,
     "weeks": [
       [
         {
@@ -9051,7 +9107,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 98,
+          "count": 106,
           "level": 3,
           "weekday": 6
         }
