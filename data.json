@@ -6,7 +6,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Rust",
@@ -594,7 +594,7 @@
     {
       "name": "Java",
       "logo": "assets/lang/java-original.svg",
-      "prs": 12,
+      "prs": 13,
       "projects": [
         {
           "name": "OpenPDF",
@@ -607,6 +607,12 @@
           "repo": "casid/jte",
           "prs": 3,
           "logo": "casid"
+        },
+        {
+          "name": "Hutool",
+          "repo": "chinabugotech/hutool",
+          "prs": 1,
+          "logo": "chinabugotech"
         },
         {
           "name": "JSqlParser",
@@ -714,13 +720,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "206",
+    "Pull requests opened": "207",
     "Merged": "85",
-    "Under review": "110",
+    "Under review": "111",
     "Features built": "31",
-    "Projects I contribute to": "66",
+    "Projects I contribute to": "67",
     "Issue investigations posted": "1",
-    "Issues filed": "113"
+    "Issues filed": "114"
   },
   "contributing_to": [
     {
@@ -1300,6 +1306,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Hutool",
+      "repo": "chinabugotech/hutool",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/chinabugotech/hutool/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "chinabugotech"
+    },
+    {
       "name": "go-redis",
       "repo": "redis/go-redis",
       "prs": 1,
@@ -1517,6 +1535,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-25",
+      "project": "Hutool",
+      "what": "Splitting a refund into shares no longer crashes or loses cents",
+      "url": "https://github.com/chinabugotech/hutool/pull/4480",
+      "ref": "chinabugotech/hutool#4480",
+      "kind": "pr",
+      "feature": false,
+      "logo": "chinabugotech",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-25",
       "project": "CADCraft",
@@ -3815,6 +3844,23 @@
     },
     {
       "date": "2026-12-25",
+      "project": "Hutool",
+      "repo": "chinabugotech/hutool",
+      "what": "Money.allocate 分配负数金额时抛出数组越界异常或丢失零头",
+      "url": "https://github.com/chinabugotech/hutool/issues/4479",
+      "ref": "chinabugotech/hutool#4479",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "chinabugotech/hutool#4480",
+        "url": "https://github.com/chinabugotech/hutool/pull/4480",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "chinabugotech"
+    },
+    {
+      "date": "2026-12-25",
       "project": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
       "what": "WebColors does not know the color names grey and darkgrey",
@@ -5949,6 +5995,12 @@
           "url": "https://github.com/olekukonko/tablewriter",
           "logo": "olekukonko",
           "monogram": "Ta"
+        },
+        {
+          "name": "Hutool",
+          "url": "https://github.com/chinabugotech/hutool",
+          "logo": "chinabugotech",
+          "monogram": "Hu"
         }
       ]
     },
@@ -6275,7 +6327,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2144,
+    "total": 2150,
     "weeks": [
       [
         {
@@ -8517,7 +8569,7 @@
         {
           "date": "2026-12-12",
           "count": 38,
-          "level": 2,
+          "level": 1,
           "weekday": 6
         }
       ],
@@ -8598,7 +8650,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 149,
+          "count": 155,
           "level": 4,
           "weekday": 5
         }
