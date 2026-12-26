@@ -806,8 +806,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "227",
-    "Merged": "110",
-    "Under review": "106",
+    "Merged": "112",
+    "Under review": "104",
     "Features built": "31",
     "Projects I contribute to": "77",
     "Issue investigations posted": "1",
@@ -827,6 +827,18 @@
       "logo": "alecthomas"
     },
     {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "prs": 10,
+      "merged": 10,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/LibrePDF/OpenPDF/graphs/contributors",
+      "state": "listed",
+      "logo": "LibrePDF"
+    },
+    {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
       "prs": 11,
@@ -837,18 +849,6 @@
       "link": "https://github.com/storytold/cadcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-cadcraft"
-    },
-    {
-      "name": "OpenPDF",
-      "repo": "LibrePDF/OpenPDF",
-      "prs": 10,
-      "merged": 8,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/LibrePDF/OpenPDF/graphs/contributors",
-      "state": "listed",
-      "logo": "LibrePDF"
     },
     {
       "name": "gomarkdown",
@@ -1837,7 +1837,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -1859,7 +1859,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -4547,7 +4547,7 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1950",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1950",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "LibrePDF"
@@ -4564,7 +4564,7 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1948",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1948",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "LibrePDF"
@@ -7165,7 +7165,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2428,
+    "total": 2431,
     "weeks": [
       [
         {
@@ -9494,7 +9494,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 205,
+          "count": 208,
           "level": 4,
           "weekday": 6
         }
