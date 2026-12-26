@@ -7165,7 +7165,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2431,
+    "total": 2434,
     "weeks": [
       [
         {
@@ -9113,7 +9113,7 @@
         {
           "date": "2026-10-26",
           "count": 105,
-          "level": 3,
+          "level": 2,
           "weekday": 1
         },
         {
@@ -9494,7 +9494,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 208,
+          "count": 211,
           "level": 4,
           "weekday": 6
         }
