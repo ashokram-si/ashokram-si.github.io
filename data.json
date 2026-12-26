@@ -111,6 +111,11 @@
       "logo": "storytold-soundcraft"
     },
     {
+      "name": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "logo": "storytold-designcraft"
+    },
+    {
       "name": "StencilCraft",
       "repo": "storytold/stencilcraft",
       "logo": "storytold-stencilcraft"
@@ -149,6 +154,11 @@
       "name": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
       "logo": "projectsveltos"
+    },
+    {
+      "name": "oapi-codegen",
+      "repo": "oapi-codegen/oapi-codegen",
+      "logo": "oapi-codegen"
     },
     {
       "name": "go-rest-template",
@@ -229,11 +239,6 @@
       "name": "VectorCraft",
       "repo": "storytold/vectorcraft",
       "logo": "storytold-vectorcraft"
-    },
-    {
-      "name": "DesignCraft",
-      "repo": "storytold/designcraft",
-      "logo": "storytold-designcraft"
     },
     {
       "name": "EffectCraft",
@@ -806,8 +811,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "228",
-    "Merged": "112",
-    "Under review": "105",
+    "Merged": "116",
+    "Under review": "101",
     "Features built": "31",
     "Projects I contribute to": "77",
     "Issue investigations posted": "1",
@@ -887,6 +892,18 @@
       "logo": "storytold-soundcraft"
     },
     {
+      "name": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "prs": 9,
+      "merged": 4,
+      "closed": 0,
+      "features": 4,
+      "comments": 0,
+      "link": "https://github.com/storytold/designcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-designcraft"
+    },
+    {
       "name": "VectorCraft",
       "repo": "storytold/vectorcraft",
       "prs": 4,
@@ -935,6 +952,18 @@
       "logo": "getkin"
     },
     {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "prs": 4,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "state": "listed",
+      "logo": "olekukonko"
+    },
+    {
       "name": "Biome",
       "repo": "biomejs/biome",
       "prs": 4,
@@ -957,18 +986,6 @@
       "link": "https://github.com/usememos/memos/graphs/contributors",
       "state": "listed",
       "logo": "usememos"
-    },
-    {
-      "name": "DesignCraft",
-      "repo": "storytold/designcraft",
-      "prs": 9,
-      "merged": 2,
-      "closed": 0,
-      "features": 4,
-      "comments": 0,
-      "link": "https://github.com/storytold/designcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-designcraft"
     },
     {
       "name": "EffectCraft",
@@ -1017,18 +1034,6 @@
       "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold-wordcraft"
-    },
-    {
-      "name": "tablewriter",
-      "repo": "olekukonko/tablewriter",
-      "prs": 4,
-      "merged": 2,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
-      "state": "listed",
-      "logo": "olekukonko"
     },
     {
       "name": "Hutool",
@@ -1185,6 +1190,18 @@
       "link": "https://github.com/rest-sh/restish/graphs/contributors",
       "state": "listed",
       "logo": "rest-sh"
+    },
+    {
+      "name": "oapi-codegen",
+      "repo": "oapi-codegen/oapi-codegen",
+      "prs": 2,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/oapi-codegen/oapi-codegen/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "oapi-codegen"
     },
     {
       "name": "go-grpc-middleware",
@@ -1365,18 +1382,6 @@
       "link": "https://github.com/oasdiff/oasdiff/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "oasdiff"
-    },
-    {
-      "name": "oapi-codegen",
-      "repo": "oapi-codegen/oapi-codegen",
-      "prs": 2,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/oapi-codegen/oapi-codegen/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "oapi-codegen"
     },
     {
       "name": "libopenapi",
@@ -2123,7 +2128,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-designcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -2145,7 +2150,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-designcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -2277,7 +2282,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "olekukonko",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -2739,7 +2744,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "oapi-codegen",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -4932,7 +4937,7 @@
       "fix": {
         "ref": "olekukonko/tablewriter#450",
         "url": "https://github.com/olekukonko/tablewriter/pull/450",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "olekukonko"
@@ -5362,7 +5367,7 @@
       "fix": {
         "ref": "oapi-codegen/oapi-codegen#2730",
         "url": "https://github.com/oapi-codegen/oapi-codegen/pull/2730",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "oapi-codegen"
@@ -7193,7 +7198,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2447,
+    "total": 2451,
     "weeks": [
       [
         {
@@ -9522,7 +9527,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 218,
+          "count": 222,
           "level": 4,
           "weekday": 6
         }
