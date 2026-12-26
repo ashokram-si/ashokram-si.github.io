@@ -136,6 +136,11 @@
       "logo": "PebbleTemplates"
     },
     {
+      "name": "JSqlParser",
+      "repo": "JSQLParser/JSqlParser",
+      "logo": "JSQLParser"
+    },
+    {
       "name": "Chroma",
       "repo": "alecthomas/chroma",
       "logo": "alecthomas"
@@ -783,8 +788,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "224",
-    "Merged": "109",
-    "Under review": "104",
+    "Merged": "110",
+    "Under review": "103",
     "Features built": "31",
     "Projects I contribute to": "74",
     "Issue investigations posted": "1",
@@ -1068,6 +1073,18 @@
       "logo": "storytold-anicraft"
     },
     {
+      "name": "JSqlParser",
+      "repo": "JSQLParser/JSqlParser",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/JSQLParser/JSqlParser/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "JSQLParser"
+    },
+    {
       "name": "Knip",
       "repo": "webpro-nl/knip",
       "prs": 1,
@@ -1270,18 +1287,6 @@
       "link": "https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "meltano"
-    },
-    {
-      "name": "JSqlParser",
-      "repo": "JSQLParser/JSqlParser",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "JSQLParser"
     },
     {
       "name": "Pillow",
@@ -2372,7 +2377,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "JSQLParser",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -4965,7 +4970,7 @@
       "fix": {
         "ref": "JSQLParser/JSqlParser#3033",
         "url": "https://github.com/JSQLParser/JSqlParser/pull/3033",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "JSQLParser"
@@ -6991,7 +6996,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2390,
+    "total": 2392,
     "weeks": [
       [
         {
@@ -9320,7 +9325,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 167,
+          "count": 169,
           "level": 4,
           "weekday": 6
         }
