@@ -54,11 +54,11 @@
       "name": "Pull Shark",
       "tier": "x2",
       "earned": "2026-11-05",
-      "note": "30 merged pull requests (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze with quarkusio/quarkus#57866); silver at 128",
+      "note": "120 merged pull requests (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze with quarkusio/quarkus#57866); silver at 128",
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 117,
+      "count": 120,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -81,6 +81,16 @@
   ],
   "shipped_to": [
     {
+      "name": "OpenPDF",
+      "repo": "LibrePDF/OpenPDF",
+      "logo": "LibrePDF"
+    },
+    {
+      "name": "Sequelize",
+      "repo": "sequelize/sequelize",
+      "logo": "sequelize"
+    },
+    {
       "name": "pnpm",
       "repo": "pnpm/pnpm",
       "logo": "pnpm"
@@ -89,11 +99,6 @@
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "logo": "gomarkdown"
-    },
-    {
-      "name": "OpenPDF",
-      "repo": "LibrePDF/OpenPDF",
-      "logo": "LibrePDF"
     },
     {
       "name": "go-grpc-middleware",
@@ -822,8 +827,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "229",
-    "Merged": "117",
-    "Under review": "101",
+    "Merged": "120",
+    "Under review": "98",
     "Features built": "31",
     "Projects I contribute to": "78",
     "Issue investigations posted": "1",
@@ -846,7 +851,7 @@
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
       "prs": 11,
-      "merged": 10,
+      "merged": 11,
       "closed": 0,
       "features": 1,
       "comments": 0,
@@ -1059,6 +1064,18 @@
       "logo": "chinabugotech"
     },
     {
+      "name": "urfave/cli",
+      "repo": "urfave/cli",
+      "prs": 2,
+      "merged": 2,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/urfave/cli/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "urfave"
+    },
+    {
       "name": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
       "prs": 2,
@@ -1179,18 +1196,6 @@
       "logo": "storytold"
     },
     {
-      "name": "urfave/cli",
-      "repo": "urfave/cli",
-      "prs": 2,
-      "merged": 1,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/urfave/cli/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "urfave"
-    },
-    {
       "name": "Restish",
       "repo": "rest-sh/restish",
       "prs": 2,
@@ -1213,6 +1218,18 @@
       "link": "https://github.com/oapi-codegen/oapi-codegen/commits?author=ashokram-si",
       "state": "merged",
       "logo": "oapi-codegen"
+    },
+    {
+      "name": "Sequelize",
+      "repo": "sequelize/sequelize",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/sequelize/sequelize/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "sequelize"
     },
     {
       "name": "pnpm",
@@ -1465,18 +1482,6 @@
       "link": "https://github.com/gofiber/fiber/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "gofiber"
-    },
-    {
-      "name": "Sequelize",
-      "repo": "sequelize/sequelize",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/sequelize/sequelize/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "sequelize"
     },
     {
       "name": "Koa",
@@ -1788,7 +1793,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "LibrePDF",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -1799,7 +1804,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "sequelize",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -2349,7 +2354,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "urfave",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -4342,9 +4347,9 @@
       "fix": {
         "ref": "sequelize/sequelize#18733",
         "url": "https://github.com/sequelize/sequelize/pull/18733",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "sequelize"
     },
     {
@@ -4444,9 +4449,9 @@
       "fix": {
         "ref": "LibrePDF/OpenPDF#1953",
         "url": "https://github.com/LibrePDF/OpenPDF/pull/1953",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "LibrePDF"
     },
     {
@@ -4767,9 +4772,9 @@
       "fix": {
         "ref": "urfave/cli#2666",
         "url": "https://github.com/urfave/cli/pull/2666",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "urfave"
     },
     {
@@ -7255,7 +7260,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2470,
+    "total": 2475,
     "weeks": [
       [
         {
@@ -9578,13 +9583,13 @@
         },
         {
           "date": "2026-12-25",
-          "count": 195,
+          "count": 196,
           "level": 4,
           "weekday": 5
         },
         {
           "date": "2026-12-26",
-          "count": 241,
+          "count": 245,
           "level": 4,
           "weekday": 6
         }
