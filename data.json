@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 100
+      "count": 101
     },
     {
       "name": "C++",
@@ -270,7 +270,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 100,
+      "prs": 101,
       "projects": [
         {
           "name": "CADCraft",
@@ -415,6 +415,12 @@
           "repo": "vectordotdev/vector",
           "prs": 1,
           "logo": "vectordotdev"
+        },
+        {
+          "name": "pnpm",
+          "repo": "pnpm/pnpm",
+          "prs": 1,
+          "logo": "pnpm"
         }
       ]
     },
@@ -759,13 +765,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "221",
+    "Pull requests opened": "222",
     "Merged": "106",
-    "Under review": "104",
+    "Under review": "105",
     "Features built": "31",
-    "Projects I contribute to": "71",
+    "Projects I contribute to": "72",
     "Issue investigations posted": "1",
-    "Issues filed": "128"
+    "Issues filed": "129"
   },
   "contributing_to": [
     {
@@ -1369,6 +1375,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "pnpm",
+      "repo": "pnpm/pnpm",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/pnpm/pnpm/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "pnpm"
+    },
+    {
       "name": "Mongoose",
       "repo": "Automattic/mongoose",
       "prs": 1,
@@ -1622,6 +1640,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "pnpm",
+      "what": "Removing a key from package.json keeps the other keys in order, so exports resolve the same as before",
+      "url": "https://github.com/pnpm/pnpm/pull/19360",
+      "ref": "pnpm/pnpm#19360",
+      "kind": "pr",
+      "feature": false,
+      "logo": "pnpm",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "Mongoose",
@@ -4067,6 +4096,23 @@
   ],
   "issues": [
     {
+      "date": "2026-12-26",
+      "project": "pnpm",
+      "repo": "pnpm/pnpm",
+      "what": "Removing a key from `package.json` moves the last key into its place",
+      "url": "https://github.com/pnpm/pnpm/issues/19359",
+      "ref": "pnpm/pnpm#19359",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "pnpm/pnpm#19360",
+        "url": "https://github.com/pnpm/pnpm/pull/19360",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "pnpm"
+    },
+    {
       "date": "2026-12-25",
       "project": "PhotoCraft",
       "repo": "storytold/photocraft",
@@ -6350,6 +6396,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "pnpm",
+          "url": "https://github.com/pnpm/pnpm",
+          "logo": "pnpm",
+          "monogram": "Pn"
+        },
+        {
           "name": "Nuclei",
           "url": "https://github.com/projectdiscovery/nuclei",
           "logo": "projectdiscovery",
@@ -6830,7 +6882,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2344,
+    "total": 2350,
     "weeks": [
       [
         {
@@ -9159,7 +9211,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 122,
+          "count": 128,
           "level": 3,
           "weekday": 6
         }
