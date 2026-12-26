@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 69
+      "count": 70
     },
     {
       "name": "JavaScript",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 108,
+      "count": 109,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -432,7 +432,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 69,
+      "prs": 70,
       "projects": [
         {
           "name": "Chroma",
@@ -529,6 +529,12 @@
           "repo": "gohugoio/hugo",
           "prs": 1,
           "logo": "gohugoio"
+        },
+        {
+          "name": "K9s",
+          "repo": "derailed/k9s",
+          "prs": 1,
+          "logo": "derailed"
         },
         {
           "name": "Nuclei",
@@ -776,13 +782,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "223",
+    "Pull requests opened": "224",
     "Merged": "108",
-    "Under review": "104",
+    "Under review": "105",
     "Features built": "31",
-    "Projects I contribute to": "73",
+    "Projects I contribute to": "74",
     "Issue investigations posted": "1",
-    "Issues filed": "130"
+    "Issues filed": "131"
   },
   "contributing_to": [
     {
@@ -1398,6 +1404,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "K9s",
+      "repo": "derailed/k9s",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/derailed/k9s/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "derailed"
+    },
+    {
       "name": "Svelte",
       "repo": "sveltejs/svelte",
       "prs": 1,
@@ -1663,6 +1681,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "K9s",
+      "what": "The network policy list shows port ranges and rules that let in every namespace, instead of hiding them",
+      "url": "https://github.com/derailed/k9s/pull/4514",
+      "ref": "derailed/k9s#4514",
+      "kind": "pr",
+      "feature": false,
+      "logo": "derailed",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "Svelte",
@@ -4162,6 +4191,23 @@
       },
       "status": "OPEN",
       "logo": "pnpm"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "K9s",
+      "repo": "derailed/k9s",
+      "what": "Network policy list hides port ranges and rules that allow every namespace",
+      "url": "https://github.com/derailed/k9s/issues/4513",
+      "ref": "derailed/k9s#4513",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "derailed/k9s#4514",
+        "url": "https://github.com/derailed/k9s/pull/4514",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "derailed"
     },
     {
       "date": "2026-12-25",
@@ -6679,6 +6725,12 @@
       "area": "Data & infrastructure",
       "projects": [
         {
+          "name": "K9s",
+          "url": "https://github.com/derailed/k9s",
+          "logo": "derailed",
+          "monogram": "K9"
+        },
+        {
           "name": "Mongoose",
           "url": "https://github.com/Automattic/mongoose",
           "logo": "Automattic-mongoose",
@@ -6939,7 +6991,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2373,
+    "total": 2381,
     "weeks": [
       [
         {
@@ -9262,13 +9314,13 @@
         },
         {
           "date": "2026-12-25",
-          "count": 188,
+          "count": 189,
           "level": 4,
           "weekday": 5
         },
         {
           "date": "2026-12-26",
-          "count": 151,
+          "count": 158,
           "level": 4,
           "weekday": 6
         }
