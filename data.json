@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 107,
+      "count": 108,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -772,8 +772,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "223",
-    "Merged": "106",
-    "Under review": "106",
+    "Merged": "107",
+    "Under review": "105",
     "Features built": "31",
     "Projects I contribute to": "73",
     "Issue investigations posted": "1",
@@ -784,7 +784,7 @@
       "name": "Chroma",
       "repo": "alecthomas/chroma",
       "prs": 19,
-      "merged": 16,
+      "merged": 17,
       "closed": 0,
       "features": 2,
       "comments": 0,
@@ -2393,7 +2393,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "alecthomas",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -4257,7 +4257,7 @@
         "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/862",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "grpc-ecosystem"
     },
     {
@@ -6934,7 +6934,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2361,
+    "total": 2365,
     "weeks": [
       [
         {
@@ -9263,8 +9263,8 @@
         },
         {
           "date": "2026-12-26",
-          "count": 139,
-          "level": 3,
+          "count": 143,
+          "level": 4,
           "weekday": 6
         }
       ]
