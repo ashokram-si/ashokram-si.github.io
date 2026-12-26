@@ -41,7 +41,7 @@
     {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Julia",
@@ -701,13 +701,19 @@
     {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
-      "prs": 2,
+      "prs": 3,
       "projects": [
         {
           "name": "AnythingLLM",
           "repo": "Mintplex-Labs/anything-llm",
           "prs": 1,
           "logo": "Mintplex-Labs"
+        },
+        {
+          "name": "Mongoose",
+          "repo": "Automattic/mongoose",
+          "prs": 1,
+          "logo": "Automattic-mongoose"
         },
         {
           "name": "Prettier",
@@ -753,13 +759,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "220",
+    "Pull requests opened": "221",
     "Merged": "106",
-    "Under review": "103",
+    "Under review": "104",
     "Features built": "31",
-    "Projects I contribute to": "70",
+    "Projects I contribute to": "71",
     "Issue investigations posted": "1",
-    "Issues filed": "127"
+    "Issues filed": "128"
   },
   "contributing_to": [
     {
@@ -1363,6 +1369,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Mongoose",
+      "repo": "Automattic/mongoose",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/Automattic/mongoose/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "Automattic-mongoose"
+    },
+    {
       "name": "go-grpc-middleware",
       "repo": "grpc-ecosystem/go-grpc-middleware",
       "prs": 1,
@@ -1604,6 +1622,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "Mongoose",
+      "what": "JSON schemas no longer demand a field that is only required under a condition",
+      "url": "https://github.com/Automattic/mongoose/pull/16923",
+      "ref": "Automattic/mongoose#16923",
+      "kind": "pr",
+      "feature": false,
+      "logo": "Automattic-mongoose",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "gomarkdown",
@@ -4327,6 +4356,23 @@
       "logo": "LibrePDF"
     },
     {
+      "date": "2026-12-25",
+      "project": "Mongoose",
+      "repo": "Automattic/mongoose",
+      "what": "toJSONSchema() makes a path required when `required` is a function with a message, or false with a message",
+      "url": "https://github.com/Automattic/mongoose/issues/16922",
+      "ref": "Automattic/mongoose#16922",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "Automattic/mongoose#16923",
+        "url": "https://github.com/Automattic/mongoose/pull/16923",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "Automattic-mongoose"
+    },
+    {
       "date": "2026-12-24",
       "project": "urfave/cli",
       "repo": "urfave/cli",
@@ -6524,6 +6570,12 @@
       "area": "Data & infrastructure",
       "projects": [
         {
+          "name": "Mongoose",
+          "url": "https://github.com/Automattic/mongoose",
+          "logo": "Automattic-mongoose",
+          "monogram": "Mo"
+        },
+        {
           "name": "Turso",
           "url": "https://github.com/tursodatabase/turso",
           "logo": "tursodatabase",
@@ -6778,7 +6830,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2334,
+    "total": 2341,
     "weeks": [
       [
         {
@@ -9107,7 +9159,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 112,
+          "count": 119,
           "level": 3,
           "weekday": 6
         }
