@@ -41,7 +41,7 @@
     {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Julia",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 106,
+      "count": 107,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -707,7 +707,7 @@
     {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
-      "prs": 3,
+      "prs": 4,
       "projects": [
         {
           "name": "AnythingLLM",
@@ -726,6 +726,12 @@
           "repo": "prettier/prettier",
           "prs": 1,
           "logo": "prettier"
+        },
+        {
+          "name": "Svelte",
+          "repo": "sveltejs/svelte",
+          "prs": 1,
+          "logo": "sveltejs"
         }
       ]
     },
@@ -765,13 +771,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "222",
+    "Pull requests opened": "223",
     "Merged": "106",
-    "Under review": "105",
+    "Under review": "106",
     "Features built": "31",
-    "Projects I contribute to": "72",
+    "Projects I contribute to": "73",
     "Issue investigations posted": "1",
-    "Issues filed": "129"
+    "Issues filed": "130"
   },
   "contributing_to": [
     {
@@ -1375,6 +1381,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Svelte",
+      "repo": "sveltejs/svelte",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/sveltejs/svelte/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "sveltejs"
+    },
+    {
       "name": "pnpm",
       "repo": "pnpm/pnpm",
       "prs": 1,
@@ -1640,6 +1658,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "Svelte",
+      "what": "Styles around an error boundary are kept, instead of being removed as unused",
+      "url": "https://github.com/sveltejs/svelte/pull/20042",
+      "ref": "sveltejs/svelte#20042",
+      "kind": "pr",
+      "feature": false,
+      "logo": "sveltejs",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "pnpm",
@@ -4097,6 +4126,23 @@
   "issues": [
     {
       "date": "2026-12-26",
+      "project": "Svelte",
+      "repo": "sveltejs/svelte",
+      "what": "Styles that match across `<svelte:boundary>` are removed as unused",
+      "url": "https://github.com/sveltejs/svelte/issues/20041",
+      "ref": "sveltejs/svelte#20041",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "sveltejs/svelte#20042",
+        "url": "https://github.com/sveltejs/svelte/pull/20042",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "sveltejs"
+    },
+    {
+      "date": "2026-12-26",
       "project": "pnpm",
       "repo": "pnpm/pnpm",
       "what": "Removing a key from `package.json` moves the last key into its place",
@@ -6396,6 +6442,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "Svelte",
+          "url": "https://github.com/sveltejs/svelte",
+          "logo": "sveltejs",
+          "monogram": "Sv"
+        },
+        {
           "name": "pnpm",
           "url": "https://github.com/pnpm/pnpm",
           "logo": "pnpm",
@@ -6882,7 +6934,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2353,
+    "total": 2361,
     "weeks": [
       [
         {
@@ -9211,7 +9263,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 131,
+          "count": 139,
           "level": 3,
           "weekday": 6
         }
