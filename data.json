@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 116,
+      "count": 117,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -80,6 +80,11 @@
     }
   ],
   "shipped_to": [
+    {
+      "name": "pnpm",
+      "repo": "pnpm/pnpm",
+      "logo": "pnpm"
+    },
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
@@ -817,8 +822,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "229",
-    "Merged": "116",
-    "Under review": "102",
+    "Merged": "117",
+    "Under review": "101",
     "Features built": "31",
     "Projects I contribute to": "78",
     "Issue investigations posted": "1",
@@ -1210,6 +1215,18 @@
       "logo": "oapi-codegen"
     },
     {
+      "name": "pnpm",
+      "repo": "pnpm/pnpm",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/pnpm/pnpm/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "pnpm"
+    },
+    {
       "name": "go-grpc-middleware",
       "repo": "grpc-ecosystem/go-grpc-middleware",
       "prs": 1,
@@ -1508,18 +1525,6 @@
       "link": "https://github.com/sveltejs/svelte/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "sveltejs"
-    },
-    {
-      "name": "pnpm",
-      "repo": "pnpm/pnpm",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/pnpm/pnpm/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "pnpm"
     },
     {
       "name": "Mongoose",
@@ -1849,7 +1854,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "pnpm",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -4371,9 +4376,9 @@
       "fix": {
         "ref": "pnpm/pnpm#19360",
         "url": "https://github.com/pnpm/pnpm/pull/19360",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "pnpm"
     },
     {
@@ -7250,7 +7255,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2463,
+    "total": 2467,
     "weeks": [
       [
         {
@@ -9374,7 +9379,7 @@
         {
           "date": "2026-11-23",
           "count": 59,
-          "level": 2,
+          "level": 1,
           "weekday": 1
         },
         {
@@ -9579,7 +9584,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 234,
+          "count": 238,
           "level": 4,
           "weekday": 6
         }
