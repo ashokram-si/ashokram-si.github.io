@@ -26,7 +26,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "count": 20
+      "count": 21
     },
     {
       "name": "AI tooling",
@@ -594,7 +594,7 @@
     {
       "name": "TypeScript",
       "logo": "assets/lang/typescript-original.svg",
-      "prs": 20,
+      "prs": 21,
       "projects": [
         {
           "name": "Plane",
@@ -631,6 +631,12 @@
           "repo": "rerun-build/rerun",
           "prs": 1,
           "logo": "rerun-build"
+        },
+        {
+          "name": "Sequelize",
+          "repo": "sequelize/sequelize",
+          "prs": 1,
+          "logo": "sequelize"
         },
         {
           "name": "n8n",
@@ -799,13 +805,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "226",
+    "Pull requests opened": "227",
     "Merged": "110",
-    "Under review": "105",
+    "Under review": "106",
     "Features built": "31",
-    "Projects I contribute to": "76",
+    "Projects I contribute to": "77",
     "Issue investigations posted": "1",
-    "Issues filed": "133"
+    "Issues filed": "134"
   },
   "contributing_to": [
     {
@@ -1421,6 +1427,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Sequelize",
+      "repo": "sequelize/sequelize",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/sequelize/sequelize/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "sequelize"
+    },
+    {
       "name": "Koa",
       "repo": "koajs/koa",
       "prs": 1,
@@ -1722,6 +1740,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "Sequelize",
+      "what": "Filtering a many to many include with an \"or\" condition no longer attaches rows that belong to other records",
+      "url": "https://github.com/sequelize/sequelize/pull/18733",
+      "ref": "sequelize/sequelize#18733",
+      "kind": "pr",
+      "feature": false,
+      "logo": "sequelize",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "Koa",
@@ -4237,6 +4266,23 @@
       },
       "status": "OPEN",
       "logo": "sveltejs"
+    },
+    {
+      "date": "2026-12-26",
+      "project": "Sequelize",
+      "repo": "sequelize/sequelize",
+      "what": "Op.or in the where of a belongsToMany include returns rows that do not belong to the record",
+      "url": "https://github.com/sequelize/sequelize/issues/18732",
+      "ref": "sequelize/sequelize#18732",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "sequelize/sequelize#18733",
+        "url": "https://github.com/sequelize/sequelize/pull/18733",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "sequelize"
     },
     {
       "date": "2026-12-26",
@@ -6834,6 +6880,12 @@
       "area": "Data & infrastructure",
       "projects": [
         {
+          "name": "Sequelize",
+          "url": "https://github.com/sequelize/sequelize",
+          "logo": "sequelize",
+          "monogram": "Se"
+        },
+        {
           "name": "K9s",
           "url": "https://github.com/derailed/k9s",
           "logo": "derailed",
@@ -7072,6 +7124,11 @@
     ],
     "posts": [
       {
+        "num": "26",
+        "title": "Why inline code over two lines broke Memos previews and titles",
+        "url": "https://ashokramsi.hashnode.dev/memos-code-span-lines"
+      },
+      {
         "num": "25",
         "title": "Why Memos previews showed Markdown escapes instead of the text you wrote",
         "url": "https://ashokramsi.hashnode.dev/memos-snippet-escapes"
@@ -7090,17 +7147,12 @@
         "num": "22",
         "title": "VectorCraft's View menu now reaches all 25 saved views",
         "url": "https://ashokramsi.hashnode.dev/vectorcraft-saved-views"
-      },
-      {
-        "num": "21",
-        "title": "Shape Size in EffectCraft gets a Constrain Proportions chain",
-        "url": "https://ashokramsi.hashnode.dev/effectcraft-constrain-proportions"
       }
     ],
-    "total": 25
+    "total": 26
   },
   "calendar": {
-    "total": 2410,
+    "total": 2418,
     "weeks": [
       [
         {
@@ -9374,7 +9426,7 @@
         {
           "date": "2026-12-17",
           "count": 48,
-          "level": 2,
+          "level": 1,
           "weekday": 4
         },
         {
@@ -9429,7 +9481,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 187,
+          "count": 195,
           "level": 4,
           "weekday": 6
         }
