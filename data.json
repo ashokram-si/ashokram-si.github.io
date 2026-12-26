@@ -41,7 +41,7 @@
     {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Julia",
@@ -729,13 +729,19 @@
     {
       "name": "JavaScript",
       "logo": "assets/lang/javascript-original.svg",
-      "prs": 4,
+      "prs": 5,
       "projects": [
         {
           "name": "AnythingLLM",
           "repo": "Mintplex-Labs/anything-llm",
           "prs": 1,
           "logo": "Mintplex-Labs"
+        },
+        {
+          "name": "Koa",
+          "repo": "koajs/koa",
+          "prs": 1,
+          "logo": "koajs"
         },
         {
           "name": "Mongoose",
@@ -793,13 +799,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "225",
+    "Pull requests opened": "226",
     "Merged": "110",
-    "Under review": "104",
+    "Under review": "105",
     "Features built": "31",
-    "Projects I contribute to": "75",
+    "Projects I contribute to": "76",
     "Issue investigations posted": "1",
-    "Issues filed": "132"
+    "Issues filed": "133"
   },
   "contributing_to": [
     {
@@ -1415,6 +1421,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Koa",
+      "repo": "koajs/koa",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/koajs/koa/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "koajs"
+    },
+    {
       "name": "Black",
       "repo": "psf/black",
       "prs": 1,
@@ -1704,6 +1722,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "Koa",
+      "what": "Error replies stay readable when an API client passes on compressed response headers, and no longer hang on HTTP/2",
+      "url": "https://github.com/koajs/koa/pull/2140",
+      "ref": "koajs/koa#2140",
+      "kind": "pr",
+      "feature": false,
+      "logo": "koajs",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "Black",
@@ -4245,6 +4274,23 @@
     },
     {
       "date": "2026-12-26",
+      "project": "Koa",
+      "repo": "koajs/koa",
+      "what": "[fix] Error responses are unreadable when err.headers has Content-Encoding",
+      "url": "https://github.com/koajs/koa/issues/2139",
+      "ref": "koajs/koa#2139",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "koajs/koa#2140",
+        "url": "https://github.com/koajs/koa/pull/2140",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "koajs"
+    },
+    {
+      "date": "2026-12-26",
       "project": "K9s",
       "repo": "derailed/k9s",
       "what": "Network policy list hides port ranges and rules that allow every namespace",
@@ -6544,6 +6590,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "Koa",
+          "url": "https://github.com/koajs/koa",
+          "logo": "koajs",
+          "monogram": "Ko"
+        },
+        {
           "name": "Black",
           "url": "https://github.com/psf/black",
           "logo": "psf",
@@ -7048,7 +7100,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2405,
+    "total": 2410,
     "weeks": [
       [
         {
@@ -9377,7 +9429,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 182,
+          "count": 187,
           "level": 4,
           "weekday": 6
         }
