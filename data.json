@@ -21,7 +21,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "count": 8
+      "count": 9
     },
     {
       "name": "TypeScript",
@@ -692,7 +692,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "prs": 8,
+      "prs": 9,
       "projects": [
         {
           "name": "Meltano",
@@ -711,6 +711,12 @@
           "repo": "Shubhamsaboo/awesome-llm-apps",
           "prs": 1,
           "logo": "Shubhamsaboo"
+        },
+        {
+          "name": "Black",
+          "repo": "psf/black",
+          "prs": 1,
+          "logo": "psf"
         },
         {
           "name": "Dify",
@@ -787,13 +793,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "224",
+    "Pull requests opened": "225",
     "Merged": "110",
-    "Under review": "103",
+    "Under review": "104",
     "Features built": "31",
-    "Projects I contribute to": "74",
+    "Projects I contribute to": "75",
     "Issue investigations posted": "1",
-    "Issues filed": "131"
+    "Issues filed": "132"
   },
   "contributing_to": [
     {
@@ -1409,6 +1415,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Black",
+      "repo": "psf/black",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/psf/black/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "psf"
+    },
+    {
       "name": "K9s",
       "repo": "derailed/k9s",
       "prs": 1,
@@ -1686,6 +1704,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "Black",
+      "what": "Conditions with several bracketed values no longer make the formatter crash in preview style",
+      "url": "https://github.com/psf/black/pull/5989",
+      "ref": "psf/black#5989",
+      "kind": "pr",
+      "feature": false,
+      "logo": "psf",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "K9s",
@@ -4182,6 +4211,23 @@
     },
     {
       "date": "2026-12-26",
+      "project": "Black",
+      "repo": "psf/black",
+      "what": "Preview: crash when several comparison operands have parentheses split over lines",
+      "url": "https://github.com/psf/black/issues/5987",
+      "ref": "psf/black#5987",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "psf/black#5989",
+        "url": "https://github.com/psf/black/pull/5989",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "psf"
+    },
+    {
+      "date": "2026-12-26",
       "project": "pnpm",
       "repo": "pnpm/pnpm",
       "what": "Removing a key from `package.json` moves the last key into its place",
@@ -6498,6 +6544,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "Black",
+          "url": "https://github.com/psf/black",
+          "logo": "psf",
+          "monogram": "Bl"
+        },
+        {
           "name": "Svelte",
           "url": "https://github.com/sveltejs/svelte",
           "logo": "sveltejs",
@@ -6996,7 +7048,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2392,
+    "total": 2402,
     "weeks": [
       [
         {
@@ -9325,7 +9377,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 169,
+          "count": 179,
           "level": 4,
           "weekday": 6
         }
