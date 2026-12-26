@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 70
+      "count": 71
     },
     {
       "name": "JavaScript",
@@ -442,7 +442,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 70,
+      "prs": 71,
       "projects": [
         {
           "name": "Chroma",
@@ -533,6 +533,12 @@
           "repo": "danielgtaylor/apisprout",
           "prs": 1,
           "logo": "danielgtaylor"
+        },
+        {
+          "name": "Fiber",
+          "repo": "gofiber/fiber",
+          "prs": 1,
+          "logo": "gofiber"
         },
         {
           "name": "Hugo",
@@ -810,13 +816,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "228",
+    "Pull requests opened": "229",
     "Merged": "116",
-    "Under review": "101",
+    "Under review": "102",
     "Features built": "31",
-    "Projects I contribute to": "77",
+    "Projects I contribute to": "78",
     "Issue investigations posted": "1",
-    "Issues filed": "136"
+    "Issues filed": "137"
   },
   "contributing_to": [
     {
@@ -1432,6 +1438,18 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "Fiber",
+      "repo": "gofiber/fiber",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/gofiber/fiber/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "gofiber"
+    },
+    {
       "name": "Sequelize",
       "repo": "sequelize/sequelize",
       "prs": 1,
@@ -1745,6 +1763,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-26",
+      "project": "Fiber",
+      "what": "Replies that pick their format by a short name such as \"json\" now carry a valid content type",
+      "url": "https://github.com/gofiber/fiber/pull/5173",
+      "ref": "gofiber/fiber#5173",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gofiber",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "OpenPDF",
@@ -4366,6 +4395,23 @@
     },
     {
       "date": "2026-12-26",
+      "project": "Fiber",
+      "repo": "gofiber/fiber",
+      "what": "🐛 [Bug]: Format sends \"json\" as the Content-Type for a MediaType given as an extension",
+      "url": "https://github.com/gofiber/fiber/issues/5172",
+      "ref": "gofiber/fiber#5172",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gofiber/fiber#5173",
+        "url": "https://github.com/gofiber/fiber/pull/5173",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gofiber"
+    },
+    {
+      "date": "2026-12-26",
       "project": "K9s",
       "repo": "derailed/k9s",
       "what": "Network policy list hides port ranges and rules that allow every namespace",
@@ -6587,6 +6633,12 @@
       "area": "APIs & OpenAPI",
       "projects": [
         {
+          "name": "Fiber",
+          "url": "https://github.com/gofiber/fiber",
+          "logo": "gofiber",
+          "monogram": "Fi"
+        },
+        {
           "name": "go-grpc-middleware",
           "url": "https://github.com/grpc-ecosystem/go-grpc-middleware",
           "logo": "grpc-ecosystem",
@@ -7198,7 +7250,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2454,
+    "total": 2460,
     "weeks": [
       [
         {
@@ -9527,7 +9579,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 225,
+          "count": 231,
           "level": 4,
           "weekday": 6
         }
