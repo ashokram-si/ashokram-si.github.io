@@ -91,6 +91,11 @@
       "logo": "LibrePDF"
     },
     {
+      "name": "go-grpc-middleware",
+      "repo": "grpc-ecosystem/go-grpc-middleware",
+      "logo": "grpc-ecosystem"
+    },
+    {
       "name": "Hutool",
       "repo": "chinabugotech/hutool",
       "logo": "chinabugotech"
@@ -772,8 +777,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "223",
-    "Merged": "107",
-    "Under review": "105",
+    "Merged": "108",
+    "Under review": "104",
     "Features built": "31",
     "Projects I contribute to": "73",
     "Issue investigations posted": "1",
@@ -1141,6 +1146,18 @@
       "logo": "rest-sh"
     },
     {
+      "name": "go-grpc-middleware",
+      "repo": "grpc-ecosystem/go-grpc-middleware",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/grpc-ecosystem/go-grpc-middleware/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "grpc-ecosystem"
+    },
+    {
       "name": "Pebble",
       "repo": "PebbleTemplates/pebble",
       "prs": 1,
@@ -1415,18 +1432,6 @@
       "link": "https://github.com/Automattic/mongoose/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "Automattic-mongoose"
-    },
-    {
-      "name": "go-grpc-middleware",
-      "repo": "grpc-ecosystem/go-grpc-middleware",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/grpc-ecosystem/go-grpc-middleware/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "grpc-ecosystem"
     },
     {
       "name": "Nuclei",
@@ -1766,7 +1771,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "grpc-ecosystem",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -4255,7 +4260,7 @@
       "fix": {
         "ref": "grpc-ecosystem/go-grpc-middleware#862",
         "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/862",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "grpc-ecosystem"
@@ -6934,7 +6939,7 @@
     "total": 25
   },
   "calendar": {
-    "total": 2368,
+    "total": 2370,
     "weeks": [
       [
         {
@@ -9263,7 +9268,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 146,
+          "count": 148,
           "level": 4,
           "weekday": 6
         }
