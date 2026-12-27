@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 102
+      "count": 106
     },
     {
       "name": "C++",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 142,
+      "count": 144,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -315,7 +315,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 102,
+      "prs": 106,
       "projects": [
         {
           "name": "CADCraft",
@@ -388,6 +388,12 @@
           "repo": "storytold/wordcraft",
           "prs": 4,
           "logo": "storytold-wordcraft"
+        },
+        {
+          "name": "xan",
+          "repo": "medialab/xan",
+          "prs": 4,
+          "logo": "medialab"
         },
         {
           "name": "DeckCraft",
@@ -895,13 +901,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "247",
+    "Pull requests opened": "251",
     "Merged": "126",
-    "Under review": "110",
+    "Under review": "114",
     "Features built": "36",
-    "Projects I contribute to": "85",
+    "Projects I contribute to": "86",
     "Issue investigations posted": "1",
-    "Issues filed": "154"
+    "Issues filed": "160"
   },
   "contributing_to": [
     {
@@ -1505,6 +1511,18 @@
       "logo": "itchyny"
     },
     {
+      "name": "xan",
+      "repo": "medialab/xan",
+      "prs": 4,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/medialab/xan/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "medialab"
+    },
+    {
       "name": "hadolint",
       "repo": "hadolint/hadolint",
       "prs": 3,
@@ -1926,6 +1944,50 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "what": "The window function lag sees the right row index when lead is used in the same command",
+      "url": "https://github.com/medialab/xan/pull/1314",
+      "ref": "medialab/xan#1314",
+      "kind": "pr",
+      "feature": false,
+      "logo": "medialab",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "what": "Numeric sort, merge and join on several columns no longer stop at the first cell that is not a number",
+      "url": "https://github.com/medialab/xan/pull/1313",
+      "ref": "medialab/xan#1313",
+      "kind": "pr",
+      "feature": false,
+      "logo": "medialab",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "what": "The window function lead returns its default value near the end of a file or group",
+      "url": "https://github.com/medialab/xan/pull/1310",
+      "ref": "medialab/xan#1310",
+      "kind": "pr",
+      "feature": false,
+      "logo": "medialab",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "what": "xan join on sorted files no longer loses rows, matches wrong rows or crashes, and full joins keep rows with an empty key",
+      "url": "https://github.com/medialab/xan/pull/1309",
+      "ref": "medialab/xan#1309",
+      "kind": "pr",
+      "feature": false,
+      "logo": "medialab",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "Pygments",
@@ -4756,6 +4818,108 @@
     },
     {
       "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "lag sees the wrong row index when lead is also used",
+      "url": "https://github.com/medialab/xan/issues/1312",
+      "ref": "medialab/xan#1312",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1314",
+        "url": "https://github.com/medialab/xan/pull/1314",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "Numeric sort on several columns stops at the first cell that is not a number",
+      "url": "https://github.com/medialab/xan/issues/1311",
+      "ref": "medialab/xan#1311",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1313",
+        "url": "https://github.com/medialab/xan/pull/1313",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "xan join --sorted gives wrong rows or panics when keys are not at the same position",
+      "url": "https://github.com/medialab/xan/issues/1308",
+      "ref": "medialab/xan#1308",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1309",
+        "url": "https://github.com/medialab/xan/pull/1309",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "xan join --strict is ignored with -S/--sorted",
+      "url": "https://github.com/medialab/xan/issues/1307",
+      "ref": "medialab/xan#1307",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1309",
+        "url": "https://github.com/medialab/xan/pull/1309",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "Default value of lead is ignored when there are fewer rows than the offset",
+      "url": "https://github.com/medialab/xan/issues/1306",
+      "ref": "medialab/xan#1306",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1310",
+        "url": "https://github.com/medialab/xan/pull/1310",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "xan join --full drops left rows with an empty key",
+      "url": "https://github.com/medialab/xan/issues/1305",
+      "ref": "medialab/xan#1305",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1309",
+        "url": "https://github.com/medialab/xan/pull/1309",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
       "project": "hadolint",
       "repo": "hadolint/hadolint",
       "what": "DL3018, DL3033, DL3037: option values are reported as packages without a version",
@@ -7372,6 +7536,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "xan",
+          "url": "https://github.com/medialab/xan",
+          "logo": "medialab",
+          "monogram": "Xa"
+        },
+        {
           "name": "Pygments",
           "url": "https://github.com/pygments/pygments",
           "logo": "pygments",
@@ -7930,7 +8100,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2827,
+    "total": 2857,
     "weeks": [
       [
         {
@@ -9846,7 +10016,7 @@
         {
           "date": "2026-10-28",
           "count": 91,
-          "level": 2,
+          "level": 1,
           "weekday": 3
         },
         {
@@ -10223,7 +10393,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 343,
+          "count": 373,
           "level": 4,
           "weekday": 0
         }
