@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 77
+      "count": 79
     },
     {
       "name": "JavaScript",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 134,
+      "count": 135,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -462,7 +462,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 77,
+      "prs": 79,
       "projects": [
         {
           "name": "Chroma",
@@ -579,10 +579,22 @@
           "logo": "projectdiscovery"
         },
         {
+          "name": "TFLint",
+          "repo": "terraform-linters/tflint",
+          "prs": 1,
+          "logo": "terraform-linters"
+        },
+        {
           "name": "Vulcain",
           "repo": "dunglas/vulcain",
           "prs": 1,
           "logo": "dunglas"
+        },
+        {
+          "name": "dasel",
+          "repo": "TomWright/dasel",
+          "prs": 1,
+          "logo": "TomWright"
         },
         {
           "name": "editorconfig-checker",
@@ -848,13 +860,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "235",
+    "Pull requests opened": "237",
     "Merged": "125",
-    "Under review": "99",
+    "Under review": "101",
     "Features built": "34",
-    "Projects I contribute to": "80",
+    "Projects I contribute to": "82",
     "Issue investigations posted": "1",
-    "Issues filed": "140"
+    "Issues filed": "143"
   },
   "contributing_to": [
     {
@@ -1542,6 +1554,30 @@
       "logo": "storytold-filmcraft"
     },
     {
+      "name": "TFLint",
+      "repo": "terraform-linters/tflint",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/terraform-linters/tflint/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "terraform-linters"
+    },
+    {
+      "name": "dasel",
+      "repo": "TomWright/dasel",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/TomWright/dasel/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "TomWright"
+    },
+    {
       "name": "Fiber",
       "repo": "gofiber/fiber",
       "prs": 1,
@@ -1819,6 +1855,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "TFLint",
+      "what": "Warnings in the editor no longer mix up files with the same name from different Terraform modules",
+      "url": "https://github.com/terraform-linters/tflint/pull/2761",
+      "ref": "terraform-linters/tflint#2761",
+      "kind": "pr",
+      "feature": false,
+      "logo": "terraform-linters",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "dasel",
+      "what": "Queries that combine \"and\" with \"or\" no longer leave out matching records",
+      "url": "https://github.com/TomWright/dasel/pull/636",
+      "ref": "TomWright/dasel#636",
+      "kind": "pr",
+      "feature": false,
+      "logo": "TomWright",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "editorconfig-checker",
@@ -4419,6 +4477,23 @@
   "issues": [
     {
       "date": "2026-12-27",
+      "project": "TFLint",
+      "repo": "terraform-linters/tflint",
+      "what": "Language server mixes up files with the same name in different modules",
+      "url": "https://github.com/terraform-linters/tflint/issues/2760",
+      "ref": "terraform-linters/tflint#2760",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "terraform-linters/tflint#2761",
+        "url": "https://github.com/terraform-linters/tflint/pull/2761",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "terraform-linters"
+    },
+    {
+      "date": "2026-12-27",
       "project": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "what": "html: smart quotes before emphasis, code or a link are turned the wrong way",
@@ -4467,6 +4542,36 @@
       },
       "status": "OPEN",
       "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "dasel",
+      "repo": "TomWright/dasel",
+      "what": "Writing INI adds a second copy of sections like [server.tls]",
+      "url": "https://github.com/TomWright/dasel/issues/637",
+      "ref": "TomWright/dasel#637",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "TomWright"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "dasel",
+      "repo": "TomWright/dasel",
+      "what": "&& and || have the same precedence, so a || b && c is read as (a || b) && c",
+      "url": "https://github.com/TomWright/dasel/issues/634",
+      "ref": "TomWright/dasel#634",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "TomWright/dasel#636",
+        "url": "https://github.com/TomWright/dasel/pull/636",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "TomWright"
     },
     {
       "date": "2026-12-26",
@@ -6907,6 +7012,18 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "TFLint",
+          "url": "https://github.com/terraform-linters/tflint",
+          "logo": "terraform-linters",
+          "monogram": "TFL"
+        },
+        {
+          "name": "dasel",
+          "url": "https://github.com/TomWright/dasel",
+          "logo": "TomWright",
+          "monogram": "Da"
+        },
+        {
           "name": "editorconfig-checker",
           "url": "https://github.com/editorconfig-checker/editorconfig-checker",
           "logo": "editorconfig-checker",
@@ -7435,7 +7552,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2619,
+    "total": 2633,
     "weeks": [
       [
         {
@@ -9728,7 +9845,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 136,
+          "count": 150,
           "level": 3,
           "weekday": 0
         }
