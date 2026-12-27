@@ -191,6 +191,11 @@
       "logo": "oapi-codegen"
     },
     {
+      "name": "Awesome LLM Apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "logo": "Shubhamsaboo"
+    },
+    {
       "name": "go-rest-template",
       "repo": "antoniopaya22/go-rest-template",
       "logo": "antoniopaya22"
@@ -885,8 +890,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "243",
-    "Merged": "125",
-    "Under review": "107",
+    "Merged": "126",
+    "Under review": "106",
     "Features built": "35",
     "Projects I contribute to": "84",
     "Issue investigations posted": "1",
@@ -1350,6 +1355,18 @@
       "logo": "PebbleTemplates"
     },
     {
+      "name": "Awesome LLM Apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/Shubhamsaboo/awesome-llm-apps/graphs/contributors",
+      "state": "listed",
+      "logo": "Shubhamsaboo"
+    },
+    {
       "name": "AnythingLLM",
       "repo": "Mintplex-Labs/anything-llm",
       "prs": 1,
@@ -1732,18 +1749,6 @@
       "link": "https://github.com/dunglas/vulcain/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "dunglas"
-    },
-    {
-      "name": "Awesome LLM Apps",
-      "repo": "Shubhamsaboo/awesome-llm-apps",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/Shubhamsaboo/awesome-llm-apps/graphs/contributors",
-      "state": "listed",
-      "logo": "Shubhamsaboo"
     },
     {
       "name": "openapigenerator",
@@ -3078,7 +3083,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "Shubhamsaboo",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -6273,7 +6278,7 @@
       "fix": {
         "ref": "Shubhamsaboo/awesome-llm-apps#1633",
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1633",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "Shubhamsaboo"
@@ -7776,7 +7781,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2763,
+    "total": 2766,
     "weeks": [
       [
         {
@@ -10069,7 +10074,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 279,
+          "count": 282,
           "level": 4,
           "weekday": 0
         }
