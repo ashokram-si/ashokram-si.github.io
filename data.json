@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 116
+      "count": 117
     },
     {
       "name": "C++",
@@ -59,11 +59,11 @@
       "name": "Pull Shark",
       "tier": "x3",
       "earned": "2026-12-27",
-      "note": "134 merged pull requests, 125 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
+      "note": "163 merged pull requests, 135 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 156,
+      "count": 163,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -91,6 +91,11 @@
       "logo": "pygments"
     },
     {
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "logo": "gomarkdown"
+    },
+    {
       "name": "Fiber",
       "repo": "gofiber/fiber",
       "logo": "gofiber"
@@ -114,11 +119,6 @@
       "name": "Mongoose",
       "repo": "Automattic/mongoose",
       "logo": "Automattic-mongoose"
-    },
-    {
-      "name": "gomarkdown",
-      "repo": "gomarkdown/markdown",
-      "logo": "gomarkdown"
     },
     {
       "name": "go-grpc-middleware",
@@ -325,7 +325,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 116,
+      "prs": 117,
       "projects": [
         {
           "name": "CADCraft",
@@ -336,7 +336,7 @@
         {
           "name": "DesignCraft",
           "repo": "storytold/designcraft",
-          "prs": 12,
+          "prs": 13,
           "logo": "storytold-designcraft"
         },
         {
@@ -929,13 +929,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "265",
-    "Merged": "130",
-    "Under review": "124",
+    "Pull requests opened": "266",
+    "Merged": "134",
+    "Under review": "121",
     "Features built": "38",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
-    "Issues filed": "173"
+    "Issues filed": "174"
   },
   "contributing_to": [
     {
@@ -949,6 +949,18 @@
       "link": "https://github.com/alecthomas/chroma/graphs/contributors",
       "state": "listed",
       "logo": "alecthomas"
+    },
+    {
+      "name": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "prs": 12,
+      "merged": 12,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
+      "state": "listed",
+      "logo": "gomarkdown"
     },
     {
       "name": "OpenPDF",
@@ -973,18 +985,6 @@
       "link": "https://github.com/storytold/cadcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-cadcraft"
-    },
-    {
-      "name": "gomarkdown",
-      "repo": "gomarkdown/markdown",
-      "prs": 12,
-      "merged": 8,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
-      "state": "listed",
-      "logo": "gomarkdown"
     },
     {
       "name": "StencilCraft",
@@ -1025,7 +1025,7 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 12,
+      "prs": 13,
       "merged": 4,
       "closed": 0,
       "features": 5,
@@ -2011,6 +2011,17 @@
     {
       "date": "2026-12-27",
       "project": "DesignCraft",
+      "what": "The line above a paragraph stays when the paragraph does not fit in its frame; it vanished with the first line that did not fit",
+      "url": "https://github.com/storytold/designcraft/pull/5084",
+      "ref": "storytold/designcraft#5084",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "DesignCraft",
       "what": "Lines above and below a paragraph move with the text in a frame set to centre, bottom or justify; they stayed near the top",
       "url": "https://github.com/storytold/designcraft/pull/5082",
       "ref": "storytold/designcraft#5082",
@@ -2358,7 +2369,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2369,7 +2380,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2380,7 +2391,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2391,7 +2402,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "gomarkdown",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -4957,6 +4968,23 @@
       "date": "2026-12-27",
       "project": "DesignCraft",
       "repo": "storytold/designcraft",
+      "what": "The rule above a paragraph disappears when the paragraph is overset",
+      "url": "https://github.com/storytold/designcraft/issues/5083",
+      "ref": "storytold/designcraft#5083",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/designcraft#5084",
+        "url": "https://github.com/storytold/designcraft/pull/5084",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-designcraft"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "DesignCraft",
+      "repo": "storytold/designcraft",
       "what": "Paragraph rules stay behind when Vertical Justification moves the text",
       "url": "https://github.com/storytold/designcraft/issues/5081",
       "ref": "storytold/designcraft#5081",
@@ -5395,9 +5423,9 @@
       "fix": {
         "ref": "gomarkdown/markdown#503",
         "url": "https://github.com/gomarkdown/markdown/pull/503",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "gomarkdown"
     },
     {
@@ -5412,9 +5440,9 @@
       "fix": {
         "ref": "gomarkdown/markdown#501",
         "url": "https://github.com/gomarkdown/markdown/pull/501",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "gomarkdown"
     },
     {
@@ -5429,9 +5457,9 @@
       "fix": {
         "ref": "gomarkdown/markdown#499",
         "url": "https://github.com/gomarkdown/markdown/pull/499",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "gomarkdown"
     },
     {
@@ -8553,7 +8581,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3135,
+    "total": 3231,
     "weeks": [
       [
         {
@@ -10846,7 +10874,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 648,
+          "count": 744,
           "level": 4,
           "weekday": 0
         }
