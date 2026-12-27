@@ -5062,7 +5062,7 @@
       "feature": true,
       "fix": null,
       "status": "OPEN",
-      "logo": null
+      "logo": "py-pdf"
     },
     {
       "date": "2026-12-27",
@@ -8553,7 +8553,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3132,
+    "total": 3135,
     "weeks": [
       [
         {
@@ -10846,7 +10846,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 645,
+          "count": 648,
           "level": 4,
           "weekday": 0
         }
