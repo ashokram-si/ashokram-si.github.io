@@ -54,10 +54,10 @@
       "name": "Pull Shark",
       "tier": "x3",
       "earned": "2026-12-27",
-      "note": "134 merged pull requests, 125 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver first seen 2026-12-27); gold at 1024",
+      "note": "134 merged pull requests, 125 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
-      "unlocked_by": "quarkusio/quarkus#57866",
+      "unlocked_by": "ashokram-si/open-pa#4",
       "count": 134,
       "level": 3,
       "next": 1024,
@@ -7435,7 +7435,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2617,
+    "total": 2619,
     "weeks": [
       [
         {
@@ -9728,7 +9728,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 134,
+          "count": 136,
           "level": 3,
           "weekday": 0
         }
