@@ -44,6 +44,11 @@
       "count": 5
     },
     {
+      "name": "Haskell",
+      "logo": null,
+      "count": 3
+    },
+    {
       "name": "Julia",
       "logo": "assets/lang/julia-original.svg",
       "count": 1
@@ -58,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 135,
+      "count": 136,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -825,6 +830,19 @@
       ]
     },
     {
+      "name": "Haskell",
+      "logo": null,
+      "prs": 3,
+      "projects": [
+        {
+          "name": "hadolint",
+          "repo": "hadolint/hadolint",
+          "prs": 3,
+          "logo": "hadolint"
+        }
+      ]
+    },
+    {
       "name": "C++",
       "logo": "assets/lang/cplusplus-original.svg",
       "prs": 1,
@@ -860,13 +878,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "237",
+    "Pull requests opened": "240",
     "Merged": "125",
-    "Under review": "101",
+    "Under review": "104",
     "Features built": "34",
-    "Projects I contribute to": "82",
+    "Projects I contribute to": "83",
     "Issue investigations posted": "1",
-    "Issues filed": "143"
+    "Issues filed": "146"
   },
   "contributing_to": [
     {
@@ -1446,6 +1464,18 @@
       "logo": "itchyny"
     },
     {
+      "name": "hadolint",
+      "repo": "hadolint/hadolint",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/hadolint/hadolint/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "hadolint"
+    },
+    {
       "name": "Pillow",
       "repo": "python-pillow/Pillow",
       "prs": 3,
@@ -1855,6 +1885,39 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "hadolint",
+      "what": "Packages without a version are found again after a short flag with its value attached, as in apt-get install -tstable curl (apt, dnf, apk and pip rules)",
+      "url": "https://github.com/hadolint/hadolint/pull/1322",
+      "ref": "hadolint/hadolint#1322",
+      "kind": "pr",
+      "feature": false,
+      "logo": "hadolint",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "hadolint",
+      "what": "Ruby gems without a version are no longer missed after options such as -f or --conservative",
+      "url": "https://github.com/hadolint/hadolint/pull/1321",
+      "ref": "hadolint/hadolint#1321",
+      "kind": "pr",
+      "feature": false,
+      "logo": "hadolint",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "hadolint",
+      "what": "Values of pip install options and local projects with extras are no longer reported as unpinned packages",
+      "url": "https://github.com/hadolint/hadolint/pull/1318",
+      "ref": "hadolint/hadolint#1318",
+      "kind": "pr",
+      "feature": false,
+      "logo": "hadolint",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "TFLint",
@@ -4494,6 +4557,57 @@
     },
     {
       "date": "2026-12-27",
+      "project": "hadolint",
+      "repo": "hadolint/hadolint",
+      "what": "Packages after a short flag with an attached value are not checked (DL3008, DL3013, DL3018, DL3041)",
+      "url": "https://github.com/hadolint/hadolint/issues/1320",
+      "ref": "hadolint/hadolint#1320",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "hadolint/hadolint#1322",
+        "url": "https://github.com/hadolint/hadolint/pull/1322",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "hadolint"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "hadolint",
+      "repo": "hadolint/hadolint",
+      "what": "DL3028: gems after an option without a value are not checked",
+      "url": "https://github.com/hadolint/hadolint/issues/1319",
+      "ref": "hadolint/hadolint#1319",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "hadolint/hadolint#1321",
+        "url": "https://github.com/hadolint/hadolint/pull/1321",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "hadolint"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "hadolint",
+      "repo": "hadolint/hadolint",
+      "what": "DL3013: option values and local projects with extras are reported as unpinned packages",
+      "url": "https://github.com/hadolint/hadolint/issues/1317",
+      "ref": "hadolint/hadolint#1317",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "hadolint/hadolint#1318",
+        "url": "https://github.com/hadolint/hadolint/pull/1318",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "hadolint"
+    },
+    {
+      "date": "2026-12-27",
       "project": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "what": "html: smart quotes before emphasis, code or a link are turned the wrong way",
@@ -7012,6 +7126,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "hadolint",
+          "url": "https://github.com/hadolint/hadolint",
+          "logo": "hadolint",
+          "monogram": "Ha"
+        },
+        {
           "name": "TFLint",
           "url": "https://github.com/terraform-linters/tflint",
           "logo": "terraform-linters",
@@ -7552,7 +7672,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2636,
+    "total": 2655,
     "weeks": [
       [
         {
@@ -9845,7 +9965,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 153,
+          "count": 172,
           "level": 3,
           "weekday": 0
         }
