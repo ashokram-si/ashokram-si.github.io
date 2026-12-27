@@ -21,7 +21,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "count": 9
+      "count": 11
     },
     {
       "name": "TypeScript",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 138,
+      "count": 141,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -758,7 +758,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "prs": 9,
+      "prs": 11,
       "projects": [
         {
           "name": "Meltano",
@@ -771,6 +771,12 @@
           "repo": "python-pillow/Pillow",
           "prs": 3,
           "logo": "python-pillow"
+        },
+        {
+          "name": "isort",
+          "repo": "PyCQA/isort",
+          "prs": 2,
+          "logo": "PyCQA"
         },
         {
           "name": "Awesome LLM Apps",
@@ -878,13 +884,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "241",
+    "Pull requests opened": "243",
     "Merged": "125",
-    "Under review": "105",
+    "Under review": "107",
     "Features built": "35",
-    "Projects I contribute to": "83",
+    "Projects I contribute to": "84",
     "Issue investigations posted": "1",
-    "Issues filed": "147"
+    "Issues filed": "149"
   },
   "contributing_to": [
     {
@@ -1524,6 +1530,18 @@
       "logo": "goadesign"
     },
     {
+      "name": "isort",
+      "repo": "PyCQA/isort",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/PyCQA/isort/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "PyCQA"
+    },
+    {
       "name": "oasdiff",
       "repo": "oasdiff/oasdiff",
       "prs": 2,
@@ -1723,8 +1741,8 @@
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/Shubhamsaboo/awesome-llm-apps/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "link": "https://github.com/Shubhamsaboo/awesome-llm-apps/graphs/contributors",
+      "state": "listed",
       "logo": "Shubhamsaboo"
     },
     {
@@ -1885,6 +1903,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "isort",
+      "what": "float_to_top no longer moves the shebang, encoding line or license comment below an import, which stopped scripts from running",
+      "url": "https://github.com/PyCQA/isort/pull/2933",
+      "ref": "PyCQA/isort#2933",
+      "kind": "pr",
+      "feature": false,
+      "logo": "PyCQA",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "isort",
+      "what": "A section heading above a comment is no longer written twice, so isort --check passes on a file isort has just sorted",
+      "url": "https://github.com/PyCQA/isort/pull/2931",
+      "ref": "PyCQA/isort#2931",
+      "kind": "pr",
+      "feature": false,
+      "logo": "PyCQA",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "DesignCraft",
@@ -4712,6 +4752,40 @@
       "logo": "TomWright"
     },
     {
+      "date": "2026-12-27",
+      "project": "isort",
+      "repo": "PyCQA/isort",
+      "what": "float_to_top puts imports above the shebang and the encoding line",
+      "url": "https://github.com/PyCQA/isort/issues/2932",
+      "ref": "PyCQA/isort#2932",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "PyCQA/isort#2933",
+        "url": "https://github.com/PyCQA/isort/pull/2933",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "PyCQA"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "isort",
+      "repo": "PyCQA/isort",
+      "what": "A section heading is written twice when the first import has a comment above it",
+      "url": "https://github.com/PyCQA/isort/issues/2930",
+      "ref": "PyCQA/isort#2930",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "PyCQA/isort#2931",
+        "url": "https://github.com/PyCQA/isort/pull/2931",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "PyCQA"
+    },
+    {
       "date": "2026-12-26",
       "project": "Svelte",
       "repo": "sveltejs/svelte",
@@ -6201,7 +6275,7 @@
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1633",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "Shubhamsaboo"
     },
     {
@@ -7150,6 +7224,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "isort",
+          "url": "https://github.com/PyCQA/isort",
+          "logo": "PyCQA",
+          "monogram": "Is"
+        },
+        {
           "name": "hadolint",
           "url": "https://github.com/hadolint/hadolint",
           "logo": "hadolint",
@@ -7696,7 +7776,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2726,
+    "total": 2763,
     "weeks": [
       [
         {
@@ -9668,7 +9748,7 @@
         {
           "date": "2026-11-06",
           "count": 67,
-          "level": 2,
+          "level": 1,
           "weekday": 5
         },
         {
@@ -9788,7 +9868,7 @@
         {
           "date": "2026-11-25",
           "count": 69,
-          "level": 2,
+          "level": 1,
           "weekday": 3
         },
         {
@@ -9963,7 +10043,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 295,
+          "count": 296,
           "level": 4,
           "weekday": 3
         },
@@ -9976,7 +10056,7 @@
         {
           "date": "2026-12-25",
           "count": 199,
-          "level": 4,
+          "level": 3,
           "weekday": 5
         },
         {
@@ -9989,7 +10069,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 243,
+          "count": 279,
           "level": 4,
           "weekday": 0
         }
