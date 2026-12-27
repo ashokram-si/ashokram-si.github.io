@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 76
+      "count": 77
     },
     {
       "name": "JavaScript",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 133,
+      "count": 134,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -462,7 +462,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 76,
+      "prs": 77,
       "projects": [
         {
           "name": "Chroma",
@@ -583,6 +583,12 @@
           "repo": "dunglas/vulcain",
           "prs": 1,
           "logo": "dunglas"
+        },
+        {
+          "name": "editorconfig-checker",
+          "repo": "editorconfig-checker/editorconfig-checker",
+          "prs": 1,
+          "logo": "editorconfig-checker"
         },
         {
           "name": "go-grpc-middleware",
@@ -842,11 +848,11 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "234",
+    "Pull requests opened": "235",
     "Merged": "125",
-    "Under review": "98",
-    "Features built": "33",
-    "Projects I contribute to": "79",
+    "Under review": "99",
+    "Features built": "34",
+    "Projects I contribute to": "80",
     "Issue investigations posted": "1",
     "Issues filed": "140"
   },
@@ -1404,6 +1410,18 @@
       "logo": "meltano"
     },
     {
+      "name": "editorconfig-checker",
+      "repo": "editorconfig-checker/editorconfig-checker",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/editorconfig-checker/editorconfig-checker/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "editorconfig-checker"
+    },
+    {
       "name": "gojq",
       "repo": "itchyny/gojq",
       "prs": 1,
@@ -1801,6 +1819,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "editorconfig-checker",
+      "what": "Comments in a file can turn off a single check, such as line length for one table, instead of all checks at once",
+      "url": "https://github.com/editorconfig-checker/editorconfig-checker/pull/688",
+      "ref": "editorconfig-checker/editorconfig-checker#688",
+      "kind": "pr",
+      "feature": true,
+      "logo": "editorconfig-checker",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "gomarkdown",
@@ -6878,6 +6907,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "editorconfig-checker",
+          "url": "https://github.com/editorconfig-checker/editorconfig-checker",
+          "logo": "editorconfig-checker",
+          "monogram": "EC"
+        },
+        {
           "name": "gojq",
           "url": "https://github.com/itchyny/gojq",
           "logo": "itchyny",
@@ -7400,7 +7435,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2591,
+    "total": 2611,
     "weeks": [
       [
         {
@@ -9693,8 +9728,8 @@
       [
         {
           "date": "2026-12-27",
-          "count": 108,
-          "level": 2,
+          "count": 128,
+          "level": 3,
           "weekday": 0
         }
       ]
