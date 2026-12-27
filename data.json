@@ -59,7 +59,7 @@
       "name": "Pull Shark",
       "tier": "x3",
       "earned": "2026-12-27",
-      "note": "163 merged pull requests, 135 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
+      "note": "168 merged pull requests, 137 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
@@ -930,8 +930,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "267",
-    "Merged": "135",
-    "Under review": "121",
+    "Merged": "137",
+    "Under review": "119",
     "Features built": "38",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -987,6 +987,18 @@
       "logo": "storytold-cadcraft"
     },
     {
+      "name": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "prs": 14,
+      "merged": 7,
+      "closed": 0,
+      "features": 5,
+      "comments": 0,
+      "link": "https://github.com/storytold/designcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-designcraft"
+    },
+    {
       "name": "StencilCraft",
       "repo": "storytold/stencilcraft",
       "prs": 7,
@@ -997,18 +1009,6 @@
       "link": "https://github.com/storytold/stencilcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-stencilcraft"
-    },
-    {
-      "name": "DesignCraft",
-      "repo": "storytold/designcraft",
-      "prs": 14,
-      "merged": 5,
-      "closed": 0,
-      "features": 5,
-      "comments": 0,
-      "link": "https://github.com/storytold/designcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-designcraft"
     },
     {
       "name": "SoundCraft",
@@ -2028,7 +2028,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-designcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2039,7 +2039,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-designcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -4987,7 +4987,7 @@
       "fix": {
         "ref": "storytold/designcraft#5084",
         "url": "https://github.com/storytold/designcraft/pull/5084",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-designcraft"
@@ -5004,7 +5004,7 @@
       "fix": {
         "ref": "storytold/designcraft#5082",
         "url": "https://github.com/storytold/designcraft/pull/5082",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "storytold-designcraft"
@@ -8592,7 +8592,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3297,
+    "total": 3299,
     "weeks": [
       [
         {
@@ -10885,7 +10885,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 810,
+          "count": 812,
           "level": 4,
           "weekday": 0
         }
