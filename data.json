@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 112
+      "count": 113
     },
     {
       "name": "C++",
@@ -320,12 +320,12 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 112,
+      "prs": 113,
       "projects": [
         {
           "name": "CADCraft",
           "repo": "storytold/cadcraft",
-          "prs": 11,
+          "prs": 12,
           "logo": "storytold-cadcraft"
         },
         {
@@ -918,9 +918,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "259",
+    "Pull requests opened": "260",
     "Merged": "128",
-    "Under review": "120",
+    "Under review": "121",
     "Features built": "37",
     "Projects I contribute to": "88",
     "Issue investigations posted": "1",
@@ -954,7 +954,7 @@
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
-      "prs": 11,
+      "prs": 12,
       "merged": 9,
       "closed": 0,
       "features": 1,
@@ -1985,6 +1985,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "CADCraft",
+      "what": "A typed @ point in a grip edit is measured from the grip, also with Copy, Base point and Reference",
+      "url": "https://github.com/storytold/cadcraft/pull/5216",
+      "ref": "storytold/cadcraft#5216",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "tablewriter",
@@ -8411,7 +8422,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3025,
+    "total": 3029,
     "weeks": [
       [
         {
@@ -10704,7 +10715,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 541,
+          "count": 545,
           "level": 4,
           "weekday": 0
         }
