@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 165,
+      "count": 168,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -4989,7 +4989,7 @@
         "url": "https://github.com/storytold/designcraft/pull/5084",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-designcraft"
     },
     {
@@ -5006,7 +5006,7 @@
         "url": "https://github.com/storytold/designcraft/pull/5082",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-designcraft"
     },
     {
@@ -7447,7 +7447,7 @@
       "kind": "issue",
       "feature": false,
       "fix": null,
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-anicraft"
     },
     {
@@ -8592,7 +8592,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3285,
+    "total": 3294,
     "weeks": [
       [
         {
@@ -10885,7 +10885,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 798,
+          "count": 807,
           "level": 4,
           "weekday": 0
         }
