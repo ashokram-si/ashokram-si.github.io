@@ -54,11 +54,11 @@
       "name": "Pull Shark",
       "tier": "x2",
       "earned": "2026-11-05",
-      "note": "120 merged pull requests (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze with quarkusio/quarkus#57866); silver at 128",
+      "note": "125 merged pull requests (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze with quarkusio/quarkus#57866); silver at 128",
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 120,
+      "count": 126,
       "level": 2,
       "next": 128,
       "unit": "merged PRs",
@@ -96,6 +96,11 @@
       "logo": "pnpm"
     },
     {
+      "name": "Mongoose",
+      "repo": "Automattic/mongoose",
+      "logo": "Automattic-mongoose"
+    },
+    {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
       "logo": "gomarkdown"
@@ -104,6 +109,11 @@
       "name": "go-grpc-middleware",
       "repo": "grpc-ecosystem/go-grpc-middleware",
       "logo": "grpc-ecosystem"
+    },
+    {
+      "name": "Nuclei",
+      "repo": "projectdiscovery/nuclei",
+      "logo": "projectdiscovery"
     },
     {
       "name": "Hutool",
@@ -119,6 +129,11 @@
       "name": "SoundCraft",
       "repo": "storytold/soundcraft",
       "logo": "storytold-soundcraft"
+    },
+    {
+      "name": "PhotoCraft",
+      "repo": "storytold/photocraft",
+      "logo": "storytold-photocraft"
     },
     {
       "name": "DesignCraft",
@@ -254,11 +269,6 @@
       "name": "EffectCraft",
       "repo": "storytold/effectcraft",
       "logo": "storytold-effectcraft"
-    },
-    {
-      "name": "PhotoCraft",
-      "repo": "storytold/photocraft",
-      "logo": "storytold-photocraft"
     },
     {
       "name": "Grafana",
@@ -827,8 +837,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "229",
-    "Merged": "120",
-    "Under review": "98",
+    "Merged": "125",
+    "Under review": "93",
     "Features built": "31",
     "Projects I contribute to": "78",
     "Issue investigations posted": "1",
@@ -906,6 +916,18 @@
       "link": "https://github.com/storytold/soundcraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-soundcraft"
+    },
+    {
+      "name": "PhotoCraft",
+      "repo": "storytold/photocraft",
+      "prs": 5,
+      "merged": 5,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/storytold/photocraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-photocraft"
     },
     {
       "name": "DesignCraft",
@@ -1026,18 +1048,6 @@
       "link": "https://github.com/tursodatabase/turso/commits?author=ashokram-si",
       "state": "merged",
       "logo": "tursodatabase"
-    },
-    {
-      "name": "PhotoCraft",
-      "repo": "storytold/photocraft",
-      "prs": 5,
-      "merged": 2,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/storytold/photocraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-photocraft"
     },
     {
       "name": "WordCraft",
@@ -1244,6 +1254,18 @@
       "logo": "pnpm"
     },
     {
+      "name": "Mongoose",
+      "repo": "Automattic/mongoose",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/Automattic/mongoose/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "Automattic-mongoose"
+    },
+    {
       "name": "go-grpc-middleware",
       "repo": "grpc-ecosystem/go-grpc-middleware",
       "prs": 1,
@@ -1254,6 +1276,18 @@
       "link": "https://github.com/grpc-ecosystem/go-grpc-middleware/commits?author=ashokram-si",
       "state": "merged",
       "logo": "grpc-ecosystem"
+    },
+    {
+      "name": "Nuclei",
+      "repo": "projectdiscovery/nuclei",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/projectdiscovery/nuclei/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "projectdiscovery"
     },
     {
       "name": "Pebble",
@@ -1530,30 +1564,6 @@
       "link": "https://github.com/sveltejs/svelte/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "sveltejs"
-    },
-    {
-      "name": "Mongoose",
-      "repo": "Automattic/mongoose",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/Automattic/mongoose/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "Automattic-mongoose"
-    },
-    {
-      "name": "Nuclei",
-      "repo": "projectdiscovery/nuclei",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "projectdiscovery"
     },
     {
       "name": "go-redis",
@@ -1870,7 +1880,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "Automattic-mongoose",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -1969,7 +1979,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "projectdiscovery",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -2101,7 +2111,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-photocraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -2123,7 +2133,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-photocraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -2343,7 +2353,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-photocraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -4466,9 +4476,9 @@
       "fix": {
         "ref": "storytold/photocraft#32536",
         "url": "https://github.com/storytold/photocraft/pull/32536",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-photocraft"
     },
     {
@@ -4534,9 +4544,9 @@
       "fix": {
         "ref": "projectdiscovery/nuclei#9135",
         "url": "https://github.com/projectdiscovery/nuclei/pull/9135",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "projectdiscovery"
     },
     {
@@ -4755,9 +4765,9 @@
       "fix": {
         "ref": "Automattic/mongoose#16923",
         "url": "https://github.com/Automattic/mongoose/pull/16923",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "Automattic-mongoose"
     },
     {
@@ -5408,7 +5418,7 @@
       "kind": "issue",
       "feature": false,
       "fix": null,
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "oapi-codegen"
     },
     {
@@ -7260,52 +7270,8 @@
     "total": 26
   },
   "calendar": {
-    "total": 2478,
+    "total": 2493,
     "weeks": [
-      [
-        {
-          "date": "2025-12-21",
-          "count": 0,
-          "level": 0,
-          "weekday": 0
-        },
-        {
-          "date": "2025-12-22",
-          "count": 0,
-          "level": 0,
-          "weekday": 1
-        },
-        {
-          "date": "2025-12-23",
-          "count": 0,
-          "level": 0,
-          "weekday": 2
-        },
-        {
-          "date": "2025-12-24",
-          "count": 0,
-          "level": 0,
-          "weekday": 3
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0,
-          "level": 0,
-          "weekday": 4
-        },
-        {
-          "date": "2025-12-26",
-          "count": 0,
-          "level": 0,
-          "weekday": 5
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0,
-          "level": 0,
-          "weekday": 6
-        }
-      ],
       [
         {
           "date": "2025-12-28",
@@ -9583,15 +9549,23 @@
         },
         {
           "date": "2026-12-25",
-          "count": 196,
+          "count": 199,
           "level": 4,
           "weekday": 5
         },
         {
           "date": "2026-12-26",
-          "count": 248,
+          "count": 250,
           "level": 4,
           "weekday": 6
+        }
+      ],
+      [
+        {
+          "date": "2026-12-27",
+          "count": 10,
+          "level": 1,
+          "weekday": 0
         }
       ]
     ]
