@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 115
+      "count": 116
     },
     {
       "name": "C++",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 155,
+      "count": 156,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -325,7 +325,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 115,
+      "prs": 116,
       "projects": [
         {
           "name": "CADCraft",
@@ -336,7 +336,7 @@
         {
           "name": "DesignCraft",
           "repo": "storytold/designcraft",
-          "prs": 11,
+          "prs": 12,
           "logo": "storytold-designcraft"
         },
         {
@@ -929,13 +929,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "264",
+    "Pull requests opened": "265",
     "Merged": "130",
-    "Under review": "123",
+    "Under review": "124",
     "Features built": "38",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
-    "Issues filed": "171"
+    "Issues filed": "173"
   },
   "contributing_to": [
     {
@@ -1025,7 +1025,7 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 11,
+      "prs": 12,
       "merged": 4,
       "closed": 0,
       "features": 5,
@@ -2008,6 +2008,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "DesignCraft",
+      "what": "Lines above and below a paragraph move with the text in a frame set to centre, bottom or justify; they stayed near the top",
+      "url": "https://github.com/storytold/designcraft/pull/5082",
+      "ref": "storytold/designcraft#5082",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "PDFKit",
@@ -4944,6 +4955,23 @@
     },
     {
       "date": "2026-12-27",
+      "project": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "what": "Paragraph rules stay behind when Vertical Justification moves the text",
+      "url": "https://github.com/storytold/designcraft/issues/5081",
+      "ref": "storytold/designcraft#5081",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/designcraft#5082",
+        "url": "https://github.com/storytold/designcraft/pull/5082",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-designcraft"
+    },
+    {
+      "date": "2026-12-27",
       "project": "Pygments",
       "repo": "pygments/pygments",
       "what": "Swift: a quote in a multi-line string is an error",
@@ -5022,6 +5050,19 @@
       },
       "status": "RESOLVED",
       "logo": "pygments"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "fpdf2",
+      "repo": "py-pdf/fpdf2",
+      "what": "Make links follow rotation() and the other transformations",
+      "url": "https://github.com/py-pdf/fpdf2/issues/2367",
+      "ref": "py-pdf/fpdf2#2367",
+      "kind": "issue",
+      "feature": true,
+      "fix": null,
+      "status": "OPEN",
+      "logo": null
     },
     {
       "date": "2026-12-27",
@@ -8512,7 +8553,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3101,
+    "total": 3132,
     "weeks": [
       [
         {
@@ -10805,7 +10846,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 614,
+          "count": 645,
           "level": 4,
           "weekday": 0
         }
