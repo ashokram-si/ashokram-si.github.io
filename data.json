@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 72
+      "count": 74
     },
     {
       "name": "JavaScript",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 129,
+      "count": 131,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -462,7 +462,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 72,
+      "prs": 74,
       "projects": [
         {
           "name": "Chroma",
@@ -473,7 +473,7 @@
         {
           "name": "gomarkdown",
           "repo": "gomarkdown/markdown",
-          "prs": 8,
+          "prs": 10,
           "logo": "gomarkdown"
         },
         {
@@ -842,13 +842,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "230",
+    "Pull requests opened": "232",
     "Merged": "125",
-    "Under review": "94",
-    "Features built": "32",
+    "Under review": "96",
+    "Features built": "33",
     "Projects I contribute to": "79",
     "Issue investigations posted": "1",
-    "Issues filed": "137"
+    "Issues filed": "139"
   },
   "contributing_to": [
     {
@@ -890,10 +890,10 @@
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
-      "prs": 8,
+      "prs": 10,
       "merged": 8,
       "closed": 0,
-      "features": 0,
+      "features": 1,
       "comments": 0,
       "link": "https://github.com/gomarkdown/markdown/graphs/contributors",
       "state": "listed",
@@ -1801,6 +1801,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "gomarkdown",
+      "what": "Inline code after two or more stray backticks is no longer lost, and table cells after them are no longer joined",
+      "url": "https://github.com/gomarkdown/markdown/pull/499",
+      "ref": "gomarkdown/markdown#499",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "gomarkdown",
+      "what": "Task lists as on GitHub: list items that start with [ ] or [x] get a checkbox",
+      "url": "https://github.com/gomarkdown/markdown/pull/498",
+      "ref": "gomarkdown/markdown#498",
+      "kind": "pr",
+      "feature": true,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "gojq",
@@ -4345,6 +4367,36 @@
   ],
   "issues": [
     {
+      "date": "2026-12-27",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "md: a list becomes loose when text follows a code block in an item",
+      "url": "https://github.com/gomarkdown/markdown/issues/500",
+      "ref": "gomarkdown/markdown#500",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
+      "what": "Inline code after an unmatched run of backticks is lost",
+      "url": "https://github.com/gomarkdown/markdown/issues/497",
+      "ref": "gomarkdown/markdown#497",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#499",
+        "url": "https://github.com/gomarkdown/markdown/pull/499",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gomarkdown"
+    },
+    {
       "date": "2026-12-26",
       "project": "Svelte",
       "repo": "sveltejs/svelte",
@@ -5434,7 +5486,7 @@
       "kind": "issue",
       "feature": false,
       "fix": null,
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "oapi-codegen"
     },
     {
@@ -7305,7 +7357,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2526,
+    "total": 2559,
     "weeks": [
       [
         {
@@ -9598,8 +9650,8 @@
       [
         {
           "date": "2026-12-27",
-          "count": 43,
-          "level": 1,
+          "count": 76,
+          "level": 2,
           "weekday": 0
         }
       ]
