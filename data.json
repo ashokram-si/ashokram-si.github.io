@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 109
+      "count": 112
     },
     {
       "name": "C++",
@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 79
+      "count": 80
     },
     {
       "name": "JavaScript",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 145,
+      "count": 147,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -315,7 +315,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 109,
+      "prs": 112,
       "projects": [
         {
           "name": "CADCraft",
@@ -402,6 +402,12 @@
           "logo": "storytold-deckcraft"
         },
         {
+          "name": "MiniJinja",
+          "repo": "mitsuhiko/minijinja",
+          "prs": 3,
+          "logo": "mitsuhiko-minijinja"
+        },
+        {
           "name": "Craft Launcher",
           "repo": "storytold/craft-launcher",
           "prs": 2,
@@ -478,7 +484,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 79,
+      "prs": 80,
       "projects": [
         {
           "name": "Chroma",
@@ -593,6 +599,12 @@
           "repo": "projectdiscovery/nuclei",
           "prs": 1,
           "logo": "projectdiscovery"
+        },
+        {
+          "name": "SOPS",
+          "repo": "getsops/sops",
+          "prs": 1,
+          "logo": "getsops"
         },
         {
           "name": "TFLint",
@@ -901,13 +913,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "254",
+    "Pull requests opened": "258",
     "Merged": "126",
-    "Under review": "117",
-    "Features built": "36",
-    "Projects I contribute to": "86",
+    "Under review": "121",
+    "Features built": "37",
+    "Projects I contribute to": "88",
     "Issue investigations posted": "1",
-    "Issues filed": "165"
+    "Issues filed": "170"
   },
   "contributing_to": [
     {
@@ -1487,6 +1499,18 @@
       "logo": "pygments"
     },
     {
+      "name": "MiniJinja",
+      "repo": "mitsuhiko/minijinja",
+      "prs": 3,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/mitsuhiko/minijinja/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "mitsuhiko-minijinja"
+    },
+    {
       "name": "editorconfig-checker",
       "repo": "editorconfig-checker/editorconfig-checker",
       "prs": 1,
@@ -1653,6 +1677,18 @@
       "link": "https://github.com/storytold/filmcraft/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "storytold-filmcraft"
+    },
+    {
+      "name": "SOPS",
+      "repo": "getsops/sops",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/getsops/sops/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "getsops"
     },
     {
       "name": "TFLint",
@@ -1944,6 +1980,50 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "SOPS",
+      "what": "Editing an encrypted INI file no longer destroys the next secret after a value that ends in a backslash",
+      "url": "https://github.com/getsops/sops/pull/2458",
+      "ref": "getsops/sops#2458",
+      "kind": "pr",
+      "feature": false,
+      "logo": "getsops",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "MiniJinja",
+      "what": "The random filter works on ranges and slices, so range(1, 7) can roll a dice",
+      "url": "https://github.com/mitsuhiko/minijinja/pull/1139",
+      "ref": "mitsuhiko/minijinja#1139",
+      "kind": "pr",
+      "feature": false,
+      "logo": "mitsuhiko-minijinja",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "MiniJinja",
+      "what": "A plus sign in front of a value, as in Jinja2, in both Rust and Go",
+      "url": "https://github.com/mitsuhiko/minijinja/pull/1138",
+      "ref": "mitsuhiko/minijinja#1138",
+      "kind": "pr",
+      "feature": true,
+      "logo": "mitsuhiko-minijinja",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "MiniJinja",
+      "what": "Templates in Go report a wrong variable in filters and in instead of rendering nothing",
+      "url": "https://github.com/mitsuhiko/minijinja/pull/1137",
+      "ref": "mitsuhiko/minijinja#1137",
+      "kind": "pr",
+      "feature": false,
+      "logo": "mitsuhiko-minijinja",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "xan",
@@ -4851,6 +4931,70 @@
     },
     {
       "date": "2026-12-27",
+      "project": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "what": "Merged header or footer cell over an auto-hidden column loses its text or breaks the frame",
+      "url": "https://github.com/olekukonko/tablewriter/issues/498",
+      "ref": "olekukonko/tablewriter#498",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "olekukonko"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "MiniJinja",
+      "repo": "mitsuhiko/minijinja",
+      "what": "random filter fails for range() and slices",
+      "url": "https://github.com/mitsuhiko/minijinja/issues/1136",
+      "ref": "mitsuhiko/minijinja#1136",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "mitsuhiko/minijinja#1139",
+        "url": "https://github.com/mitsuhiko/minijinja/pull/1139",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "mitsuhiko-minijinja"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "MiniJinja",
+      "repo": "mitsuhiko/minijinja",
+      "what": "Unary plus is a syntax error",
+      "url": "https://github.com/mitsuhiko/minijinja/issues/1135",
+      "ref": "mitsuhiko/minijinja#1135",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "mitsuhiko/minijinja#1138",
+        "url": "https://github.com/mitsuhiko/minijinja/pull/1138",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "mitsuhiko-minijinja"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "MiniJinja",
+      "repo": "mitsuhiko/minijinja",
+      "what": "Go: filters and the in operator accept values that cannot be iterated",
+      "url": "https://github.com/mitsuhiko/minijinja/issues/1134",
+      "ref": "mitsuhiko/minijinja#1134",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "mitsuhiko/minijinja#1137",
+        "url": "https://github.com/mitsuhiko/minijinja/pull/1137",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "mitsuhiko-minijinja"
+    },
+    {
+      "date": "2026-12-27",
       "project": "xan",
       "repo": "medialab/xan",
       "what": "Wrong rest count of xan freq -a in parallel",
@@ -5150,6 +5294,23 @@
       },
       "status": "OPEN",
       "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "SOPS",
+      "repo": "getsops/sops",
+      "what": "INI: a value that ends with a backslash swallows the next key, for example in sops edit",
+      "url": "https://github.com/getsops/sops/issues/2457",
+      "ref": "getsops/sops#2457",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "getsops/sops#2458",
+        "url": "https://github.com/getsops/sops/pull/2458",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "getsops"
     },
     {
       "date": "2026-12-27",
@@ -7654,6 +7815,18 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "SOPS",
+          "url": "https://github.com/getsops/sops",
+          "logo": "getsops",
+          "monogram": "SOP"
+        },
+        {
+          "name": "MiniJinja",
+          "url": "https://github.com/mitsuhiko/minijinja",
+          "logo": "mitsuhiko-minijinja",
+          "monogram": "MJ"
+        },
+        {
           "name": "xan",
           "url": "https://github.com/medialab/xan",
           "logo": "medialab",
@@ -8218,7 +8391,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2900,
+    "total": 2981,
     "weeks": [
       [
         {
@@ -10122,7 +10295,7 @@
         {
           "date": "2026-10-26",
           "count": 105,
-          "level": 2,
+          "level": 1,
           "weekday": 1
         },
         {
@@ -10511,7 +10684,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 416,
+          "count": 497,
           "level": 4,
           "weekday": 0
         }
