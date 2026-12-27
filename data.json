@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 81
+      "count": 82
     },
     {
       "name": "JavaScript",
@@ -489,7 +489,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 81,
+      "prs": 82,
       "projects": [
         {
           "name": "Chroma",
@@ -544,6 +544,12 @@
           "repo": "projectsveltos/addon-controller",
           "prs": 2,
           "logo": "projectsveltos"
+        },
+        {
+          "name": "editorconfig-checker",
+          "repo": "editorconfig-checker/editorconfig-checker",
+          "prs": 2,
+          "logo": "editorconfig-checker"
         },
         {
           "name": "go-rest-template",
@@ -628,12 +634,6 @@
           "repo": "TomWright/dasel",
           "prs": 1,
           "logo": "TomWright"
-        },
-        {
-          "name": "editorconfig-checker",
-          "repo": "editorconfig-checker/editorconfig-checker",
-          "prs": 1,
-          "logo": "editorconfig-checker"
         },
         {
           "name": "go-grpc-middleware",
@@ -918,10 +918,10 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "260",
+    "Pull requests opened": "261",
     "Merged": "128",
-    "Under review": "121",
-    "Features built": "37",
+    "Under review": "122",
+    "Features built": "38",
     "Projects I contribute to": "88",
     "Issue investigations posted": "1",
     "Issues filed": "170"
@@ -1504,6 +1504,18 @@
       "logo": "meltano"
     },
     {
+      "name": "editorconfig-checker",
+      "repo": "editorconfig-checker/editorconfig-checker",
+      "prs": 2,
+      "merged": 0,
+      "closed": 0,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/editorconfig-checker/editorconfig-checker/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "editorconfig-checker"
+    },
+    {
       "name": "MiniJinja",
       "repo": "mitsuhiko/minijinja",
       "prs": 3,
@@ -1514,18 +1526,6 @@
       "link": "https://github.com/mitsuhiko/minijinja/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "mitsuhiko-minijinja"
-    },
-    {
-      "name": "editorconfig-checker",
-      "repo": "editorconfig-checker/editorconfig-checker",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/editorconfig-checker/editorconfig-checker/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "editorconfig-checker"
     },
     {
       "name": "gojq",
@@ -1985,6 +1985,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "editorconfig-checker",
+      "what": "--color takes always, auto or never, and wins over the config file",
+      "url": "https://github.com/editorconfig-checker/editorconfig-checker/pull/689",
+      "ref": "editorconfig-checker/editorconfig-checker#689",
+      "kind": "pr",
+      "feature": true,
+      "logo": "editorconfig-checker",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "CADCraft",
@@ -8422,7 +8433,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3029,
+    "total": 3033,
     "weeks": [
       [
         {
@@ -10715,7 +10726,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 545,
+          "count": 549,
           "level": 4,
           "weekday": 0
         }
