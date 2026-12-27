@@ -91,6 +91,11 @@
       "logo": "pygments"
     },
     {
+      "name": "Fiber",
+      "repo": "gofiber/fiber",
+      "logo": "gofiber"
+    },
+    {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
       "logo": "LibrePDF"
@@ -859,7 +864,7 @@
           "name": "PDFKit",
           "repo": "foliojs/pdfkit",
           "prs": 1,
-          "logo": null
+          "logo": "foliojs"
         },
         {
           "name": "Prettier",
@@ -925,8 +930,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "264",
-    "Merged": "129",
-    "Under review": "124",
+    "Merged": "130",
+    "Under review": "123",
     "Features built": "38",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -1330,6 +1335,18 @@
       "logo": "oapi-codegen"
     },
     {
+      "name": "Fiber",
+      "repo": "gofiber/fiber",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/gofiber/fiber/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "gofiber"
+    },
+    {
       "name": "Sequelize",
       "repo": "sequelize/sequelize",
       "prs": 1,
@@ -1699,7 +1716,7 @@
       "comments": 0,
       "link": "https://github.com/foliojs/pdfkit/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
-      "logo": null
+      "logo": "foliojs"
     },
     {
       "name": "SOPS",
@@ -1736,18 +1753,6 @@
       "link": "https://github.com/TomWright/dasel/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "TomWright"
-    },
-    {
-      "name": "Fiber",
-      "repo": "gofiber/fiber",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/gofiber/fiber/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "gofiber"
     },
     {
       "name": "Koa",
@@ -2011,7 +2016,7 @@
       "ref": "foliojs/pdfkit#1967",
       "kind": "pr",
       "feature": false,
-      "logo": null,
+      "logo": "foliojs",
       "status": "IN REVIEW"
     },
     {
@@ -2397,7 +2402,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "gofiber",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-26",
@@ -5420,7 +5425,7 @@
         "merged": false
       },
       "status": "OPEN",
-      "logo": null
+      "logo": "foliojs"
     },
     {
       "date": "2026-12-27",
@@ -5596,7 +5601,7 @@
       "fix": {
         "ref": "gofiber/fiber#5173",
         "url": "https://github.com/gofiber/fiber/pull/5173",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "gofiber"
@@ -7927,7 +7932,7 @@
         {
           "name": "PDFKit",
           "url": "https://github.com/foliojs/pdfkit",
-          "logo": null,
+          "logo": "foliojs",
           "monogram": "PDF"
         },
         {
@@ -8507,7 +8512,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3098,
+    "total": 3101,
     "weeks": [
       [
         {
@@ -10800,7 +10805,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 611,
+          "count": 614,
           "level": 4,
           "weekday": 0
         }
