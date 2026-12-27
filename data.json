@@ -21,7 +21,7 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "count": 11
+      "count": 15
     },
     {
       "name": "TypeScript",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 141,
+      "count": 142,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -763,8 +763,14 @@
     {
       "name": "Python",
       "logo": "assets/lang/python-original.svg",
-      "prs": 11,
+      "prs": 15,
       "projects": [
+        {
+          "name": "Pygments",
+          "repo": "pygments/pygments",
+          "prs": 4,
+          "logo": "pygments"
+        },
         {
           "name": "Meltano",
           "repo": "meltano/meltano",
@@ -889,13 +895,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "243",
+    "Pull requests opened": "247",
     "Merged": "126",
-    "Under review": "106",
-    "Features built": "35",
-    "Projects I contribute to": "84",
+    "Under review": "110",
+    "Features built": "36",
+    "Projects I contribute to": "85",
     "Issue investigations posted": "1",
-    "Issues filed": "149"
+    "Issues filed": "154"
   },
   "contributing_to": [
     {
@@ -1463,6 +1469,18 @@
       "logo": "meltano"
     },
     {
+      "name": "Pygments",
+      "repo": "pygments/pygments",
+      "prs": 4,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/pygments/pygments/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "pygments"
+    },
+    {
       "name": "editorconfig-checker",
       "repo": "editorconfig-checker/editorconfig-checker",
       "prs": 1,
@@ -1908,6 +1926,50 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "what": "WebAssembly 3.0 support in the highlighter: vectors, reference types, garbage collection, exceptions, threads and components, checked on 3,623 real files",
+      "url": "https://github.com/pygments/pygments/pull/3837",
+      "ref": "pygments/pygments#3837",
+      "kind": "pr",
+      "feature": true,
+      "logo": "pygments",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "what": "Kotlin class literals (Foo::class) no longer turn the next word into a class name or an error",
+      "url": "https://github.com/pygments/pygments/pull/3835",
+      "ref": "pygments/pygments#3835",
+      "kind": "pr",
+      "feature": false,
+      "logo": "pygments",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "what": "Luau strings, optional types, # and type functions are highlighted instead of marked as errors",
+      "url": "https://github.com/pygments/pygments/pull/3833",
+      "ref": "pygments/pygments#3833",
+      "kind": "pr",
+      "feature": false,
+      "logo": "pygments",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "what": "Lua long strings after a bracket and comparisons are highlighted instead of marked as errors",
+      "url": "https://github.com/pygments/pygments/pull/3831",
+      "ref": "pygments/pygments#3831",
+      "kind": "pr",
+      "feature": false,
+      "logo": "pygments",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "isort",
@@ -4613,6 +4675,87 @@
     },
     {
       "date": "2026-12-27",
+      "project": "Pygments",
+      "repo": "pygments/pygments",
+      "what": "Swift: a quote in a multi-line string is an error",
+      "url": "https://github.com/pygments/pygments/issues/3838",
+      "ref": "pygments/pygments#3838",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "pygments"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "repo": "pygments/pygments",
+      "what": "WebAssembly: everything newer than version 1 is lexed as errors",
+      "url": "https://github.com/pygments/pygments/issues/3836",
+      "ref": "pygments/pygments#3836",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "pygments/pygments#3837",
+        "url": "https://github.com/pygments/pygments/pull/3837",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "pygments"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "repo": "pygments/pygments",
+      "what": "Kotlin: code after Foo::class is lexed as a class declaration",
+      "url": "https://github.com/pygments/pygments/issues/3834",
+      "ref": "pygments/pygments#3834",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "pygments/pygments#3835",
+        "url": "https://github.com/pygments/pygments/pull/3835",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "pygments"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "repo": "pygments/pygments",
+      "what": "Luau: long strings, escapes, # and optional types are lexed as errors",
+      "url": "https://github.com/pygments/pygments/issues/3832",
+      "ref": "pygments/pygments#3832",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "pygments/pygments#3833",
+        "url": "https://github.com/pygments/pygments/pull/3833",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "pygments"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "Pygments",
+      "repo": "pygments/pygments",
+      "what": "Lua: long strings after an opening bracket and comparisons are lexed wrongly",
+      "url": "https://github.com/pygments/pygments/issues/3830",
+      "ref": "pygments/pygments#3830",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "pygments/pygments#3831",
+        "url": "https://github.com/pygments/pygments/pull/3831",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "pygments"
+    },
+    {
+      "date": "2026-12-27",
       "project": "hadolint",
       "repo": "hadolint/hadolint",
       "what": "DL3018, DL3033, DL3037: option values are reported as packages without a version",
@@ -7229,6 +7372,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "Pygments",
+          "url": "https://github.com/pygments/pygments",
+          "logo": "pygments",
+          "monogram": "Py"
+        },
+        {
           "name": "isort",
           "url": "https://github.com/PyCQA/isort",
           "logo": "PyCQA",
@@ -7781,7 +7930,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2766,
+    "total": 2824,
     "weeks": [
       [
         {
@@ -9709,7 +9858,7 @@
         {
           "date": "2026-10-30",
           "count": 74,
-          "level": 2,
+          "level": 1,
           "weekday": 5
         },
         {
@@ -9785,7 +9934,7 @@
         {
           "date": "2026-11-11",
           "count": 81,
-          "level": 2,
+          "level": 1,
           "weekday": 3
         },
         {
@@ -9841,7 +9990,7 @@
         {
           "date": "2026-11-20",
           "count": 75,
-          "level": 2,
+          "level": 1,
           "weekday": 5
         },
         {
@@ -9867,7 +10016,7 @@
         {
           "date": "2026-11-24",
           "count": 80,
-          "level": 2,
+          "level": 1,
           "weekday": 2
         },
         {
@@ -10043,7 +10192,7 @@
         {
           "date": "2026-12-22",
           "count": 150,
-          "level": 3,
+          "level": 2,
           "weekday": 2
         },
         {
@@ -10067,14 +10216,14 @@
         {
           "date": "2026-12-26",
           "count": 250,
-          "level": 4,
+          "level": 3,
           "weekday": 6
         }
       ],
       [
         {
           "date": "2026-12-27",
-          "count": 282,
+          "count": 340,
           "level": 4,
           "weekday": 0
         }
