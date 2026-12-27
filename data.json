@@ -8592,7 +8592,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3299,
+    "total": 3302,
     "weeks": [
       [
         {
@@ -10885,7 +10885,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 812,
+          "count": 815,
           "level": 4,
           "weekday": 0
         }
