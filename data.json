@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 74
+      "count": 76
     },
     {
       "name": "JavaScript",
@@ -58,7 +58,7 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 131,
+      "count": 133,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -462,7 +462,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 74,
+      "prs": 76,
       "projects": [
         {
           "name": "Chroma",
@@ -473,7 +473,7 @@
         {
           "name": "gomarkdown",
           "repo": "gomarkdown/markdown",
-          "prs": 10,
+          "prs": 12,
           "logo": "gomarkdown"
         },
         {
@@ -842,13 +842,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "232",
+    "Pull requests opened": "234",
     "Merged": "125",
-    "Under review": "96",
+    "Under review": "98",
     "Features built": "33",
     "Projects I contribute to": "79",
     "Issue investigations posted": "1",
-    "Issues filed": "139"
+    "Issues filed": "140"
   },
   "contributing_to": [
     {
@@ -890,7 +890,7 @@
     {
       "name": "gomarkdown",
       "repo": "gomarkdown/markdown",
-      "prs": 10,
+      "prs": 12,
       "merged": 8,
       "closed": 0,
       "features": 1,
@@ -1801,6 +1801,28 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "gomarkdown",
+      "what": "Curly quotes around bold text, code or a link after = or : no longer point the wrong way",
+      "url": "https://github.com/gomarkdown/markdown/pull/503",
+      "ref": "gomarkdown/markdown#503",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "gomarkdown",
+      "what": "Lists with a code block and text below it keep their compact form when Markdown is written back",
+      "url": "https://github.com/gomarkdown/markdown/pull/501",
+      "ref": "gomarkdown/markdown#501",
+      "kind": "pr",
+      "feature": false,
+      "logo": "gomarkdown",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "gomarkdown",
@@ -4370,12 +4392,33 @@
       "date": "2026-12-27",
       "project": "gomarkdown",
       "repo": "gomarkdown/markdown",
+      "what": "html: smart quotes before emphasis, code or a link are turned the wrong way",
+      "url": "https://github.com/gomarkdown/markdown/issues/502",
+      "ref": "gomarkdown/markdown#502",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "gomarkdown/markdown#503",
+        "url": "https://github.com/gomarkdown/markdown/pull/503",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "gomarkdown"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "gomarkdown",
+      "repo": "gomarkdown/markdown",
       "what": "md: a list becomes loose when text follows a code block in an item",
       "url": "https://github.com/gomarkdown/markdown/issues/500",
       "ref": "gomarkdown/markdown#500",
       "kind": "issue",
       "feature": false,
-      "fix": null,
+      "fix": {
+        "ref": "gomarkdown/markdown#501",
+        "url": "https://github.com/gomarkdown/markdown/pull/501",
+        "merged": false
+      },
       "status": "OPEN",
       "logo": "gomarkdown"
     },
@@ -7357,7 +7400,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2559,
+    "total": 2591,
     "weeks": [
       [
         {
@@ -9650,7 +9693,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 76,
+          "count": 108,
           "level": 2,
           "weekday": 0
         }
