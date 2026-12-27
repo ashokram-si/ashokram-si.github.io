@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 101
+      "count": 102
     },
     {
       "name": "C++",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 136,
+      "count": 138,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -310,7 +310,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 101,
+      "prs": 102,
       "projects": [
         {
           "name": "CADCraft",
@@ -321,7 +321,7 @@
         {
           "name": "DesignCraft",
           "repo": "storytold/designcraft",
-          "prs": 9,
+          "prs": 10,
           "logo": "storytold-designcraft"
         },
         {
@@ -878,13 +878,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "240",
+    "Pull requests opened": "241",
     "Merged": "125",
-    "Under review": "104",
-    "Features built": "34",
+    "Under review": "105",
+    "Features built": "35",
     "Projects I contribute to": "83",
     "Issue investigations posted": "1",
-    "Issues filed": "146"
+    "Issues filed": "147"
   },
   "contributing_to": [
     {
@@ -974,10 +974,10 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 9,
+      "prs": 10,
       "merged": 4,
       "closed": 0,
-      "features": 4,
+      "features": 5,
       "comments": 0,
       "link": "https://github.com/storytold/designcraft/graphs/contributors",
       "state": "listed",
@@ -1885,6 +1885,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "DesignCraft",
+      "what": "The Layers panel shows in italics which layers and objects will not print, so a missing object in a PDF is easy to explain",
+      "url": "https://github.com/storytold/designcraft/pull/5077",
+      "ref": "storytold/designcraft#5077",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "hadolint",
@@ -4554,6 +4565,19 @@
       },
       "status": "OPEN",
       "logo": "terraform-linters"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "hadolint",
+      "repo": "hadolint/hadolint",
+      "what": "DL3018, DL3033, DL3037: option values are reported as packages without a version",
+      "url": "https://github.com/hadolint/hadolint/issues/1323",
+      "ref": "hadolint/hadolint#1323",
+      "kind": "issue",
+      "feature": false,
+      "fix": null,
+      "status": "OPEN",
+      "logo": "hadolint"
     },
     {
       "date": "2026-12-27",
@@ -7672,7 +7696,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2655,
+    "total": 2726,
     "weeks": [
       [
         {
@@ -9965,8 +9989,8 @@
       [
         {
           "date": "2026-12-27",
-          "count": 172,
-          "level": 3,
+          "count": 243,
+          "level": 4,
           "weekday": 0
         }
       ]
