@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 80
+      "count": 81
     },
     {
       "name": "JavaScript",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 149,
+      "count": 150,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -85,6 +85,11 @@
     }
   ],
   "shipped_to": [
+    {
+      "name": "Pygments",
+      "repo": "pygments/pygments",
+      "logo": "pygments"
+    },
     {
       "name": "OpenPDF",
       "repo": "LibrePDF/OpenPDF",
@@ -484,7 +489,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 80,
+      "prs": 81,
       "projects": [
         {
           "name": "Chroma",
@@ -507,7 +512,7 @@
         {
           "name": "tablewriter",
           "repo": "olekukonko/tablewriter",
-          "prs": 4,
+          "prs": 5,
           "logo": "olekukonko"
         },
         {
@@ -913,9 +918,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "258",
-    "Merged": "126",
-    "Under review": "121",
+    "Pull requests opened": "259",
+    "Merged": "128",
+    "Under review": "120",
     "Features built": "37",
     "Projects I contribute to": "88",
     "Issue investigations posted": "1",
@@ -1055,6 +1060,18 @@
       "logo": "makeplane"
     },
     {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "prs": 5,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "state": "listed",
+      "logo": "olekukonko"
+    },
+    {
       "name": "kin-openapi",
       "repo": "getkin/kin-openapi",
       "prs": 5,
@@ -1065,18 +1082,6 @@
       "link": "https://github.com/getkin/kin-openapi/graphs/contributors",
       "state": "listed",
       "logo": "getkin"
-    },
-    {
-      "name": "tablewriter",
-      "repo": "olekukonko/tablewriter",
-      "prs": 4,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
-      "state": "listed",
-      "logo": "olekukonko"
     },
     {
       "name": "Biome",
@@ -1125,6 +1130,18 @@
       "link": "https://github.com/tursodatabase/turso/commits?author=ashokram-si",
       "state": "merged",
       "logo": "tursodatabase"
+    },
+    {
+      "name": "Pygments",
+      "repo": "pygments/pygments",
+      "prs": 4,
+      "merged": 2,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/pygments/pygments/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "pygments"
     },
     {
       "name": "WordCraft",
@@ -1485,18 +1502,6 @@
       "link": "https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "meltano"
-    },
-    {
-      "name": "Pygments",
-      "repo": "pygments/pygments",
-      "prs": 4,
-      "merged": 0,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/pygments/pygments/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "pygments"
     },
     {
       "name": "MiniJinja",
@@ -1982,6 +1987,17 @@
   "contributions": [
     {
       "date": "2026-12-27",
+      "project": "tablewriter",
+      "what": "Merged headers and footers keep their text and fit the frame when empty columns are hidden",
+      "url": "https://github.com/olekukonko/tablewriter/pull/500",
+      "ref": "olekukonko/tablewriter#500",
+      "kind": "pr",
+      "feature": false,
+      "logo": "olekukonko",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
       "project": "SOPS",
       "what": "Editing an encrypted INI file no longer destroys the next secret after a value that ends in a backslash",
       "url": "https://github.com/getsops/sops/pull/2458",
@@ -2121,7 +2137,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "pygments",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2143,7 +2159,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "pygments",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -4890,7 +4906,7 @@
       "fix": {
         "ref": "pygments/pygments#3835",
         "url": "https://github.com/pygments/pygments/pull/3835",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "pygments"
@@ -4924,7 +4940,7 @@
       "fix": {
         "ref": "pygments/pygments#3831",
         "url": "https://github.com/pygments/pygments/pull/3831",
-        "merged": false
+        "merged": true
       },
       "status": "RESOLVED",
       "logo": "pygments"
@@ -4938,7 +4954,11 @@
       "ref": "olekukonko/tablewriter#498",
       "kind": "issue",
       "feature": false,
-      "fix": null,
+      "fix": {
+        "ref": "olekukonko/tablewriter#500",
+        "url": "https://github.com/olekukonko/tablewriter/pull/500",
+        "merged": false
+      },
       "status": "OPEN",
       "logo": "olekukonko"
     },
@@ -8391,7 +8411,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2989,
+    "total": 3025,
     "weeks": [
       [
         {
@@ -10684,7 +10704,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 505,
+          "count": 541,
           "level": 4,
           "weekday": 0
         }
