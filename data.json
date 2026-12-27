@@ -36,7 +36,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "count": 71
+      "count": 72
     },
     {
       "name": "JavaScript",
@@ -58,9 +58,9 @@
       "image": "assets/badges/pull-shark.png?v=25e37d13fa",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "quarkusio/quarkus#57866",
-      "count": 127,
-      "level": 2,
-      "next": 128,
+      "count": 129,
+      "level": 3,
+      "next": 1024,
       "unit": "merged PRs",
       "tiers": 4
     },
@@ -462,7 +462,7 @@
     {
       "name": "Go",
       "logo": "assets/lang/go-original.svg",
-      "prs": 71,
+      "prs": 72,
       "projects": [
         {
           "name": "Chroma",
@@ -595,6 +595,12 @@
           "repo": "redis/go-redis",
           "prs": 1,
           "logo": "redis"
+        },
+        {
+          "name": "gojq",
+          "repo": "itchyny/gojq",
+          "prs": 1,
+          "logo": "itchyny"
         },
         {
           "name": "openapigenerator",
@@ -836,11 +842,11 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "229",
+    "Pull requests opened": "230",
     "Merged": "125",
-    "Under review": "93",
-    "Features built": "31",
-    "Projects I contribute to": "78",
+    "Under review": "94",
+    "Features built": "32",
+    "Projects I contribute to": "79",
     "Issue investigations posted": "1",
     "Issues filed": "137"
   },
@@ -1398,6 +1404,18 @@
       "logo": "meltano"
     },
     {
+      "name": "gojq",
+      "repo": "itchyny/gojq",
+      "prs": 1,
+      "merged": 0,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/itchyny/gojq/pulls?q=is%3Apr+author%3Aashokram-si",
+      "state": "review",
+      "logo": "itchyny"
+    },
+    {
       "name": "Pillow",
       "repo": "python-pillow/Pillow",
       "prs": 3,
@@ -1783,6 +1801,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "gojq",
+      "what": "Dates in every ISO 8601 form can now be read, such as times with fractions of a second, week dates and dates without a time",
+      "url": "https://github.com/itchyny/gojq/pull/394",
+      "ref": "itchyny/gojq#394",
+      "kind": "pr",
+      "feature": true,
+      "logo": "itchyny",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-26",
       "project": "Fiber",
@@ -6754,6 +6783,12 @@
       "area": "Developer tooling",
       "projects": [
         {
+          "name": "gojq",
+          "url": "https://github.com/itchyny/gojq",
+          "logo": "itchyny",
+          "monogram": "Go"
+        },
+        {
           "name": "Koa",
           "url": "https://github.com/koajs/koa",
           "logo": "koajs",
@@ -7270,7 +7305,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2504,
+    "total": 2526,
     "weeks": [
       [
         {
@@ -9563,7 +9598,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 21,
+          "count": 43,
           "level": 1,
           "weekday": 0
         }
