@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 106
+      "count": 109
     },
     {
       "name": "C++",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 144,
+      "count": 145,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -315,7 +315,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 106,
+      "prs": 109,
       "projects": [
         {
           "name": "CADCraft",
@@ -360,6 +360,12 @@
           "logo": "oxc-project"
         },
         {
+          "name": "xan",
+          "repo": "medialab/xan",
+          "prs": 7,
+          "logo": "medialab"
+        },
+        {
           "name": "SoundCraft",
           "repo": "storytold/soundcraft",
           "prs": 6,
@@ -388,12 +394,6 @@
           "repo": "storytold/wordcraft",
           "prs": 4,
           "logo": "storytold-wordcraft"
-        },
-        {
-          "name": "xan",
-          "repo": "medialab/xan",
-          "prs": 4,
-          "logo": "medialab"
         },
         {
           "name": "DeckCraft",
@@ -901,13 +901,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "251",
+    "Pull requests opened": "254",
     "Merged": "126",
-    "Under review": "114",
+    "Under review": "117",
     "Features built": "36",
     "Projects I contribute to": "86",
     "Issue investigations posted": "1",
-    "Issues filed": "160"
+    "Issues filed": "165"
   },
   "contributing_to": [
     {
@@ -1513,7 +1513,7 @@
     {
       "name": "xan",
       "repo": "medialab/xan",
-      "prs": 4,
+      "prs": 7,
       "merged": 0,
       "closed": 0,
       "features": 0,
@@ -1944,6 +1944,39 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "what": "Commands run in parallel follow the same flags as without it: --no-headers, --sep, --rank, --output and more",
+      "url": "https://github.com/medialab/xan/pull/1322",
+      "ref": "medialab/xan#1322",
+      "kind": "pr",
+      "feature": false,
+      "logo": "medialab",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "what": "Parallel commands work on files that have only a header row or are completely empty",
+      "url": "https://github.com/medialab/xan/pull/1321",
+      "ref": "medialab/xan#1321",
+      "kind": "pr",
+      "feature": false,
+      "logo": "medialab",
+      "status": "IN REVIEW"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "what": "Approximate counts are right when computed in parallel, and approximate quantiles no longer crash without numbers",
+      "url": "https://github.com/medialab/xan/pull/1320",
+      "ref": "medialab/xan#1320",
+      "kind": "pr",
+      "feature": false,
+      "logo": "medialab",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "xan",
@@ -4815,6 +4848,91 @@
       },
       "status": "OPEN",
       "logo": "pygments"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "Wrong rest count of xan freq -a in parallel",
+      "url": "https://github.com/medialab/xan/issues/1319",
+      "ref": "medialab/xan#1319",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1320",
+        "url": "https://github.com/medialab/xan/pull/1320",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "Flags ignored by commands using -p/--parallel",
+      "url": "https://github.com/medialab/xan/issues/1318",
+      "ref": "medialab/xan#1318",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1322",
+        "url": "https://github.com/medialab/xan/pull/1322",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "Parallel commands fail on files without any rows",
+      "url": "https://github.com/medialab/xan/issues/1317",
+      "ref": "medialab/xan#1317",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1321",
+        "url": "https://github.com/medialab/xan/pull/1321",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "xan stats -a and approx_quantile panic when there are no numbers",
+      "url": "https://github.com/medialab/xan/issues/1316",
+      "ref": "medialab/xan#1316",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1320",
+        "url": "https://github.com/medialab/xan/pull/1320",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "xan",
+      "repo": "medialab/xan",
+      "what": "approx_cardinality is overestimated when computed in parallel",
+      "url": "https://github.com/medialab/xan/issues/1315",
+      "ref": "medialab/xan#1315",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "medialab/xan#1320",
+        "url": "https://github.com/medialab/xan/pull/1320",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "medialab"
     },
     {
       "date": "2026-12-27",
@@ -8100,7 +8218,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2860,
+    "total": 2900,
     "weeks": [
       [
         {
@@ -10368,7 +10486,7 @@
         {
           "date": "2026-12-23",
           "count": 296,
-          "level": 4,
+          "level": 3,
           "weekday": 3
         },
         {
@@ -10380,7 +10498,7 @@
         {
           "date": "2026-12-25",
           "count": 199,
-          "level": 3,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -10393,7 +10511,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 376,
+          "count": 416,
           "level": 4,
           "weekday": 0
         }
