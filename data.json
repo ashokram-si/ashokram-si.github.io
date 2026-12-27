@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 118
+      "count": 119
     },
     {
       "name": "C++",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 168,
+      "count": 169,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -325,19 +325,19 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 118,
+      "prs": 119,
       "projects": [
+        {
+          "name": "CADCraft",
+          "repo": "storytold/cadcraft",
+          "prs": 14,
+          "logo": "storytold-cadcraft"
+        },
         {
           "name": "DesignCraft",
           "repo": "storytold/designcraft",
           "prs": 14,
           "logo": "storytold-designcraft"
-        },
-        {
-          "name": "CADCraft",
-          "repo": "storytold/cadcraft",
-          "prs": 13,
-          "logo": "storytold-cadcraft"
         },
         {
           "name": "Turso",
@@ -929,13 +929,13 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "267",
+    "Pull requests opened": "268",
     "Merged": "137",
-    "Under review": "119",
-    "Features built": "38",
+    "Under review": "120",
+    "Features built": "39",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
-    "Issues filed": "174"
+    "Issues filed": "175"
   },
   "contributing_to": [
     {
@@ -977,10 +977,10 @@
     {
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
-      "prs": 13,
+      "prs": 14,
       "merged": 9,
       "closed": 0,
-      "features": 1,
+      "features": 2,
       "comments": 0,
       "link": "https://github.com/storytold/cadcraft/graphs/contributors",
       "state": "listed",
@@ -2008,6 +2008,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "CADCraft",
+      "what": "Saving now says which fields and blocks of a table the file leaves out after rows or columns were added or removed, on the command line and before the file is replaced",
+      "url": "https://github.com/storytold/cadcraft/pull/5244",
+      "ref": "storytold/cadcraft#5244",
+      "kind": "pr",
+      "feature": true,
+      "logo": "storytold-cadcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "DesignCraft",
@@ -5008,6 +5019,23 @@
       },
       "status": "RESOLVED",
       "logo": "storytold-designcraft"
+    },
+    {
+      "date": "2026-12-27",
+      "project": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "what": "Saving a table with another row or column loses its blocks and fields without a warning",
+      "url": "https://github.com/storytold/cadcraft/issues/5239",
+      "ref": "storytold/cadcraft#5239",
+      "kind": "issue",
+      "feature": false,
+      "fix": {
+        "ref": "storytold/cadcraft#5244",
+        "url": "https://github.com/storytold/cadcraft/pull/5244",
+        "merged": false
+      },
+      "status": "OPEN",
+      "logo": "storytold-cadcraft"
     },
     {
       "date": "2026-12-27",
@@ -8592,7 +8620,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3302,
+    "total": 3310,
     "weeks": [
       [
         {
@@ -10496,19 +10524,19 @@
         {
           "date": "2026-10-26",
           "count": 105,
-          "level": 1,
+          "level": 3,
           "weekday": 1
         },
         {
           "date": "2026-10-27",
           "count": 51,
-          "level": 1,
+          "level": 2,
           "weekday": 2
         },
         {
           "date": "2026-10-28",
           "count": 91,
-          "level": 1,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -10520,7 +10548,7 @@
         {
           "date": "2026-10-30",
           "count": 74,
-          "level": 1,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -10564,7 +10592,7 @@
         {
           "date": "2026-11-06",
           "count": 67,
-          "level": 1,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -10596,7 +10624,7 @@
         {
           "date": "2026-11-11",
           "count": 81,
-          "level": 1,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -10608,7 +10636,7 @@
         {
           "date": "2026-11-13",
           "count": 51,
-          "level": 1,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -10652,7 +10680,7 @@
         {
           "date": "2026-11-20",
           "count": 75,
-          "level": 1,
+          "level": 2,
           "weekday": 5
         },
         {
@@ -10672,19 +10700,19 @@
         {
           "date": "2026-11-23",
           "count": 59,
-          "level": 1,
+          "level": 2,
           "weekday": 1
         },
         {
           "date": "2026-11-24",
           "count": 80,
-          "level": 1,
+          "level": 2,
           "weekday": 2
         },
         {
           "date": "2026-11-25",
           "count": 69,
-          "level": 1,
+          "level": 2,
           "weekday": 3
         },
         {
@@ -10854,13 +10882,13 @@
         {
           "date": "2026-12-22",
           "count": 150,
-          "level": 1,
+          "level": 4,
           "weekday": 2
         },
         {
           "date": "2026-12-23",
           "count": 296,
-          "level": 2,
+          "level": 4,
           "weekday": 3
         },
         {
@@ -10872,20 +10900,20 @@
         {
           "date": "2026-12-25",
           "count": 199,
-          "level": 1,
+          "level": 4,
           "weekday": 5
         },
         {
           "date": "2026-12-26",
           "count": 253,
-          "level": 2,
+          "level": 4,
           "weekday": 6
         }
       ],
       [
         {
           "date": "2026-12-27",
-          "count": 815,
+          "count": 823,
           "level": 4,
           "weekday": 0
         }
