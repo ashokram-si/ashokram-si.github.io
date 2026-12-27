@@ -86,6 +86,11 @@
   ],
   "shipped_to": [
     {
+      "name": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "logo": "storytold-designcraft"
+    },
+    {
       "name": "Pygments",
       "repo": "pygments/pygments",
       "logo": "pygments"
@@ -149,11 +154,6 @@
       "name": "PhotoCraft",
       "repo": "storytold/photocraft",
       "logo": "storytold-photocraft"
-    },
-    {
-      "name": "DesignCraft",
-      "repo": "storytold/designcraft",
-      "logo": "storytold-designcraft"
     },
     {
       "name": "StencilCraft",
@@ -930,8 +930,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "266",
-    "Merged": "134",
-    "Under review": "121",
+    "Merged": "135",
+    "Under review": "120",
     "Features built": "38",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -999,6 +999,18 @@
       "logo": "storytold-stencilcraft"
     },
     {
+      "name": "DesignCraft",
+      "repo": "storytold/designcraft",
+      "prs": 13,
+      "merged": 5,
+      "closed": 0,
+      "features": 5,
+      "comments": 0,
+      "link": "https://github.com/storytold/designcraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-designcraft"
+    },
+    {
       "name": "SoundCraft",
       "repo": "storytold/soundcraft",
       "prs": 6,
@@ -1021,18 +1033,6 @@
       "link": "https://github.com/storytold/photocraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-photocraft"
-    },
-    {
-      "name": "DesignCraft",
-      "repo": "storytold/designcraft",
-      "prs": 13,
-      "merged": 4,
-      "closed": 0,
-      "features": 5,
-      "comments": 0,
-      "link": "https://github.com/storytold/designcraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-designcraft"
     },
     {
       "name": "VectorCraft",
@@ -2050,7 +2050,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-designcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -8581,7 +8581,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3231,
+    "total": 3234,
     "weeks": [
       [
         {
@@ -10874,7 +10874,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 744,
+          "count": 747,
           "level": 4,
           "weekday": 0
         }
