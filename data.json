@@ -11,7 +11,7 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "count": 117
+      "count": 118
     },
     {
       "name": "C++",
@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 163,
+      "count": 165,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -325,19 +325,19 @@
     {
       "name": "Rust",
       "logo": "assets/lang/rust-original.svg",
-      "prs": 117,
+      "prs": 118,
       "projects": [
+        {
+          "name": "DesignCraft",
+          "repo": "storytold/designcraft",
+          "prs": 14,
+          "logo": "storytold-designcraft"
+        },
         {
           "name": "CADCraft",
           "repo": "storytold/cadcraft",
           "prs": 13,
           "logo": "storytold-cadcraft"
-        },
-        {
-          "name": "DesignCraft",
-          "repo": "storytold/designcraft",
-          "prs": 13,
-          "logo": "storytold-designcraft"
         },
         {
           "name": "Turso",
@@ -929,9 +929,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "266",
+    "Pull requests opened": "267",
     "Merged": "135",
-    "Under review": "120",
+    "Under review": "121",
     "Features built": "38",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -1001,7 +1001,7 @@
     {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
-      "prs": 13,
+      "prs": 14,
       "merged": 5,
       "closed": 0,
       "features": 5,
@@ -2008,6 +2008,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-27",
+      "project": "DesignCraft",
+      "what": "Copied, cut and dragged text keeps its hyperlinks where it is pasted, also in frames, table cells and rows",
+      "url": "https://github.com/storytold/designcraft/pull/5086",
+      "ref": "storytold/designcraft#5086",
+      "kind": "pr",
+      "feature": false,
+      "logo": "storytold-designcraft",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "DesignCraft",
@@ -8581,7 +8592,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 3237,
+    "total": 3282,
     "weeks": [
       [
         {
@@ -10874,7 +10885,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 750,
+          "count": 795,
           "level": 4,
           "weekday": 0
         }
