@@ -63,7 +63,7 @@
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 147,
+      "count": 149,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -4892,7 +4892,7 @@
         "url": "https://github.com/pygments/pygments/pull/3835",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "pygments"
     },
     {
@@ -4926,7 +4926,7 @@
         "url": "https://github.com/pygments/pygments/pull/3831",
         "merged": false
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "pygments"
     },
     {
@@ -8391,7 +8391,7 @@
     "total": 26
   },
   "calendar": {
-    "total": 2981,
+    "total": 2986,
     "weeks": [
       [
         {
@@ -10677,14 +10677,14 @@
         {
           "date": "2026-12-26",
           "count": 250,
-          "level": 3,
+          "level": 2,
           "weekday": 6
         }
       ],
       [
         {
           "date": "2026-12-27",
-          "count": 497,
+          "count": 502,
           "level": 4,
           "weekday": 0
         }
