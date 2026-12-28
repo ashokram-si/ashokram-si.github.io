@@ -46,7 +46,7 @@
     {
       "name": "Haskell",
       "logo": null,
-      "count": 3
+      "count": 4
     },
     {
       "name": "Julia",
@@ -893,12 +893,12 @@
     {
       "name": "Haskell",
       "logo": null,
-      "prs": 3,
+      "prs": 4,
       "projects": [
         {
           "name": "hadolint",
           "repo": "hadolint/hadolint",
-          "prs": 3,
+          "prs": 4,
           "logo": "hadolint"
         }
       ]
@@ -939,9 +939,9 @@
   "profile": "https://github.com/ashokram-si",
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
-    "Pull requests opened": "268",
+    "Pull requests opened": "269",
     "Merged": "145",
-    "Under review": "112",
+    "Under review": "113",
     "Features built": "39",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -1129,6 +1129,18 @@
       "logo": "getkin"
     },
     {
+      "name": "hadolint",
+      "repo": "hadolint/hadolint",
+      "prs": 4,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/hadolint/hadolint/graphs/contributors",
+      "state": "listed",
+      "logo": "hadolint"
+    },
+    {
       "name": "Biome",
       "repo": "biomejs/biome",
       "prs": 4,
@@ -1139,18 +1151,6 @@
       "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
       "state": "merged",
       "logo": "biomejs"
-    },
-    {
-      "name": "hadolint",
-      "repo": "hadolint/hadolint",
-      "prs": 3,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/hadolint/hadolint/graphs/contributors",
-      "state": "listed",
-      "logo": "hadolint"
     },
     {
       "name": "memos",
@@ -2018,6 +2018,17 @@
     }
   ],
   "contributions": [
+    {
+      "date": "2026-12-28",
+      "project": "hadolint",
+      "what": "The values of apk, yum and zypper options, as in yum install --enablerepo epel nginx-1.20.1, are no longer reported as packages without a version",
+      "url": "https://github.com/hadolint/hadolint/pull/1327",
+      "ref": "hadolint/hadolint#1327",
+      "kind": "pr",
+      "feature": false,
+      "logo": "hadolint",
+      "status": "IN REVIEW"
+    },
     {
       "date": "2026-12-27",
       "project": "CADCraft",
@@ -5405,7 +5416,11 @@
       "ref": "hadolint/hadolint#1323",
       "kind": "issue",
       "feature": false,
-      "fix": null,
+      "fix": {
+        "ref": "hadolint/hadolint#1327",
+        "url": "https://github.com/hadolint/hadolint/pull/1327",
+        "merged": false
+      },
       "status": "OPEN",
       "logo": "hadolint"
     },
@@ -8630,7 +8645,7 @@
     "total": 27
   },
   "calendar": {
-    "total": 3352,
+    "total": 3357,
     "weeks": [
       [
         {
@@ -10929,7 +10944,7 @@
         },
         {
           "date": "2026-12-28",
-          "count": 18,
+          "count": 23,
           "level": 1,
           "weekday": 1
         }
