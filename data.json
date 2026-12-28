@@ -58,12 +58,12 @@
     {
       "name": "Pull Shark",
       "tier": "x3",
-      "earned": "2026-12-27",
-      "note": "168 merged pull requests, 137 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
+      "earned": "2026-12-28",
+      "note": "180 merged pull requests, 145 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 170,
+      "count": 180,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -91,9 +91,24 @@
       "logo": "storytold-designcraft"
     },
     {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "logo": "olekukonko"
+    },
+    {
       "name": "Pygments",
       "repo": "pygments/pygments",
       "logo": "pygments"
+    },
+    {
+      "name": "hadolint",
+      "repo": "hadolint/hadolint",
+      "logo": "hadolint"
+    },
+    {
+      "name": "TFLint",
+      "repo": "terraform-linters/tflint",
+      "logo": "terraform-linters"
     },
     {
       "name": "gomarkdown",
@@ -161,14 +176,14 @@
       "logo": "storytold-stencilcraft"
     },
     {
-      "name": "tablewriter",
-      "repo": "olekukonko/tablewriter",
-      "logo": "olekukonko"
-    },
-    {
       "name": "urfave/cli",
       "repo": "urfave/cli",
       "logo": "urfave"
+    },
+    {
+      "name": "AniCraft",
+      "repo": "storytold/anicraft",
+      "logo": "storytold-anicraft"
     },
     {
       "name": "LightCraft",
@@ -224,11 +239,6 @@
       "name": "kin-openapi",
       "repo": "getkin/kin-openapi",
       "logo": "getkin"
-    },
-    {
-      "name": "AniCraft",
-      "repo": "storytold/anicraft",
-      "logo": "storytold-anicraft"
     },
     {
       "name": "WordCraft",
@@ -930,8 +940,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "268",
-    "Merged": "137",
-    "Under review": "120",
+    "Merged": "145",
+    "Under review": "112",
     "Features built": "39",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -1047,6 +1057,42 @@
       "logo": "storytold-vectorcraft"
     },
     {
+      "name": "Pygments",
+      "repo": "pygments/pygments",
+      "prs": 4,
+      "merged": 4,
+      "closed": 0,
+      "features": 1,
+      "comments": 0,
+      "link": "https://github.com/pygments/pygments/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "pygments"
+    },
+    {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "prs": 5,
+      "merged": 4,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "state": "listed",
+      "logo": "olekukonko"
+    },
+    {
+      "name": "AniCraft",
+      "repo": "storytold/anicraft",
+      "prs": 8,
+      "merged": 3,
+      "closed": 0,
+      "features": 5,
+      "comments": 0,
+      "link": "https://github.com/storytold/anicraft/graphs/contributors",
+      "state": "listed",
+      "logo": "storytold-anicraft"
+    },
+    {
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
       "prs": 7,
@@ -1071,30 +1117,6 @@
       "logo": "makeplane"
     },
     {
-      "name": "Pygments",
-      "repo": "pygments/pygments",
-      "prs": 4,
-      "merged": 3,
-      "closed": 0,
-      "features": 1,
-      "comments": 0,
-      "link": "https://github.com/pygments/pygments/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "pygments"
-    },
-    {
-      "name": "tablewriter",
-      "repo": "olekukonko/tablewriter",
-      "prs": 5,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
-      "state": "listed",
-      "logo": "olekukonko"
-    },
-    {
       "name": "kin-openapi",
       "repo": "getkin/kin-openapi",
       "prs": 5,
@@ -1117,6 +1139,18 @@
       "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
       "state": "merged",
       "logo": "biomejs"
+    },
+    {
+      "name": "hadolint",
+      "repo": "hadolint/hadolint",
+      "prs": 3,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/hadolint/hadolint/graphs/contributors",
+      "state": "listed",
+      "logo": "hadolint"
     },
     {
       "name": "memos",
@@ -1227,18 +1261,6 @@
       "logo": "taoqf"
     },
     {
-      "name": "AniCraft",
-      "repo": "storytold/anicraft",
-      "prs": 8,
-      "merged": 1,
-      "closed": 0,
-      "features": 5,
-      "comments": 0,
-      "link": "https://github.com/storytold/anicraft/graphs/contributors",
-      "state": "listed",
-      "logo": "storytold-anicraft"
-    },
-    {
       "name": "JSqlParser",
       "repo": "JSQLParser/JSqlParser",
       "prs": 1,
@@ -1333,6 +1355,18 @@
       "link": "https://github.com/oapi-codegen/oapi-codegen/commits?author=ashokram-si",
       "state": "merged",
       "logo": "oapi-codegen"
+    },
+    {
+      "name": "TFLint",
+      "repo": "terraform-linters/tflint",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/terraform-linters/tflint/graphs/contributors",
+      "state": "listed",
+      "logo": "terraform-linters"
     },
     {
       "name": "Fiber",
@@ -1575,18 +1609,6 @@
       "logo": "medialab"
     },
     {
-      "name": "hadolint",
-      "repo": "hadolint/hadolint",
-      "prs": 3,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/hadolint/hadolint/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "hadolint"
-    },
-    {
       "name": "Pillow",
       "repo": "python-pillow/Pillow",
       "prs": 3,
@@ -1729,18 +1751,6 @@
       "link": "https://github.com/getsops/sops/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "getsops"
-    },
-    {
-      "name": "TFLint",
-      "repo": "terraform-linters/tflint",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/terraform-linters/tflint/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "terraform-linters"
     },
     {
       "name": "dasel",
@@ -2116,7 +2126,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "olekukonko",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2248,7 +2258,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "pygments",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2325,7 +2335,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "hadolint",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2336,7 +2346,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "hadolint",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2347,7 +2357,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "hadolint",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2358,7 +2368,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "terraform-linters",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -3051,7 +3061,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-anicraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-24",
@@ -4030,7 +4040,7 @@
       "kind": "pr",
       "feature": true,
       "logo": "storytold-anicraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-11-30",
@@ -4981,9 +4991,9 @@
       "fix": {
         "ref": "terraform-linters/tflint#2761",
         "url": "https://github.com/terraform-linters/tflint/pull/2761",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "terraform-linters"
     },
     {
@@ -5062,9 +5072,9 @@
       "fix": {
         "ref": "pygments/pygments#3837",
         "url": "https://github.com/pygments/pygments/pull/3837",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "pygments"
     },
     {
@@ -5143,9 +5153,9 @@
       "fix": {
         "ref": "olekukonko/tablewriter#500",
         "url": "https://github.com/olekukonko/tablewriter/pull/500",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "olekukonko"
     },
     {
@@ -5411,9 +5421,9 @@
       "fix": {
         "ref": "hadolint/hadolint#1322",
         "url": "https://github.com/hadolint/hadolint/pull/1322",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "hadolint"
     },
     {
@@ -5428,9 +5438,9 @@
       "fix": {
         "ref": "hadolint/hadolint#1321",
         "url": "https://github.com/hadolint/hadolint/pull/1321",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "hadolint"
     },
     {
@@ -5445,9 +5455,9 @@
       "fix": {
         "ref": "hadolint/hadolint#1318",
         "url": "https://github.com/hadolint/hadolint/pull/1318",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "hadolint"
     },
     {
@@ -6202,9 +6212,9 @@
       "fix": {
         "ref": "storytold/anicraft#1010",
         "url": "https://github.com/storytold/anicraft/pull/1010",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "storytold-anicraft"
     },
     {
@@ -8592,6 +8602,11 @@
     ],
     "posts": [
       {
+        "num": "27",
+        "title": "Why LIMIT and OFFSET paging can skip a row: a Memos upgrade bug",
+        "url": "https://ashokramsi.hashnode.dev/memos-offset-paging-skip"
+      },
+      {
         "num": "26",
         "title": "Why inline code over two lines broke Memos previews and titles",
         "url": "https://ashokramsi.hashnode.dev/memos-code-span-lines"
@@ -8610,17 +8625,12 @@
         "num": "23",
         "title": "A very long recording in SoundCraft now lands whole, across several files",
         "url": "https://ashokramsi.hashnode.dev/soundcraft-long-takes"
-      },
-      {
-        "num": "22",
-        "title": "VectorCraft's View menu now reaches all 25 saved views",
-        "url": "https://ashokramsi.hashnode.dev/vectorcraft-saved-views"
       }
     ],
-    "total": 26
+    "total": 27
   },
   "calendar": {
-    "total": 3325,
+    "total": 3349,
     "weeks": [
       [
         {
@@ -10913,9 +10923,15 @@
       [
         {
           "date": "2026-12-27",
-          "count": 838,
+          "count": 847,
           "level": 4,
           "weekday": 0
+        },
+        {
+          "date": "2026-12-28",
+          "count": 15,
+          "level": 1,
+          "weekday": 1
         }
       ]
     ]
