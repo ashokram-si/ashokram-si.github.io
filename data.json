@@ -59,11 +59,11 @@
       "name": "Pull Shark",
       "tier": "x3",
       "earned": "2026-12-29",
-      "note": "201 merged pull requests, 150 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
+      "note": "205 merged pull requests, 150 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 201,
+      "count": 205,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -2828,7 +2828,7 @@
     {
       "date": "2026-12-25",
       "project": "DesignCraft",
-      "what": "With Smart Text Reflow on, a command that changes nothing no longer adds an empty undo step or clears Redo",
+      "what": "Regression test: with Smart Text Reflow on, a command that changes nothing adds no empty undo step and keeps Redo",
       "url": "https://github.com/storytold/designcraft/pull/5032",
       "ref": "storytold/designcraft#5032",
       "kind": "pr",
@@ -8660,7 +8660,7 @@
     "total": 28
   },
   "calendar": {
-    "total": 3438,
+    "total": 3458,
     "weeks": [
       [
         {
@@ -10965,7 +10965,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 10,
+          "count": 30,
           "level": 1,
           "weekday": 2
         }
