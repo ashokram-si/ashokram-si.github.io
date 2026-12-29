@@ -58,12 +58,12 @@
     {
       "name": "Pull Shark",
       "tier": "x3",
-      "earned": "2026-12-28",
-      "note": "180 merged pull requests, 145 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
+      "earned": "2026-12-29",
+      "note": "201 merged pull requests, 150 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 180,
+      "count": 201,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -171,6 +171,11 @@
       "logo": "storytold-photocraft"
     },
     {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "logo": "storytold-lightcraft"
+    },
+    {
       "name": "StencilCraft",
       "repo": "storytold/stencilcraft",
       "logo": "storytold-stencilcraft"
@@ -186,14 +191,19 @@
       "logo": "storytold-anicraft"
     },
     {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "logo": "storytold-lightcraft"
+      "name": "jte",
+      "repo": "casid/jte",
+      "logo": "casid"
     },
     {
       "name": "Pebble",
       "repo": "PebbleTemplates/pebble",
       "logo": "PebbleTemplates"
+    },
+    {
+      "name": "Jooby",
+      "repo": "jooby-project/jooby",
+      "logo": "jooby-project"
     },
     {
       "name": "JSqlParser",
@@ -209,6 +219,11 @@
       "name": "Sveltos addon-controller",
       "repo": "projectsveltos/addon-controller",
       "logo": "projectsveltos"
+    },
+    {
+      "name": "goa",
+      "repo": "goadesign/goa",
+      "logo": "goadesign"
     },
     {
       "name": "oapi-codegen",
@@ -940,8 +955,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "269",
-    "Merged": "145",
-    "Under review": "113",
+    "Merged": "150",
+    "Under review": "108",
     "Features built": "39",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -1045,6 +1060,18 @@
       "logo": "storytold-photocraft"
     },
     {
+      "name": "LightCraft",
+      "repo": "storytold/lightcraft",
+      "prs": 7,
+      "merged": 4,
+      "closed": 0,
+      "features": 2,
+      "comments": 0,
+      "link": "https://github.com/storytold/lightcraft/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "storytold-lightcraft"
+    },
+    {
       "name": "VectorCraft",
       "repo": "storytold/vectorcraft",
       "prs": 4,
@@ -1091,18 +1118,6 @@
       "link": "https://github.com/storytold/anicraft/graphs/contributors",
       "state": "listed",
       "logo": "storytold-anicraft"
-    },
-    {
-      "name": "LightCraft",
-      "repo": "storytold/lightcraft",
-      "prs": 7,
-      "merged": 3,
-      "closed": 0,
-      "features": 2,
-      "comments": 0,
-      "link": "https://github.com/storytold/lightcraft/commits?author=ashokram-si",
-      "state": "merged",
-      "logo": "storytold-lightcraft"
     },
     {
       "name": "Plane",
@@ -1199,6 +1214,18 @@
       "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold-wordcraft"
+    },
+    {
+      "name": "jte",
+      "repo": "casid/jte",
+      "prs": 3,
+      "merged": 2,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/casid/jte/graphs/contributors",
+      "state": "listed",
+      "logo": "casid"
     },
     {
       "name": "Hutool",
@@ -1307,6 +1334,18 @@
       "link": "https://github.com/oxc-project/oxc/commits?author=ashokram-si",
       "state": "merged",
       "logo": "oxc-project"
+    },
+    {
+      "name": "goa",
+      "repo": "goadesign/goa",
+      "prs": 3,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/goadesign/goa/commits?author=ashokram-si",
+      "state": "merged",
+      "logo": "goadesign"
     },
     {
       "name": "Grafana",
@@ -1451,6 +1490,18 @@
       "link": "https://github.com/PebbleTemplates/pebble/graphs/contributors",
       "state": "listed",
       "logo": "PebbleTemplates"
+    },
+    {
+      "name": "Jooby",
+      "repo": "jooby-project/jooby",
+      "prs": 1,
+      "merged": 1,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/jooby-project/jooby/graphs/contributors",
+      "state": "listed",
+      "logo": "jooby-project"
     },
     {
       "name": "Awesome LLM Apps",
@@ -1621,18 +1672,6 @@
       "logo": "python-pillow"
     },
     {
-      "name": "jte",
-      "repo": "casid/jte",
-      "prs": 3,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/casid/jte/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "casid"
-    },
-    {
       "name": "Fuego",
       "repo": "go-fuego/fuego",
       "prs": 3,
@@ -1643,18 +1682,6 @@
       "link": "https://github.com/go-fuego/fuego/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "go-fuego"
-    },
-    {
-      "name": "goa",
-      "repo": "goadesign/goa",
-      "prs": 3,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/goadesign/goa/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "goadesign"
     },
     {
       "name": "isort",
@@ -1823,18 +1850,6 @@
       "link": "https://github.com/redis/go-redis/pulls?q=is%3Apr+author%3Aashokram-si",
       "state": "review",
       "logo": "redis"
-    },
-    {
-      "name": "Jooby",
-      "repo": "jooby-project/jooby",
-      "prs": 1,
-      "merged": 0,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/jooby-project/jooby/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
-      "logo": "jooby-project"
     },
     {
       "name": "n8n",
@@ -2797,7 +2812,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-lightcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -3138,7 +3153,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "casid",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -3149,7 +3164,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "casid",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -3193,7 +3208,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "jooby-project",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -3446,7 +3461,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "goadesign",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -6393,13 +6408,13 @@
       "url": "https://github.com/jooby-project/jooby/issues/4079",
       "ref": "jooby-project/jooby#4079",
       "kind": "issue",
-      "feature": false,
+      "feature": true,
       "fix": {
         "ref": "jooby-project/jooby#4080",
         "url": "https://github.com/jooby-project/jooby/pull/4080",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "jooby-project"
     },
     {
@@ -6431,9 +6446,9 @@
       "fix": {
         "ref": "casid/jte#607",
         "url": "https://github.com/casid/jte/pull/607",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "casid"
     },
     {
@@ -6448,9 +6463,9 @@
       "fix": {
         "ref": "casid/jte#606",
         "url": "https://github.com/casid/jte/pull/606",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "casid"
     },
     {
@@ -6891,9 +6906,9 @@
       "fix": {
         "ref": "goadesign/goa#4119",
         "url": "https://github.com/goadesign/goa/pull/4119",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "goadesign"
     },
     {
@@ -8617,6 +8632,11 @@
     ],
     "posts": [
       {
+        "num": "28",
+        "title": "Why DELETE with a table alias failed in Turso after an expression index",
+        "url": "https://ashokramsi.hashnode.dev/turso-index-alias"
+      },
+      {
         "num": "27",
         "title": "Why LIMIT and OFFSET paging can skip a row: a Memos upgrade bug",
         "url": "https://ashokramsi.hashnode.dev/memos-offset-paging-skip"
@@ -8635,17 +8655,12 @@
         "num": "24",
         "title": "Why an upsert in Turso updated the same row twice, or panicked",
         "url": "https://ashokramsi.hashnode.dev/turso-upsert-seek"
-      },
-      {
-        "num": "23",
-        "title": "A very long recording in SoundCraft now lands whole, across several files",
-        "url": "https://ashokramsi.hashnode.dev/soundcraft-long-takes"
       }
     ],
-    "total": 27
+    "total": 28
   },
   "calendar": {
-    "total": 3361,
+    "total": 3434,
     "weeks": [
       [
         {
@@ -10907,30 +10922,30 @@
         {
           "date": "2026-12-22",
           "count": 150,
-          "level": 4,
+          "level": 3,
           "weekday": 2
         },
         {
           "date": "2026-12-23",
-          "count": 296,
+          "count": 299,
           "level": 4,
           "weekday": 3
         },
         {
           "date": "2026-12-24",
-          "count": 36,
+          "count": 38,
           "level": 1,
           "weekday": 4
         },
         {
           "date": "2026-12-25",
-          "count": 199,
+          "count": 200,
           "level": 4,
           "weekday": 5
         },
         {
           "date": "2026-12-26",
-          "count": 253,
+          "count": 254,
           "level": 4,
           "weekday": 6
         }
@@ -10944,9 +10959,15 @@
         },
         {
           "date": "2026-12-28",
-          "count": 27,
-          "level": 1,
+          "count": 87,
+          "level": 2,
           "weekday": 1
+        },
+        {
+          "date": "2026-12-29",
+          "count": 6,
+          "level": 1,
+          "weekday": 2
         }
       ]
     ]
