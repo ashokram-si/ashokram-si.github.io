@@ -58,12 +58,12 @@
     {
       "name": "Pull Shark",
       "tier": "x3",
-      "earned": "2026-12-29",
-      "note": "205 merged pull requests, 150 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
+      "earned": "2027-01-02",
+      "note": "209 merged pull requests, 154 of them in other people's projects (first tier 2026-10-28 with storytold/vectorcraft#4215; bronze 2026-11-05 with quarkusio/quarkus#57866; silver with ashokram-si/open-pa#4); gold at 1024",
       "image": "assets/badges/pull-shark.png?v=5f73f2b899",
       "url": "https://github.com/ashokram-si?achievement=pull-shark&tab=achievements",
       "unlocked_by": "ashokram-si/open-pa#4",
-      "count": 205,
+      "count": 209,
       "level": 3,
       "next": 1024,
       "unit": "merged PRs",
@@ -86,9 +86,19 @@
   ],
   "shipped_to": [
     {
+      "name": "hadolint",
+      "repo": "hadolint/hadolint",
+      "logo": "hadolint"
+    },
+    {
       "name": "DesignCraft",
       "repo": "storytold/designcraft",
       "logo": "storytold-designcraft"
+    },
+    {
+      "name": "CADCraft",
+      "repo": "storytold/cadcraft",
+      "logo": "storytold-cadcraft"
     },
     {
       "name": "tablewriter",
@@ -99,11 +109,6 @@
       "name": "Pygments",
       "repo": "pygments/pygments",
       "logo": "pygments"
-    },
-    {
-      "name": "hadolint",
-      "repo": "hadolint/hadolint",
-      "logo": "hadolint"
     },
     {
       "name": "TFLint",
@@ -154,11 +159,6 @@
       "name": "Hutool",
       "repo": "chinabugotech/hutool",
       "logo": "chinabugotech"
-    },
-    {
-      "name": "CADCraft",
-      "repo": "storytold/cadcraft",
-      "logo": "storytold-cadcraft"
     },
     {
       "name": "SoundCraft",
@@ -955,8 +955,8 @@
   "stats": {
     "Fixes ready locally, awaiting submission": "3",
     "Pull requests opened": "269",
-    "Merged": "150",
-    "Under review": "108",
+    "Merged": "154",
+    "Under review": "103",
     "Features built": "39",
     "Projects I contribute to": "89",
     "Issue investigations posted": "1",
@@ -1003,7 +1003,7 @@
       "name": "CADCraft",
       "repo": "storytold/cadcraft",
       "prs": 14,
-      "merged": 9,
+      "merged": 10,
       "closed": 0,
       "features": 2,
       "comments": 0,
@@ -1060,6 +1060,18 @@
       "logo": "storytold-photocraft"
     },
     {
+      "name": "tablewriter",
+      "repo": "olekukonko/tablewriter",
+      "prs": 5,
+      "merged": 5,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "state": "listed",
+      "logo": "olekukonko"
+    },
+    {
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
       "prs": 7,
@@ -1096,16 +1108,16 @@
       "logo": "pygments"
     },
     {
-      "name": "tablewriter",
-      "repo": "olekukonko/tablewriter",
-      "prs": 5,
+      "name": "hadolint",
+      "repo": "hadolint/hadolint",
+      "prs": 4,
       "merged": 4,
       "closed": 0,
       "features": 0,
       "comments": 0,
-      "link": "https://github.com/olekukonko/tablewriter/graphs/contributors",
+      "link": "https://github.com/hadolint/hadolint/graphs/contributors",
       "state": "listed",
-      "logo": "olekukonko"
+      "logo": "hadolint"
     },
     {
       "name": "AniCraft",
@@ -1144,18 +1156,6 @@
       "logo": "getkin"
     },
     {
-      "name": "hadolint",
-      "repo": "hadolint/hadolint",
-      "prs": 4,
-      "merged": 3,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/hadolint/hadolint/graphs/contributors",
-      "state": "listed",
-      "logo": "hadolint"
-    },
-    {
       "name": "Biome",
       "repo": "biomejs/biome",
       "prs": 4,
@@ -1166,6 +1166,18 @@
       "link": "https://github.com/biomejs/biome/commits?author=ashokram-si",
       "state": "merged",
       "logo": "biomejs"
+    },
+    {
+      "name": "jte",
+      "repo": "casid/jte",
+      "prs": 3,
+      "merged": 3,
+      "closed": 0,
+      "features": 0,
+      "comments": 0,
+      "link": "https://github.com/casid/jte/graphs/contributors",
+      "state": "listed",
+      "logo": "casid"
     },
     {
       "name": "memos",
@@ -1214,18 +1226,6 @@
       "link": "https://github.com/storytold/wordcraft/commits?author=ashokram-si",
       "state": "merged",
       "logo": "storytold-wordcraft"
-    },
-    {
-      "name": "jte",
-      "repo": "casid/jte",
-      "prs": 3,
-      "merged": 2,
-      "closed": 0,
-      "features": 0,
-      "comments": 0,
-      "link": "https://github.com/casid/jte/graphs/contributors",
-      "state": "listed",
-      "logo": "casid"
     },
     {
       "name": "Hutool",
@@ -1832,11 +1832,11 @@
       "repo": "sveltejs/svelte",
       "prs": 1,
       "merged": 0,
-      "closed": 0,
+      "closed": 1,
       "features": 0,
       "comments": 0,
       "link": "https://github.com/sveltejs/svelte/pulls?q=is%3Apr+author%3Aashokram-si",
-      "state": "review",
+      "state": "closed",
       "logo": "sveltejs"
     },
     {
@@ -2042,7 +2042,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "hadolint",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2119,7 +2119,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "storytold-cadcraft",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-27",
@@ -2548,7 +2548,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "sveltejs",
-      "status": "IN REVIEW"
+      "status": "CLOSED"
     },
     {
       "date": "2026-12-26",
@@ -2911,7 +2911,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "olekukonko",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-25",
@@ -3120,7 +3120,7 @@
       "kind": "pr",
       "feature": false,
       "logo": "casid",
-      "status": "IN REVIEW"
+      "status": "MERGED"
     },
     {
       "date": "2026-12-23",
@@ -5434,9 +5434,9 @@
       "fix": {
         "ref": "hadolint/hadolint#1327",
         "url": "https://github.com/hadolint/hadolint/pull/1327",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "hadolint"
     },
     {
@@ -5648,11 +5648,7 @@
       "ref": "sveltejs/svelte#20041",
       "kind": "issue",
       "feature": false,
-      "fix": {
-        "ref": "sveltejs/svelte#20042",
-        "url": "https://github.com/sveltejs/svelte/pull/20042",
-        "merged": false
-      },
+      "fix": null,
       "status": "OPEN",
       "logo": "sveltejs"
     },
@@ -6276,9 +6272,9 @@
       "fix": {
         "ref": "olekukonko/tablewriter#461",
         "url": "https://github.com/olekukonko/tablewriter/pull/461",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "olekukonko"
     },
     {
@@ -6361,9 +6357,9 @@
       "fix": {
         "ref": "casid/jte#615",
         "url": "https://github.com/casid/jte/pull/615",
-        "merged": false
+        "merged": true
       },
-      "status": "OPEN",
+      "status": "RESOLVED",
       "logo": "casid"
     },
     {
@@ -8632,6 +8628,11 @@
     ],
     "posts": [
       {
+        "num": "29",
+        "title": "Why AnythingLLM ignored the metadata I sent with a YouTube link",
+        "url": "https://ashokramsi.hashnode.dev/anythingllm-youtube-metadata"
+      },
+      {
         "num": "28",
         "title": "Why DELETE with a table alias failed in Turso after an expression index",
         "url": "https://ashokramsi.hashnode.dev/turso-index-alias"
@@ -8650,17 +8651,12 @@
         "num": "25",
         "title": "Why Memos previews showed Markdown escapes instead of the text you wrote",
         "url": "https://ashokramsi.hashnode.dev/memos-snippet-escapes"
-      },
-      {
-        "num": "24",
-        "title": "Why an upsert in Turso updated the same row twice, or panicked",
-        "url": "https://ashokramsi.hashnode.dev/turso-upsert-seek"
       }
     ],
-    "total": 28
+    "total": 29
   },
   "calendar": {
-    "total": 3458,
+    "total": 3485,
     "weeks": [
       [
         {
@@ -10933,13 +10929,13 @@
         },
         {
           "date": "2026-12-24",
-          "count": 38,
+          "count": 39,
           "level": 1,
           "weekday": 4
         },
         {
           "date": "2026-12-25",
-          "count": 200,
+          "count": 203,
           "level": 4,
           "weekday": 5
         },
@@ -10953,7 +10949,7 @@
       [
         {
           "date": "2026-12-27",
-          "count": 847,
+          "count": 853,
           "level": 4,
           "weekday": 0
         },
@@ -10965,9 +10961,33 @@
         },
         {
           "date": "2026-12-29",
-          "count": 30,
+          "count": 41,
           "level": 1,
           "weekday": 2
+        },
+        {
+          "date": "2026-12-30",
+          "count": 0,
+          "level": 0,
+          "weekday": 3
+        },
+        {
+          "date": "2026-12-31",
+          "count": 0,
+          "level": 0,
+          "weekday": 4
+        },
+        {
+          "date": "2027-01-01",
+          "count": 0,
+          "level": 0,
+          "weekday": 5
+        },
+        {
+          "date": "2027-01-02",
+          "count": 6,
+          "level": 1,
+          "weekday": 6
         }
       ]
     ]
