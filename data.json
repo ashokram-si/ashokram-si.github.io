@@ -8656,7 +8656,7 @@
     "total": 29
   },
   "calendar": {
-    "total": 3495,
+    "total": 3497,
     "weeks": [
       [
         {
@@ -10985,7 +10985,7 @@
         },
         {
           "date": "2027-01-02",
-          "count": 16,
+          "count": 18,
           "level": 1,
           "weekday": 6
         }
